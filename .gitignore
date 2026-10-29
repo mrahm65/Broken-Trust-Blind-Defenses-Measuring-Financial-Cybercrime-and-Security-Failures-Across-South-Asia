@@ -1,0 +1,15 @@
+# Never commit raw or licensed data, models, or third-party reports
+*.zip
+*.dta
+*.parquet
+*.safetensors
+*.bin
+models/
+raw_microdata*/
+Relevant papers/
+Findex_Microdata*.csv
+micro_*.csv
+TCI_Fieldwork*.csv
+*.pdf.bak
+cache.json
+progress.log

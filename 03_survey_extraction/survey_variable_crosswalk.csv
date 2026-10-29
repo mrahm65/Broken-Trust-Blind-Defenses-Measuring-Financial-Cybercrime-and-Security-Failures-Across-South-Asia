@@ -1,0 +1,2228 @@
+﻿dataset,variable,label,dtype,n_nonnull,n_unique,keyword_hit
+IPA2025_BGD,country,Country,float32,1032,1,False
+IPA2025_BGD,country_code,Country code,object,1032,1,False
+IPA2025_BGD,urban,Urban data collection,float32,1032,2,False
+IPA2025_BGD,admin1_name,Primary administrative unit,object,1032,4,False
+IPA2025_BGD,admin1_id,Primary administrative unit ID,object,1032,4,False
+IPA2025_BGD,admin2_name,Secondary administrative unit,object,1032,30,False
+IPA2025_BGD,admin3_name,Tertiary administrative unit,object,1032,22,False
+IPA2025_BGD,market_id,Market ID,object,1032,40,False
+IPA2025_BGD,starttime,Date/time the survey was started,datetime64[ns],1032,1030,False
+IPA2025_BGD,endtime,Date/time the survey ended,datetime64[ns],1032,1029,False
+IPA2025_BGD,date,,object,1032,14,False
+IPA2025_BGD,duration,Survey duration (seconds),int16,1032,857,False
+IPA2025_BGD,duration_min,Survey duration (minutes),float32,1032,857,False
+IPA2025_BGD,enum_id,Enumerator ID,object,1032,48,False
+IPA2025_BGD,respondent_id,Respondent ID,object,1032,1032,False
+IPA2025_BGD,eligible,Respondent is eligible,int8,1032,1,False
+IPA2025_BGD,consent_survey,Consented to survey,int8,1032,1,False
+IPA2025_BGD,audio_consent,Consented to audio recording,int8,1032,3,False
+IPA2025_BGD,market_distance,Distance from rural pin (km),float64,1032,14,True
+IPA2025_BGD,age,Respondent age,int8,1032,48,False
+IPA2025_BGD,education,Respondent education,float32,1032,6,False
+IPA2025_BGD,hh_relation,Relationship with head of household,int8,1032,7,False
+IPA2025_BGD,marital,Marital status,int8,1032,6,False
+IPA2025_BGD,ppi_percent,Poverty probability (%),float64,1032,61,False
+IPA2025_BGD,work_status,In employment (works 20 hours per week),int8,1032,3,False
+IPA2025_BGD,work_type,Employment type,float64,639,6,False
+IPA2025_BGD,employees_nr,Number of employees of business,float64,568,3,False
+IPA2025_BGD,business_formal,Business is formally registered,float64,573,3,False
+IPA2025_BGD,work_pay_acct,Wage payment received through financial account,float64,401,2,False
+IPA2025_BGD,work_pay_phone,Wage payment received through mobile phone,float64,401,2,False
+IPA2025_BGD,work_seeking,Unemployed and work seeking,float64,392,3,False
+IPA2025_BGD,work_formal_hh,Someone in household has a formal employment contract,int8,1032,3,False
+IPA2025_BGD,phone,Used mobile phone in past 13 months,int8,1032,2,False
+IPA2025_BGD,phone_ownership,Is the primary user of phone,float64,1026,2,False
+IPA2025_BGD,phone_smartphone,Phone is a smartphone,float64,1026,2,False
+IPA2025_BGD,phone_feature,Phone is a feature phone,float64,289,3,False
+IPA2025_BGD,phone_ownsim,Phone SIM is registered in respondent's name,float64,1026,3,False
+IPA2025_BGD,pin,Phone is password protected,float64,1026,3,True
+IPA2025_BGD,pin_know,Able to change PIN/password on phone,float64,722,2,True
+IPA2025_BGD,pin_sharing,Someone lese knows PIN/password of phone,float64,722,2,True
+IPA2025_BGD,pin_sharing_who,Persons who know PIN/password of phone,object,1032,22,True
+IPA2025_BGD,pin_sharing_who_0,Knows PIN/password: Spouse or Romantic Partner,float64,323,2,True
+IPA2025_BGD,pin_sharing_who_1,Knows PIN/password: In-laws,float64,323,2,True
+IPA2025_BGD,pin_sharing_who_2,Knows PIN/password: Parent,float64,323,2,True
+IPA2025_BGD,pin_sharing_who_3,Knows PIN/password: Other household member,float64,323,2,True
+IPA2025_BGD,pin_sharing_who_4,Knows PIN/password: Someone else ,float64,323,2,True
+IPA2025_BGD,pin_sharing_who_oth,Anyone else? Specify,object,1032,1,True
+IPA2025_BGD,ppi1,In which district does the household live?,int8,1032,56,False
+IPA2025_BGD,ppi2,How many members are there in the household?,int8,1032,6,False
+IPA2025_BGD,ppi3,How many members are between 0-9 years of age?,int8,1032,5,False
+IPA2025_BGD,ppi4,What was the highest grade completed by anyone in the household? ,int8,1032,7,False
+IPA2025_BGD,ppi5,Does your household own a bicycle?,int8,1032,4,False
+IPA2025_BGD,ppi6,Does your household own a refrigerator?,int8,1032,4,False
+IPA2025_BGD,ppi7,Does your household own a fan?,int8,1032,4,False
+IPA2025_BGD,ppi8,What is the construction material of the walls of the main room?,int8,1032,5,False
+IPA2025_BGD,ppi9,Does the household have an electricity connection?,int8,1032,3,False
+IPA2025_BGD,ppi10,What kind of toilet facility do members of your household usually use?,int8,1032,11,False
+IPA2025_BGD,dfs_acct,Has an account,int8,1032,2,False
+IPA2025_BGD,dfs_ps,"Used mobile phone to keep, save money, make payments, buy things, or to send or ",int8,1032,2,False
+IPA2025_BGD,dfs_mm,Used mobile money (12 months),int8,1032,2,False
+IPA2025_BGD,dfs_mb,Used phone to access bank account (12 months),int8,1032,3,False
+IPA2025_BGD,ps_deposit,Deposits money into account - frequency,float64,1004,5,False
+IPA2025_BGD,ps_transfer,Sends money to another person - frequency,float64,1004,5,False
+IPA2025_BGD,ps_withdraw,Withdraws money from account - frequency,float64,1004,5,False
+IPA2025_BGD,ps_utilpayment,Pays bills - frequency,float64,1004,6,False
+IPA2025_BGD,ps_sendgov,Makes payments to government (e.g. taxes) - frequency,float64,1004,6,False
+IPA2025_BGD,ps_receivegov,Receives payments from government - frequency,float64,1004,6,False
+IPA2025_BGD,ps_merchant,Pays for goods and services - frequency,float64,1004,6,False
+IPA2025_BGD,ps_airtime,Purchases airtime - frequency,float64,1004,5,False
+IPA2025_BGD,dfs_debit,Has debit/ATM card,int8,1032,3,False
+IPA2025_BGD,dfs_prepaid,Used debit/ATM card (12 months),int8,1032,2,False
+IPA2025_BGD,dfs_ag,Used DFS agent (12 months),int8,1032,2,True
+IPA2025_BGD,dfs_type_ps,Used any payment service,int8,1032,2,False
+IPA2025_BGD,ussd_apps,Preference of USSD or apps,float64,739,4,False
+IPA2025_BGD,compares_ps,Compares prices of payment services,float64,1004,3,False
+IPA2025_BGD,ps_firsttime,Has multiple accounts,float64,1004,4,False
+IPA2025_BGD,providers_ps,Payment services providers used in the past 12 months,object,1032,122,False
+IPA2025_BGD,providers_ps_oth,Specify other provider,object,1032,4,False
+IPA2025_BGD,providers_ps_primary,Most used payment services provider,float64,1004,26,False
+IPA2025_BGD,provider_ps_reason,Reason for using most used payment services provider,object,1032,220,False
+IPA2025_BGD,provider_ps_reason_1,Least expensive,float64,1004,2,False
+IPA2025_BGD,provider_ps_reason_2,Only option known or available,float64,1004,2,False
+IPA2025_BGD,provider_ps_reason_3,Good customer service,float64,1004,2,False
+IPA2025_BGD,provider_ps_reason_4,Respectful treatment,float64,1004,2,False
+IPA2025_BGD,provider_ps_reason_5,My money is safe from fraud/scam,float64,1004,2,True
+IPA2025_BGD,provider_ps_reason_6,Company is trustworthy,float64,1004,2,True
+IPA2025_BGD,provider_ps_reason_7,Easy/quick access,float64,1004,2,False
+IPA2025_BGD,provider_ps_reason_8,Fast transactions,float64,1004,2,False
+IPA2025_BGD,provider_ps_reason_9,Person I am sending money to/ receiving money from uses this service,float64,1004,2,False
+IPA2025_BGD,provider_ps_reason_10,A friend or family member uses this service,float64,1004,2,False
+IPA2025_BGD,provider_ps_reason_11,I was already using this company for other services,float64,1004,2,False
+IPA2025_BGD,provider_ps_reason_12,Linked to salary payment,float64,1004,2,False
+IPA2025_BGD,provider_ps_reason__97,Other,float64,1004,2,False
+IPA2025_BGD,provider_ps_reason_oth,"Other, specify",object,1032,6,False
+IPA2025_BGD,stopped_ps,Discontinued usage of payment services provider,float64,1004,3,False
+IPA2025_BGD,stopped_ps_reason,Reason for discontinued usage of payment services provider,object,1032,59,False
+IPA2025_BGD,stopped_ps_reason_1,Price (too expensive),float64,255,2,False
+IPA2025_BGD,stopped_ps_reason_2,Unexpected deductions/ fees,float64,255,2,False
+IPA2025_BGD,stopped_ps_reason_3,Company is far away,float64,255,2,False
+IPA2025_BGD,stopped_ps_reason_4,Company no longer in business,float64,255,2,False
+IPA2025_BGD,stopped_ps_reason_5,Poor customer service,float64,255,2,False
+IPA2025_BGD,stopped_ps_reason_6,Disrespectful treatment,float64,255,2,False
+IPA2025_BGD,stopped_ps_reason_7,Fraud experience,float64,255,2,True
+IPA2025_BGD,stopped_ps_reason_8,Better services offered by other company,float64,255,2,False
+IPA2025_BGD,stopped_ps_reason_9,Problem with phone or account,float64,255,2,False
+IPA2025_BGD,stopped_ps_reason_10,Low income flow,float64,255,2,False
+IPA2025_BGD,stopped_ps_reason_11,No longer in need of services,float64,255,2,False
+IPA2025_BGD,stopped_ps_reason_12,Poor network,float64,255,2,False
+IPA2025_BGD,stopped_ps_reason_13,Outstanding debt with the company,float64,255,2,False
+IPA2025_BGD,stopped_ps_reason__97,Other,float64,255,2,False
+IPA2025_BGD,stopped_ps_oth,Specify other reason,object,1032,2,False
+IPA2025_BGD,easy_compare_ps,Difficulty of comparing prices of payment services,float64,1004,6,False
+IPA2025_BGD,notused_ps_noneed,No need for service,float64,137,3,False
+IPA2025_BGD,notused_ps_price,Too expensive,float64,137,3,False
+IPA2025_BGD,notused_ps_trust,Lack of trust,float64,137,3,True
+IPA2025_BGD,notused_ps_doc,Doesn't have the necessary documentation,float64,137,4,False
+IPA2025_BGD,notused_ps_else,Uses an agent or someone else to make payments,float64,137,3,True
+IPA2025_BGD,notused_ps_phone,Does not have own mobile phone,float64,137,3,False
+IPA2025_BGD,notused_ps_fraud,Concerned about fraud or scams,float64,137,3,True
+IPA2025_BGD,notused_ps_money,Doesn't have enough money,float64,137,4,False
+IPA2025_BGD,notused_ps_sim,Does not have own SIM card,float64,137,3,False
+IPA2025_BGD,notused_ps_able,Not comfortable using this service by themselves,float64,137,2,False
+IPA2025_BGD,notused_ag_othexp,Friends or family had a bad experience,float64,115,3,False
+IPA2025_BGD,notused_ag_trust,Lack of trust,float64,115,4,True
+IPA2025_BGD,notused_ag_price,Cost is too high,float64,115,4,False
+IPA2025_BGD,notused_ag_access,No agents nearby,float64,115,4,True
+IPA2025_BGD,notused_ag_money,Not enough money,float64,115,4,False
+IPA2025_BGD,notused_ag_noneed,No need of services,float64,115,4,False
+IPA2025_BGD,notused_ag_exp,Had bad experience in the past,float64,115,3,False
+IPA2025_BGD,fraud_ever,Experienced fraud attempt (ever),int8,1032,2,True
+IPA2025_BGD,fraud_12mo,Experienced fraud attempt (12 months),float64,395,2,True
+IPA2025_BGD,fraud_freq,Attempted fraud:  frequency (12 months),float64,213,6,True
+IPA2025_BGD,fraud_channel,Attempted fraud: Channel,float64,213,4,True
+IPA2025_BGD,fraud_channel_oth,,object,1032,1,True
+IPA2025_BGD,fraud_ignore,Ways to detect fraud,object,1032,68,True
+IPA2025_BGD,fraud_ignore_1,Fraud detection: The message comes from a regular number instead of a toll-free ,float64,213,2,True
+IPA2025_BGD,fraud_ignore_2,"Fraud detection: The message containts poor spelling, grammar, or formatting.",float64,213,2,True
+IPA2025_BGD,fraud_ignore_3,Fraud detection: The message asks for private information such as account number,float64,213,2,True
+IPA2025_BGD,fraud_ignore_4,"Fraud detection: The message comes at unusual times, such as late at night.",float64,213,2,True
+IPA2025_BGD,fraud_ignore_5,Fraud detection: The message mentions transactions I haven't made or services I ,float64,213,2,True
+IPA2025_BGD,fraud_ignore_6,Fraud detection: The sender incorrectly identifies me or doesn’t know my name.,float64,213,2,True
+IPA2025_BGD,fraud_ignore_7,Fraud detection: The message offers free money.,float64,213,2,True
+IPA2025_BGD,fraud_ignore_8,Fraud detection:  rely on experiences shared by others about fraud,float64,213,2,True
+IPA2025_BGD,fraud_ignore_9,Fraud detection: I follow warnings or advice from my bank or other trusted sourc,float64,213,2,True
+IPA2025_BGD,fraud_ignore_10,"Fraud detection: I recognize that my bank contacts me through specific, secure c",float64,213,2,True
+IPA2025_BGD,fraud_ignore_11,"Fraud detection: I trust my instincts, even if there’s no specific reason to dou",float64,213,2,True
+IPA2025_BGD,fraud_ignore_12,Fraud detection: I check the veracity (truthfulness) of a message with the perso,float64,213,2,True
+IPA2025_BGD,fraud_ignore_oth,Specify other way,object,1032,5,True
+IPA2025_BGD,fraud_detect,Where respondent learned fraud detection skills,object,1032,27,True
+IPA2025_BGD,fraud_detect_1,Fraud detection skills: Intuition/own experience,float64,213,2,True
+IPA2025_BGD,fraud_detect_2,Fraud detection skills: Family members/friends,float64,213,2,True
+IPA2025_BGD,fraud_detect_3,Fraud detection skills: Social media,float64,213,2,True
+IPA2025_BGD,fraud_detect_4,Fraud detection skills: SMS,float64,213,2,True
+IPA2025_BGD,fraud_detect_5,Fraud detection skills: TV/Radio,float64,213,2,True
+IPA2025_BGD,fraud_detect_oth,Specify other way you learned strategies,object,1032,5,True
+IPA2025_BGD,fraud_detect_source,Source of fraud detection skills,object,1032,7,True
+IPA2025_BGD,fraud_detect_source_1,Source of fraud detection skills: Government,float64,98,2,True
+IPA2025_BGD,fraud_detect_source_2,Source of fraud detection skills: Service company,float64,98,2,True
+IPA2025_BGD,fraud_detect_source_3,Source of fraud detection skills: Other consumers,float64,98,2,True
+IPA2025_BGD,fraud_action_warn,"Response to attempted fraud:  Warned others, including sharing with friends or f",float64,213,3,True
+IPA2025_BGD,fraud_action_ag,Response to attempted fraud:  Reported it to an agent,float64,213,3,True
+IPA2025_BGD,fraud_action_prov,Response to attempted fraud:  Reported it directly to the financial company,float64,213,3,True
+IPA2025_BGD,fraud_action_gov,"Response to attempted fraud:  Reported it to a government agency, including the ",float64,213,3,True
+IPA2025_BGD,fraud_action_none,Response to attempted fraud:  Did not take any action,float64,17,1,True
+IPA2025_BGD,fraud_identity,Fraudster's assumed identity,float64,213,8,True
+IPA2025_BGD,fraud_identity_oth,Specify other,object,1032,7,True
+IPA2025_BGD,fraud_ruse_help,Fraud ruse: Claimed to be family or friend in need of help,float64,213,4,True
+IPA2025_BGD,fraud_ruse_payment,Fraud ruse: Asked to reverse a fake payment,float64,213,3,True
+IPA2025_BGD,fraud_ruse_romance,Fraud ruse: Used romance to gain my trust,float64,213,3,True
+IPA2025_BGD,fraud_ruse_money,Fraud ruse: Said I won a prize or offered to send money,float64,213,3,True
+IPA2025_BGD,fraud_ruse_invest,Fraud ruse: Offered a fake investment or business opportunity,float64,213,3,True
+IPA2025_BGD,fraud_ruse_debt,Fraud ruse: Said I owed money to a company or the government,float64,213,3,True
+IPA2025_BGD,fraud_ruse_product,Fraud ruse: Offered a fake product or service,float64,213,3,True
+IPA2025_BGD,fraud_ruse_blackmail,Fraud ruse: Blackmail (threatening to reveal private information),float64,213,3,True
+IPA2025_BGD,fraud_ruse_acct,Fraud ruse: Claimed a problem with my financial account,float64,213,3,True
+IPA2025_BGD,fraud_ruse_card,"Fraud ruse: Card or account information stolen in other ways (for example, throu",float64,213,3,True
+IPA2025_BGD,fraud_ruse_oth,Fraud ruse: Specify other story,object,1032,3,True
+IPA2025_BGD,fraud_servicetype,Service type involved in attempted fraud,float64,213,7,True
+IPA2025_BGD,fraud_servicetype_oth,Specify other service type,object,1032,1,True
+IPA2025_BGD,defrauded_ever,Experienced successful fraud (ever),int8,1032,2,True
+IPA2025_BGD,defrauded_12mo,Experienced successful fraud (12 months),float64,128,2,True
+IPA2025_BGD,defrauded_fakeapp,Lost money to fake or fraudulent smartphone application,float64,128,2,True
+IPA2025_BGD,defrauded_amnt_12mo,Money lost to fraud (12 months),float32,60,33,True
+IPA2025_BGD,defrauded_amnt,Amount of money lost to fraud (last incident),float32,60,35,True
+IPA2025_BGD,defrauded_service,Service type involved in successful fraud,float64,60,5,True
+IPA2025_BGD,defrauded_service_oth,Specify other service type,object,1032,2,True
+IPA2025_BGD,defraud_psych_worried,Impact of successful fraud:  I felt anxious or worried,float64,60,2,True
+IPA2025_BGD,defraud_psych_angry,Impact of successful fraud:  I felt angry or frustrated,float64,60,3,True
+IPA2025_BGD,defraud_psych_confidence,Impact of successful fraud:  I lost confidence,float64,60,2,True
+IPA2025_BGD,defraud_psych_helpless,Impact of successful fraud:  I felt helpless or vulnerable,float64,60,2,True
+IPA2025_BGD,defraud_psych_ashamed,Impact of successful fraud:  I felt embarrassed or ashamed,float64,60,2,True
+IPA2025_BGD,defrauded_fault,Provider should compensate for money lost,float64,60,3,True
+IPA2025_BGD,defrauded_redress,Sought redress for successful fraud,float64,60,2,True
+IPA2025_BGD,defrauded_redress_satisfied,Satisfied with successful fraud redress outcome,float64,17,4,True
+IPA2025_BGD,defrauded_response,Impact on DFS usage of successful fraud,object,1032,23,True
+IPA2025_BGD,defrauded_response_1,Successful fraud impact on usage: Stopped using this company,float64,128,2,True
+IPA2025_BGD,defrauded_response_2,"Successful fraud impact on usage: Stopped using this service entirely, from any ",float64,128,2,True
+IPA2025_BGD,defrauded_response_3,Successful fraud impact on usage: Decreased your usage of DFS across all service,float64,128,2,True
+IPA2025_BGD,defrauded_response_4,Successful fraud impact on usage: Changed passoword or PIN,float64,128,2,True
+IPA2025_BGD,defrauded_response_5,Became more cautious or vigilant,float64,128,2,True
+IPA2025_BGD,defrauded_response_oth,Specify other changes made,object,1032,1,True
+IPA2025_BGD,intensity_ag,Agent transactions - frequency,float64,917,5,True
+IPA2025_BGD,compares_ag,Compares prices of agents,float64,917,3,True
+IPA2025_BGD,ag_reason,Reason for using agents,object,1032,185,True
+IPA2025_BGD,ag_reason_1,Least expensive,float64,917,2,False
+IPA2025_BGD,ag_reason_2,The agent is close to my home or work place,float64,917,2,True
+IPA2025_BGD,ag_reason_3,Good customer service,float64,917,2,False
+IPA2025_BGD,ag_reason_4,Respectful treatment,float64,917,2,False
+IPA2025_BGD,ag_reason_5,Agent is respected or trustworthy,float64,917,2,True
+IPA2025_BGD,ag_reason_6,Is available longer/ better hours,float64,917,2,False
+IPA2025_BGD,ag_reason_7,Fast transactions,float64,917,2,False
+IPA2025_BGD,ag_reason_8,Agent is a friend or family member,float64,917,2,True
+IPA2025_BGD,ag_reason_9,A friend/ family member recommended this agent,float64,917,2,True
+IPA2025_BGD,ag_reason_10,Has enough cash or float,float64,917,2,False
+IPA2025_BGD,ag_reason_11,Offers all the companies/services,float64,917,2,False
+IPA2025_BGD,ag_reason_12,First one tried,float64,917,2,False
+IPA2025_BGD,ag_reason__97,Other,float64,917,1,False
+IPA2025_BGD,ag_reason_oth,Specify other reason for using agent,object,1032,1,True
+IPA2025_BGD,num_agents_used,Number of agents used (12 months),float64,917,26,True
+IPA2025_BGD,stopped_ag,Discontinued usage of agent,float64,917,3,True
+IPA2025_BGD,stopped_ag_reason,Reason for discontinued usage of agent,object,1032,50,True
+IPA2025_BGD,stopped_ag_reason_1,Price (Expensive/Charged extra or unexpected fees),float64,266,2,False
+IPA2025_BGD,stopped_ag_reason_3,Too far away from home or work place,float64,266,2,False
+IPA2025_BGD,stopped_ag_reason_4,No longer in business,float64,266,2,False
+IPA2025_BGD,stopped_ag_reason_5,Poor customer service,float64,266,2,False
+IPA2025_BGD,stopped_ag_reason_6,Disrespectful treatment,float64,266,2,False
+IPA2025_BGD,stopped_ag_reason_7,Fraud experience,float64,266,2,True
+IPA2025_BGD,stopped_ag_reason_8,Did not offer all the providers/services needed,float64,266,2,False
+IPA2025_BGD,stopped_ag_reason_9,Problem with phone or account,float64,266,2,False
+IPA2025_BGD,stopped_ag_reason_10,Low income flow,float64,266,2,False
+IPA2025_BGD,stopped_ag_reason_11,Unreliable service (often closed / no float),float64,266,2,False
+IPA2025_BGD,stopped_ag_reason_12,Did not keep my financial information safe/private,float64,266,2,False
+IPA2025_BGD,stopped_ag_reason_13,Long wait times,float64,266,2,False
+IPA2025_BGD,stopped_ag_reason__97,Other reason,float64,266,1,False
+IPA2025_BGD,stopped_ag_reason_oth,Specify other reason for discontinued agent usage,object,1032,1,True
+IPA2025_BGD,ag_trans,"The last time you successfully completed a transaction with an agent, what type ",float64,917,7,True
+IPA2025_BGD,ag_trans_oth,Specify other transaction,object,1032,1,False
+IPA2025_BGD,ag_pricelist,Price list displayed at agent location,float64,917,3,True
+IPA2025_BGD,ag_disclose,Price disclosure by agent,float64,917,5,True
+IPA2025_BGD,ag_oc,Paid agent fee greater than official fee,float64,917,6,True
+IPA2025_BGD,ag_oc_fault,Agent overcharging: Provider should compensate for money lost,float64,66,3,True
+IPA2025_BGD,ag_oc_redress,Sought redress for agent overcharging,float64,66,2,True
+IPA2025_BGD,ag_oc_redress_knowhow,Would know how to seek redress for complaint about agent,float64,63,3,True
+IPA2025_BGD,ag_oc_redress_satisfied,Satisfied with agent overcharging redress outcome,float64,3,2,True
+IPA2025_BGD,ag_receipt,Received receipt for agent transaction,float64,917,3,True
+IPA2025_BGD,ag_present,Likelihood that agent is open during business hours,float64,917,8,True
+IPA2025_BGD,ag_success,Likelihood that agent can complete cash-out transaction,float64,917,8,True
+IPA2025_BGD,ag_know_service,Likelihood that agent can answer questions about servies,float64,917,7,True
+IPA2025_BGD,ag_discrimination,Agent discrimination - frequency,float64,917,7,True
+IPA2025_BGD,ag_discrimination_never,Agent discrimination - Never,float32,917,2,True
+IPA2025_BGD,ag_discrimination_sometimes,Agent discrimination - Sometimes,float32,917,2,True
+IPA2025_BGD,ag_discrimination_often,Agent discrimination -Often,float32,917,2,True
+IPA2025_BGD,loan_12mo,Borrowed money from any source (12 months),int8,1032,4,False
+IPA2025_BGD,loan_use,Use of loan (last loan),object,1032,39,False
+IPA2025_BGD,loan_use_1,Use of last loan: Regular business or agricultural expenses,float64,344,2,False
+IPA2025_BGD,loan_use_2,"Use of last loan: Investment for business or agriculture, such as new equipment",float64,344,2,False
+IPA2025_BGD,loan_use_3,Use of last loan: To repay another debt,float64,344,2,False
+IPA2025_BGD,loan_use_4,"Use of last loan: Emergencies, for example to pay for a medical procedure",float64,344,2,False
+IPA2025_BGD,loan_use_5,"Use of last loan: Social events, for example weddings or festivals",float64,344,2,False
+IPA2025_BGD,loan_use_6,"Use of last loan: Regular household expenses, for example school fees or bills",float64,344,2,False
+IPA2025_BGD,loan_use_7,"Use of last loan: Large household purchases, for example new a new appliance",float64,344,2,False
+IPA2025_BGD,loan_use_8,Use of last loan: Games,float64,344,1,False
+IPA2025_BGD,loan_use_9,Use of last loan: Airtime,float64,344,2,False
+IPA2025_BGD,loan_use_10,Use of last loan: Gambling,float64,344,1,False
+IPA2025_BGD,loan_use_11,"Use of last loan: Alcohol, cigarettes, or other drugs",float64,344,1,False
+IPA2025_BGD,loan_use_oth,"Use of last loan: Other, specify",object,1032,7,False
+IPA2025_BGD,loan_source,Source of last loan,float64,344,15,False
+IPA2025_BGD,loan_source_oth,"Other, specify",object,1032,1,False
+IPA2025_BGD,loan_source_reason,What is the main reason why you borrowed from this source?,float64,344,13,False
+IPA2025_BGD,loan_source_reason_oth,"Other, specify",object,1032,1,False
+IPA2025_BGD,dfs_dc,Used mobile loan (12 months),int8,1032,4,False
+IPA2025_BGD,intensity_dc,Mobile loan: frequency,float64,35,4,False
+IPA2025_BGD,notused_dc_phone,Reason for not using mobile loan: Because you do not have your own mobile phone,float64,989,4,False
+IPA2025_BGD,notused_dc_sim,Reason for not using mobile loan: Because you do not have your own SIM card,float64,989,4,False
+IPA2025_BGD,notused_dc_noneed,Not used mobile loan: No need to borrow money,float64,989,4,False
+IPA2025_BGD,notused_dc_othway,Not used mobile loan:  Borrows money in other ways,float64,989,4,False
+IPA2025_BGD,notused_dc_access,Not used mobile loan: Does not know how/unable to access this service,float64,989,4,False
+IPA2025_BGD,notused_dc_trust,Not used mobile loan: Lack of trust,float64,989,4,True
+IPA2025_BGD,notused_dc_price,Not used mobile loan: Cost of borrowing,float64,989,4,False
+IPA2025_BGD,notused_dc_nofit,Not used mobile loan:  Service doesn't fit needs/repayment terms,float64,989,4,False
+IPA2025_BGD,notused_dc_doc,Doesn't have the necessary documentation,float64,976,4,False
+IPA2025_BGD,notused_dc_exp,Not used mobile loan: Had bad experience,float64,989,4,False
+IPA2025_BGD,notused_dc_othexp,Not used mobile loan: Friends or family had a bad experience,float64,989,4,False
+IPA2025_BGD,compares_dc,Compares prices of mobile loans,float64,35,3,False
+IPA2025_BGD,providers_dc,Mobile loan providers (12 months),object,1032,7,False
+IPA2025_BGD,providers_dc_oth,Specify other company,object,1032,2,False
+IPA2025_BGD,providers_dc_most,Most used mobile loan provider,float64,35,5,False
+IPA2025_BGD,dc_amount,Mobile loan amount (last loan),float32,35,18,False
+IPA2025_BGD,dc_repay_period,Repayment period of last loan,float64,35,6,False
+IPA2025_BGD,dc_repay_period_days,Repayment period: Less than a week,float32,35,2,False
+IPA2025_BGD,dc_repay_period_weeks,Repayment period: 1 week-1 month,float32,35,2,False
+IPA2025_BGD,dc_repay_period_months,Repayment period: 3 months - 1 year,float32,35,2,False
+IPA2025_BGD,dc_repay_period_years,Repayment period: More than a year,float32,35,2,False
+IPA2025_BGD,dc_use_1,Regular business or agricultural expenses,float64,35,3,False
+IPA2025_BGD,dc_use_2,"Investment for business or agriculture, such as new equipment",float64,35,3,False
+IPA2025_BGD,dc_use_3,To repay another debt,float64,35,3,False
+IPA2025_BGD,dc_use_4,"Emergencies, for example to pay for a medical procedure",float64,35,3,False
+IPA2025_BGD,dc_use_5,"Social events, for example weddings or festivals",float64,35,3,False
+IPA2025_BGD,dc_use_6,"Regular household expenses, for example school fees or bills",float64,35,3,False
+IPA2025_BGD,dc_use_7,"Large household purchases, for example new a new appliance",float64,35,2,False
+IPA2025_BGD,dc_use_8,Games,float64,35,2,False
+IPA2025_BGD,dc_use_9,Airtime,float64,35,3,False
+IPA2025_BGD,dc_use_10,Gambling,float64,35,2,False
+IPA2025_BGD,dc_use_11,"Alcohol, cigarettes, or other drugs",float64,35,2,False
+IPA2025_BGD,dc_use_oth,"Mobile loan use: Other, specify",object,1032,3,False
+IPA2025_BGD,provider_dc_reason,Reason for using most used mobile loan provider,object,1032,21,False
+IPA2025_BGD,provider_dc_reason_1,Least expensive/ affordable interest rates,float64,35,2,False
+IPA2025_BGD,provider_dc_reason_2,Only option known or available,float64,35,2,False
+IPA2025_BGD,provider_dc_reason_3,Good customer service,float64,35,2,False
+IPA2025_BGD,provider_dc_reason_4,Respectful treatment,float64,35,2,False
+IPA2025_BGD,provider_dc_reason_5,Money is safe from fraud/scam,float64,35,2,True
+IPA2025_BGD,provider_dc_reason_6,Provider is trustworthy,float64,35,2,True
+IPA2025_BGD,provider_dc_reason_7,Easy/quick access,float64,35,2,False
+IPA2025_BGD,provider_dc_reason_8,Fast transactions,float64,35,2,False
+IPA2025_BGD,provider_dc_reason_9,Better repayment terms (e.g. longer or more flexible),float64,35,2,False
+IPA2025_BGD,provider_dc_reason_10,Higher loan amount,float64,35,1,False
+IPA2025_BGD,provider_dc_reason_11,Already using provider for other services,float64,35,1,False
+IPA2025_BGD,provider_dc_reason_12,Does not ask for collateral,float64,35,2,False
+IPA2025_BGD,provider_dc_reason__97,Other,float64,35,1,False
+IPA2025_BGD,stopped_dc,Discontinued usage of mobile loan provider,float64,35,3,False
+IPA2025_BGD,stopped_dc_reason,Reason for discontinued usage of mobile loan provider,object,1032,2,False
+IPA2025_BGD,stopped_dc_reason_1, Price (too expensive),float64,1,1,False
+IPA2025_BGD,stopped_dc_reason_2,Unexpected deducations/ fees,float64,1,1,False
+IPA2025_BGD,stopped_dc_reason_3,Company is far away,float64,1,1,False
+IPA2025_BGD,stopped_dc_reason_4,Company no longer in business,float64,1,1,False
+IPA2025_BGD,stopped_dc_reason_5,Poor customer service,float64,1,1,False
+IPA2025_BGD,stopped_dc_reason_6,Disrespectful treatment,float64,1,1,False
+IPA2025_BGD,stopped_dc_reason_7,Fraud experience,float64,1,1,True
+IPA2025_BGD,stopped_dc_reason_8,Better services/loan terms offered by other provider ,float64,1,1,False
+IPA2025_BGD,stopped_dc_reason_9,Problem with phone or account,float64,1,1,False
+IPA2025_BGD,stopped_dc_reason_10,Low income flow /inability to repay,float64,1,1,False
+IPA2025_BGD,stopped_dc_reason_11,No longer in need of services,float64,1,1,False
+IPA2025_BGD,stopped_dc_reason_12,Poor network,float64,1,1,False
+IPA2025_BGD,stopped_dc_reason_13,Outstanding debt with the company,float64,1,1,False
+IPA2025_BGD,stopped_dc_reason_14,Unresolved debt,float64,1,1,False
+IPA2025_BGD,stopped_dc_reason_oth,Specify other reason for discontinued loan provider usage,object,1032,1,False
+IPA2025_BGD,easy_compare_dc,Difficulty of comparing prices of mobile loans,float64,35,6,False
+IPA2025_BGD,dc_repay_missed,Missed mobile loan repayment,float64,35,3,False
+IPA2025_BGD,dc_restructure,Provider offered loan restructuring,float64,3,2,False
+IPA2025_BGD,dc_default,Failed to repay mobile loan on time (12 months),float64,35,3,False
+IPA2025_BGD,dc_multiple,Has more than one active mobile loan,float64,35,2,False
+IPA2025_BGD,dc_reminder,Receieved payment reminders (last completed loan),float64,35,2,False
+IPA2025_BGD,dc_repay_mode,Repayment mode (last completed loan),object,1032,7,False
+IPA2025_BGD,dc_repay_mode_1,Repayment mode: Automatic deduction from your financial account.,float64,35,2,False
+IPA2025_BGD,dc_repay_mode_2,Repayment mode: Manual payments from your financial account,float64,35,2,False
+IPA2025_BGD,dc_repay_mode_3,Repayment mode: Cash payments,float64,35,2,False
+IPA2025_BGD,dc_repay_mode_0,Repayment mode: No completed loans,float64,35,2,False
+IPA2025_BGD,dc_repay_mode_oth,Specify other,object,1032,1,False
+IPA2025_BGD,dc_repay_early,Repaid mobile loan early (last completed loan),float64,28,2,False
+IPA2025_BGD,dc_discount,Paid less in fees for early repayment,float64,23,2,False
+IPA2025_BGD,dfs_cc,Has a credit card,int8,1032,3,False
+IPA2025_BGD,cc_repay_missed,Missed scheduled credit card payment (12 months),float64,66,3,False
+IPA2025_BGD,cc_reminders,Receives payment reminders from credit card provider,float64,66,3,False
+IPA2025_BGD,cc_payinfull,"Likelihood of fully repaying credit card balance
+",float64,66,6,False
+IPA2025_BGD,dfs_ov,Used overdraft services (12 months),float64,1026,3,False
+IPA2025_BGD,ov_fees,Amount charged in overdraft fees (12 months),float32,7,6,False
+IPA2025_BGD,ov_notification,Receieved notification about overdraft fee,float64,7,2,False
+IPA2025_BGD,ov_start,How overdraft usage started,float64,7,2,False
+IPA2025_BGD,ov_start_1,Started overdraft: Signed up knowingly,float32,7,2,False
+IPA2025_BGD,ov_start_2,"Started overdraft: Automatic enrollment, unaware",float32,7,2,False
+IPA2025_BGD,ov_start_3,"Started overdraft: Automatic enrollment, unable to decline",float32,7,1,False
+IPA2025_BGD,ov_pref,Last overdraft preferred outcome ,float64,7,2,False
+IPA2025_BGD,dfs_bnpl,Used BNPL (12 months),int8,1032,3,False
+IPA2025_BGD,intensity_bnpl,Paid BNPL fee - frequency (12 months),float64,37,6,False
+IPA2025_BGD,intensity_bnpl_never,Paid BNPL fee: Never,float32,37,2,False
+IPA2025_BGD,intensity_bnpl_sometimes,Paid BNPL fee: Sometimes,float32,37,2,False
+IPA2025_BGD,intensity_bnpl_always,Paid BNPL fee: Mostly/always,float32,37,2,False
+IPA2025_BGD,bnpl_missed,Missed BNPL payment (12 months),float64,37,3,False
+IPA2025_BGD,bnpl_surprisefee,Charged unexpected fee for BNPL services (12 months),float64,37,2,False
+IPA2025_BGD,credit_regret,Regrets taking out loan,float64,125,3,False
+IPA2025_BGD,credit_sacrifices_food,Reduced expenditure on food,float64,125,4,False
+IPA2025_BGD,credit_sacrifices_debt,Did not pay back another debt,float64,125,3,False
+IPA2025_BGD,credit_sacrifices_assets, Sold personal or household assets,float64,125,3,False
+IPA2025_BGD,credit_sacrifices_school,Did not pay school fees,float64,125,3,False
+IPA2025_BGD,credit_sacrifices_nonfood,Reduced expenditure on non-food items,float64,125,3,False
+IPA2025_BGD,credit_sacrifices_oth,"Other, specify
+",object,1032,1,False
+IPA2025_BGD,credit_aware,Negative consequences of debt default,object,1032,44,False
+IPA2025_BGD,credit_aware_1,Property /asset seizure,float64,125,2,False
+IPA2025_BGD,credit_aware_2,Forced payments /automatic deductions from account,float64,125,2,False
+IPA2025_BGD,credit_aware_3,Credit bureau listing/Impact on credit score,float64,125,2,False
+IPA2025_BGD,credit_aware_4,Account/service blocking,float64,125,2,False
+IPA2025_BGD,credit_aware_5,Stress/anxiety,float64,125,2,False
+IPA2025_BGD,credit_aware_6,More expensive future loans,float64,125,2,False
+IPA2025_BGD,credit_aware_7,Harassment by debt collectors,float64,125,2,False
+IPA2025_BGD,credit_aware_8,Arrest/police involvement,float64,125,2,True
+IPA2025_BGD,credit_aware_9,Public humiliation,float64,125,2,False
+IPA2025_BGD,credit_aware_oth,Other Negative consequence of debt default,object,1032,1,False
+IPA2025_BGD,credit_othdebt,Used loan to repay other debt (12 months),float64,125,3,False
+IPA2025_BGD,credit_acct_lostaccess,Stopped using account due to unpaid debt,float64,125,3,False
+IPA2025_BGD,credit_harassment,Experienced harassment by debt collector (12 months),float64,125,4,False
+IPA2025_BGD,credit_harassment_phone,Harassment from debt collector: Repeated phone calls or messages,float64,9,2,False
+IPA2025_BGD,credit_harassment_shaming,"Harassment from debt collector:  Public shaming, including contacting friends or",float64,9,2,False
+IPA2025_BGD,credit_harassment_legal,Harassment from debt collector: Threats of legal action,float64,9,2,False
+IPA2025_BGD,credit_harassment_home,Harassment from debt collector: Phyiscal intimidation or home visits,float64,9,2,False
+IPA2025_BGD,credit_indebtness,Current debt situation,float64,125,7,False
+IPA2025_BGD,credit_indebtness_none,Current debt situation: No debt,float32,125,4,False
+IPA2025_BGD,credit_indebtness_easy,Current debt situation: Easy/somewhat easy to manage,float32,125,4,False
+IPA2025_BGD,credit_indebtness_difficult,Current debt situation: Somewhat/very difficult to manage,float32,125,4,False
+IPA2025_BGD,pricinginfo_ps,Learns about prices for payment services,object,1032,126,False
+IPA2025_BGD,pricinginfo_ps_0,Learns PS prices: Does not know prices,float64,1004,2,False
+IPA2025_BGD,pricinginfo_ps_1,"Learns PS prices: Online, provider's website",float64,1004,2,False
+IPA2025_BGD,pricinginfo_ps_2,"Learns PS prices: Online, another website",float64,1004,2,False
+IPA2025_BGD,pricinginfo_ps_3,Learns PS prices: App or USSD menu before transaction,float64,1004,2,False
+IPA2025_BGD,pricinginfo_ps_4,Learns PS prices: Receipt or notification after completing transaction,float64,1004,2,False
+IPA2025_BGD,pricinginfo_ps_5,Learns PS prices: Friends or family,float64,1004,2,False
+IPA2025_BGD,pricinginfo_ps_6,Learns PS prices: Customer care representatives (any channel),float64,1004,2,False
+IPA2025_BGD,pricinginfo_ps_7,"Learns PS prices: Agent, including posted price list at agent location",float64,1004,2,True
+IPA2025_BGD,pricinginfo_ps_8,Work,float64,1004,2,False
+IPA2025_BGD,pricinginfo_ps_9,Advertisements,float64,1004,2,False
+IPA2025_BGD,pricinginfo_ps__97,Other way of learning ML prices,float64,1004,2,False
+IPA2025_BGD,pricinginfo_ps_oth,"Learns PS prices: Other, specify",object,1032,2,False
+IPA2025_BGD,pricinginfo_dc,Learns about prices for mobile loans,object,1032,21,False
+IPA2025_BGD,pricinginfo_dc_0,Learns ML prices: Does not know prices,float64,35,1,False
+IPA2025_BGD,pricinginfo_dc_1,"Learns ML prices: Online, provider's website",float64,35,2,False
+IPA2025_BGD,pricinginfo_dc_2,"Learns ML prices: Online, another website",float64,35,2,False
+IPA2025_BGD,pricinginfo_dc_3,Learns ML prices: App or USSD menu before transaction,float64,35,2,False
+IPA2025_BGD,pricinginfo_dc_4,Learns ML prices:  Receipt or notification after completing transaction or fee i,float64,35,2,False
+IPA2025_BGD,pricinginfo_dc_5,Learns ML prices: Friends or family,float64,35,2,False
+IPA2025_BGD,pricinginfo_dc_6,Learns ML prices: Customer care representatives (any channel),float64,35,2,False
+IPA2025_BGD,pricinginfo_dc_7,"Learns ML prices: Agent, including posted price list at agent location",float64,35,2,True
+IPA2025_BGD,pricinginfo_dc_8,Work,float64,35,1,False
+IPA2025_BGD,pricinginfo_dc_9,Advertisements,float64,35,2,False
+IPA2025_BGD,pricinginfo_dc__97,Other way of learning ML prices,float64,35,1,False
+IPA2025_BGD,pricinginfo_dc_oth,Specify other,object,1032,1,False
+IPA2025_BGD,pricinginfo_cc,Learns about prices for credit cards,object,1032,40,False
+IPA2025_BGD,pricinginfo_cc_0,Learns CC prices: Does not know prices,float64,66,2,False
+IPA2025_BGD,pricinginfo_cc_1,"Learns CC prices: Online, provider's website",float64,66,2,False
+IPA2025_BGD,pricinginfo_cc_2,"Learns CC prices: Online, another website",float64,66,2,False
+IPA2025_BGD,pricinginfo_cc_3,Learns CC prices: App or USSD menu before transaction,float64,66,2,False
+IPA2025_BGD,pricinginfo_cc_4,Learns CC prices:  Receipt or notification after completing transaction or fee i,float64,66,2,False
+IPA2025_BGD,pricinginfo_cc_5,Learns CC prices: Friends or family,float64,66,2,False
+IPA2025_BGD,pricinginfo_cc_6,Learns CC prices: Customer care representatives (any channel),float64,66,2,False
+IPA2025_BGD,pricinginfo_cc_7,"Learns CC prices: Agent, including posted price list at agent location",float64,66,2,True
+IPA2025_BGD,pricinginfo_cc_8,Work,float64,66,2,False
+IPA2025_BGD,pricinginfo_cc_9,Advertisements,float64,66,2,False
+IPA2025_BGD,pricinginfo_cc__97,Other way of learning ML prices,float64,66,2,False
+IPA2025_BGD,pricinginfo_cc_oth,Learns CC prices: Specify other,object,1032,2,False
+IPA2025_BGD,pricinginfo_ov,How do you usually learn about prices for using overdraft services?,object,1032,8,False
+IPA2025_BGD,pricinginfo_ov_0,Learns OV prices: Does not know prices,float64,7,2,False
+IPA2025_BGD,pricinginfo_ov_1,"Learns OV prices: Online, provider's website",float64,7,2,False
+IPA2025_BGD,pricinginfo_ov_2,"Learns OV prices: Online, another website",float64,7,2,False
+IPA2025_BGD,pricinginfo_ov_3,Learns OV prices: App or USSD menu before transaction,float64,7,2,False
+IPA2025_BGD,pricinginfo_ov_4,Learns OV prices:  Receipt or notification after completing transaction or fee i,float64,7,2,False
+IPA2025_BGD,pricinginfo_ov_5,Learns OV prices: Friends or family,float64,7,1,False
+IPA2025_BGD,pricinginfo_ov_6,Learns OV prices: Customer care representatives (any channel),float64,7,2,False
+IPA2025_BGD,pricinginfo_ov_7,"Learns OV prices: Agent, including posted price list at agent location",float64,7,2,True
+IPA2025_BGD,pricinginfo_ov_8,Work,float64,7,1,False
+IPA2025_BGD,pricinginfo_ov_9,Advertisements,float64,7,2,False
+IPA2025_BGD,pricinginfo_ov__97,Other way of learning ML prices,float64,7,1,False
+IPA2025_BGD,pricinginfo_ov_oth,"Learns OV prices: Other, specify",object,1032,1,False
+IPA2025_BGD,pricinginfo_bnpl,Learns about prices for BNPL services,object,1032,21,False
+IPA2025_BGD,pricinginfo_bnpl_0,Learns BNPL prices: Does not know prices,float64,37,2,False
+IPA2025_BGD,pricinginfo_bnpl_1,"Learns BNPL prices: Online, provider's website",float64,37,2,False
+IPA2025_BGD,pricinginfo_bnpl_2,"Learns BNPL prices: Online, another website",float64,37,2,False
+IPA2025_BGD,pricinginfo_bnpl_3,Learns BNPL prices: App or USSD menu before transaction,float64,37,2,False
+IPA2025_BGD,pricinginfo_bnpl_4,Learns BNPL prices:  Receipt or notification after completing transaction or fee,float64,37,2,False
+IPA2025_BGD,pricinginfo_bnpl_5,Learns BNPL prices: Friends or family,float64,37,2,False
+IPA2025_BGD,pricinginfo_bnpl_6,Learns BNPL prices: Customer care representatives (any channel),float64,37,2,False
+IPA2025_BGD,pricinginfo_bnpl__97,Other way of learning ML prices,float64,37,1,False
+IPA2025_BGD,pricinginfo_bnpl_oth,Specify other,object,1032,1,False
+IPA2025_BGD,priceknow_before,Knows fee before transaction - frequency,float64,1004,7,False
+IPA2025_BGD,priceknow_after,Learns fee only after transaction - frequency,float64,1004,7,False
+IPA2025_BGD,priceknow_ever,Does not learn fee at all - frequency,float64,1004,7,False
+IPA2025_BGD,unclearfees,Experienced unclear fees (ever),int8,1032,3,False
+IPA2025_BGD,uf_amt_12mo,Amount paid in unclear fees (12 months),float32,124,38,False
+IPA2025_BGD,uf_times_ps,Unclear fees for payment services - frequency (12 months),float64,119,5,False
+IPA2025_BGD,uf_times_dc,Unclear fees for mobile loan - frequency (12 months),float64,7,3,False
+IPA2025_BGD,uf_times_cc,,float64,12,4,False
+IPA2025_BGD,uf_times_ov,Unclear fees for overdraft services - frequency (12 months),float64,3,3,False
+IPA2025_BGD,uf_times_bnpl,Unclear fees for BNPL services - frequency (12 months),float64,4,3,False
+IPA2025_BGD,uf_amt,Amount paid in unclear fees (last time),float32,124,41,False
+IPA2025_BGD,uf_knowwhy,Found out what caused the unclear fee,float64,124,3,False
+IPA2025_BGD,uf_byprovider,"Unclear fee charged by provider or paid to another person/business
+",float64,46,4,False
+IPA2025_BGD,uf_byprovider_provider,"Unclear fee was charged by provider
+",float32,46,2,False
+IPA2025_BGD,uf_allowed,Believes unclear fee was allowed under account rules,float64,42,3,False
+IPA2025_BGD,uf_type,Type of unclear fee,float64,42,7,False
+IPA2025_BGD,uf_type_oth,Specify other type of fee,object,1032,1,False
+IPA2025_BGD,uf_fault,Provider should compensate for unclear fee,float64,124,3,False
+IPA2025_BGD,uf_redress,Sought formal redress for unclear fee,float64,124,2,True
+IPA2025_BGD,uf_redress_satisfied,Satisfied with unclear fee redress outcome,float64,39,5,True
+IPA2025_BGD,redress_freq,Number of times redress was sought (12 months),int8,1032,6,True
+IPA2025_BGD,redress_12mo,Sought redress for an issue in the past 12 months,float32,1032,2,True
+IPA2025_BGD,redress_when,Last time redress was sought,float64,90,6,True
+IPA2025_BGD,redress_challenge,Description of incident that redress was sought for,object,1032,29,True
+IPA2025_BGD,redress_servicetype,Service type involved in redress incident,float64,90,6,True
+IPA2025_BGD,redress_servicetype_oth,Specify other service type,object,1032,1,True
+IPA2025_BGD,redress_who,Who redress report was made to,float64,90,7,True
+IPA2025_BGD,redress_who_oth,Specify other,object,1032,2,True
+IPA2025_BGD,redress_channel_pers,Channel used for redress: In-person,float64,90,2,True
+IPA2025_BGD,redress_channel_email,Channel used for redress:  Email,float64,90,2,True
+IPA2025_BGD,redress_channel_media,Channel used for redress: Social media,float64,90,2,True
+IPA2025_BGD,redress_channel_phone,Channel used for redress: Phone call,float64,90,2,True
+IPA2025_BGD,redress_channel_store,Channel used for redress: Comments on the Google Play/Apple store,float64,90,2,True
+IPA2025_BGD,redress_channel_else,Channel used for redress: Had someone contact them on my behalf,float64,90,2,True
+IPA2025_BGD,redress_channel_online,Channel used for redress: Online review,float64,90,1,True
+IPA2025_BGD,redress_channel_chatbot,Channel used for redress: Chatbot,float64,90,3,True
+IPA2025_BGD,redress_channel_oth,"Channel used for redress: Other, specify",object,1032,1,True
+IPA2025_BGD,redress_lostmoney,Redress incident involved loss of money,float64,90,3,True
+IPA2025_BGD,redress_lostmoney_amt,Amount of money lost in redress incident,float32,28,21,True
+IPA2025_BGD,redress_recovermoney,Money lost in redress incident was returned,float64,28,3,True
+IPA2025_BGD,redress_time,Time it took to receive final response or outcome for redress incident,float64,90,7,True
+IPA2025_BGD,redress_time_expected,Expected time to receive final response or outcome for redress incident,float64,90,6,True
+IPA2025_BGD,redress_spentmoney,Spent money to resolve redress incident,float32,90,2,True
+IPA2025_BGD,redress_spentmoney_amnt,Amount spent to resolve redress incident,float32,90,26,True
+IPA2025_BGD,redress_satisfied,Satisfied with redress outcome,float64,90,5,True
+IPA2025_BGD,redress_impact_reduce,Redress impact on usage: Reduced use of the service,float64,90,2,True
+IPA2025_BGD,redress_impact_change,Redress impact on usage: Changed service provider,float64,90,2,True
+IPA2025_BGD,redress_impact_stop,Redress impact on usage: Stopped using the service,float64,90,2,True
+IPA2025_BGD,redress_impact_none,Redress impact on usage: No impact,float64,90,3,True
+IPA2025_BGD,redress_impact_oth,"Impact on usage: Other, specify",object,1032,1,True
+IPA2025_BGD,redress_worst_different,Worst redress incident is different from last incident,float64,45,2,True
+IPA2025_BGD,redress_worst_when,When redress for the most serious incident was sought,float64,5,3,True
+IPA2025_BGD,redress_worst_challenge,Description of worst incident that redress was sought for,object,1032,4,True
+IPA2025_BGD,redress_worst_service,Service type involved in worst redress incident,float64,5,1,True
+IPA2025_BGD,redress_worst_service_oth,Specify other servicetype,object,1032,1,True
+IPA2025_BGD,redress_worst_who,Who worst redress report was made to,float64,5,3,True
+IPA2025_BGD,redress_worst_channel,Channel used to report worst redress incident,float64,5,2,True
+IPA2025_BGD,redress_worst_channel_pers,Channel used for worst redress: In-person,float32,5,2,True
+IPA2025_BGD,redress_worst_channel_email,Channel used for worst redress:  Email,float32,5,1,True
+IPA2025_BGD,redress_worst_channel_media,Channel used for worst redress: Social media,float32,5,1,True
+IPA2025_BGD,redress_worst_channel_phone,Channel used for worst redress: Phone call,float32,5,2,True
+IPA2025_BGD,redress_worst_channel_store,Channel used for worst redress: Comments on the Google Play/Apple store,float32,5,1,True
+IPA2025_BGD,redress_worst_channel_else,Channel used for worst redress: Had someone contact them on my behalf,float32,5,1,True
+IPA2025_BGD,redress_worst_channel_online,Channel used for worst redress: Online review,float32,5,1,True
+IPA2025_BGD,redress_worst_channel_chatbot,Channel used for worst redress: Chatbot,float32,5,1,True
+IPA2025_BGD,redress_worst_channel_oth,Other channel for worst redress,object,1032,1,True
+IPA2025_BGD,redress_worst_lostmoney,Worst redress incident involved loss of money,float64,5,2,True
+IPA2025_BGD,redress_worst_lostmoney_amt,Amount of money lost in worst redress incident,float32,3,3,True
+IPA2025_BGD,redress_worst_recovermoney,Money lost in redress incident was returned,float64,3,1,True
+IPA2025_BGD,redress_worst_howlong,Time it took to receive final response or outcome for worst redress incident,float64,5,3,True
+IPA2025_BGD,redress_worst_spentmoney_amnt,Money spent to resolve worst redress incident,float32,5,5,True
+IPA2025_BGD,redress_worst_satisfied,Satisfied with redress outcome of worst incident,float64,5,3,True
+IPA2025_BGD,redress_worst_impact,Worst redress incident impact on usage,float64,5,2,True
+IPA2025_BGD,redress_worst_impact_1,Redress (worst) impact on usage: Reduced use of the service,float32,2,1,True
+IPA2025_BGD,redress_worst_impact_2,Redress (worst) impact on usage: Stopped using the service,float32,0,0,True
+IPA2025_BGD,redress_worst_impact_3,Redress (worst) impact on usage: Changed service provider,float32,0,0,True
+IPA2025_BGD,redress_worst_impact_0,Redress (worst) impact on usage: No impact,float32,3,1,True
+IPA2025_BGD,redress_worst_impact_oth,Specify other,object,1032,1,True
+IPA2025_BGD,sq_challenges,Service quality challenges (12 months),object,1032,42,False
+IPA2025_BGD,sq_challenges_1,Experienced difficulty reaching customer care,int8,1032,2,False
+IPA2025_BGD,sq_challenges_2,Experienced poor network quality that impacted DFS usage,int8,1032,2,False
+IPA2025_BGD,sq_challenges_3,Experienced difficulty understanding service terms and conditions,int8,1032,2,False
+IPA2025_BGD,sq_challenges_4,Experienced difficulty navigating USSD menus,int8,1032,2,False
+IPA2025_BGD,sq_challenges_5,Experienced difficulty navigating mobile applications,int8,1032,2,False
+IPA2025_BGD,sq_challenges_6,Had to pay a fee to reach customer care,int8,1032,2,False
+IPA2025_BGD,sq_challenges_0,Did not experience any service quality challenge,int8,1032,2,False
+IPA2025_BGD,sq_challenges_oth,Other service quality challenge experienced,object,1032,1,False
+IPA2025_BGD,sq_freq_custcare,Difficulty reaching customer care - frequency (12 months),float64,74,4,False
+IPA2025_BGD,sq_freq_network,Poor network quality that impacted DFS usage - frequency (12 months),float64,333,5,False
+IPA2025_BGD,sq_freq_understand_stc,Difficulty understanding service terms and conditions - frequency (12 months),float64,61,4,False
+IPA2025_BGD,sq_freq_understand_ussd,Difficulty navigating USSD menus - frequency (12 months),float64,56,4,False
+IPA2025_BGD,sq_freq_understand_app,Difficulty navigating mobile applications - frequency (12 months),float64,80,5,False
+IPA2025_BGD,sq_freq_ccfee,Paid fee to reach customer care - frequency (12 months),float64,54,5,False
+IPA2025_BGD,sq_lost_money,Lost money due to difficulty understanding or using service (last time),float64,173,3,True
+IPA2025_BGD,sq_amnt,Amount of money lost due to difficulty understanding or using service,float32,10,9,False
+IPA2025_BGD,sq_fault,Provider should compensate for money lost due to service quality challenge,float64,10,2,False
+IPA2025_BGD,sq_redress_provider,Response to SQ challenge: Reported it directly to the company providing that ser,float64,10,2,True
+IPA2025_BGD,sq_redress_warn,"Response to SQ challenge: Warned others, including sharing with friends or famil",float64,10,2,True
+IPA2025_BGD,sq_redress_gov,"Response to SQ challenge: Reported it to a government agency, including the poli",float64,10,1,True
+IPA2025_BGD,sq_redress_ag,Response to SQ challenge: Reported it to an agent,float64,10,2,True
+IPA2025_BGD,sq_redress_none,Response to SQ challenge: Did not take any action,float64,10,2,True
+IPA2025_BGD,sq_redress_oth,"Response to SQ challenge: Other, specify",object,1032,1,True
+IPA2025_BGD,sq_redress,Sought formal redress for service quality challenge,float32,10,2,True
+IPA2025_BGD,sq_redress_satisfied,Satisfied with service quality redress outcome,float64,6,4,True
+IPA2025_BGD,lostmoney,Experienced non-illicit money loss (12 months),int8,1032,3,True
+IPA2025_BGD,lm_times,Non-illicit money loss - frequency (12 months),float64,35,3,True
+IPA2025_BGD,lm_type_wrongnr,Type of money loss: Sent to the wrong number,float64,35,3,True
+IPA2025_BGD,lm_type_missent,Type of money loss: Sent money that was not receieved,float64,35,2,True
+IPA2025_BGD,lm_type_stolen,Type of money loss: Someone accessed account and took money,float64,35,2,True
+IPA2025_BGD,lm_type_unclear,Type of money loss: Respondent does not know cause of deductions,float64,35,3,True
+IPA2025_BGD,lm_type_oth,"Type of money loss: Other, specify",object,1032,1,True
+IPA2025_BGD,lm_amnt,Amount of non-illicit money loss,float32,35,26,True
+IPA2025_BGD,lm_fault,Provider should compensate for non-illicit money loss,float64,35,2,True
+IPA2025_BGD,lm_redress,Sought redress for non-illicit money loss,float64,35,2,True
+IPA2025_BGD,lm_redress_satisfied,Satisfied with non-illicit money loss redress outcome,float64,12,4,True
+IPA2025_BGD,lm_sender,Sends money using payment services account,float64,1004,2,False
+IPA2025_BGD,lm_provider_warning,Extra verification step when sending money to new number/recipient,float64,513,2,False
+IPA2025_BGD,lm_mistake,Ever sent money to incorrect number,float64,513,3,False
+IPA2025_BGD,lm_mistake_redress,Was able to recover money that was sent to incorrect number,float64,110,2,True
+IPA2025_BGD,othchall,Experienced any other challenge (12 months),int8,1032,3,False
+IPA2025_BGD,othchall_index_1,Other challenges index (1),object,1032,2,False
+IPA2025_BGD,othchall_description_1,Description of other challenge (1),object,1032,3,False
+IPA2025_BGD,othchall_times_1,Other challenge - frequency (12 months) (1),float64,2,1,False
+IPA2025_BGD,othchall_amnt_1,Amount of money lost in other challenge (1),float32,2,2,False
+IPA2025_BGD,othchall_fault_1,Provider should compensate money lost in other challenge (1),float64,2,2,False
+IPA2025_BGD,othchall_redress_1,Sought redress to resolve other challenge (1),float64,2,1,True
+IPA2025_BGD,othchall_redress_satisfied_1,Satisfied with other challenge redress outcome (1),float64,0,0,True
+IPA2025_BGD,trust_privacy_dc,Trusts that keeps financial/transaction information safe: Mobile/Online loan com,int8,1032,6,True
+IPA2025_BGD,trust_privacy_mm,Trusts that keeps financial/transaction information safe: Mobile money companies,int8,1032,6,True
+IPA2025_BGD,trust_privacy_ag,Trusts that keeps financial/transaction information safe: Agents,int8,1032,6,True
+IPA2025_BGD,trust_privacy_mb,Trusts that keeps financial/transaction information safe: Mobile banking compani,int8,1032,6,True
+IPA2025_BGD,trust_help_dc,Trusts that helps resolve a challenge: Mobile/Online loan companies,int8,1032,5,True
+IPA2025_BGD,trust_help_mm,Trusts that helps resolve a challenge: Mobile money companies,int8,1032,6,True
+IPA2025_BGD,trust_help_ag,Trusts that helps resolve a challenge: Agents,int8,1032,5,True
+IPA2025_BGD,trust_help_mb,Trusts that helps resolve a challenge: Mobile banking companies,int8,1032,6,True
+IPA2025_BGD,trust_safe_dc,Trusts that money is secure from fraud or theft: Mobile/Online loan companies,int8,1032,5,True
+IPA2025_BGD,trust_safe_mm,Trusts that money is secure from fraud or theft: Mobile money companies,int8,1032,5,True
+IPA2025_BGD,trust_safe_ag,Trusts that money is secure from fraud or theft: Agents,int8,1032,5,True
+IPA2025_BGD,trust_safe_mb,Trusts that money is secure from fraud or theft: Mobile banking companies,int8,1032,5,True
+IPA2025_BGD,fl_q1,Suppose over the next 10 years the prices of the things you buy double. If your ,int8,1032,5,False
+IPA2025_BGD,fl_q2,Suppose you put money in the bank for two years and the bank agrees to add 15 pe,int8,1032,5,False
+IPA2025_BGD,fl_q3,Suppose you need to borrow 100 US dollars. Which is the lower amount to pay back,int8,1032,4,False
+IPA2025_BGD,fl_q4,"Imagine you have some money to invest. In your opinion, is it wiser to invest al",int8,1032,4,False
+IPA2025_BGD,fl_index,Financially literate,float32,1032,2,False
+IPA2025_BGD,fl_invest1,Made investment based on guidance of someone not known personally (e.g. celebrit,int8,1032,4,False
+IPA2025_BGD,fl_invest2,Likely to recommend investment decision based on celebrity or social media influ,int8,1032,7,False
+IPA2025_BGD,fh_fundsource,Main source of emergency funds,int8,1032,9,False
+IPA2025_BGD,fh_funds30,Difficulty to come up with emergency funds - 30 days,int8,1032,5,False
+IPA2025_BGD,fh_funds7,Difficulty to come up with emergency funds - 7 days,int8,1032,5,False
+IPA2025_BGD,finabuse_access,Partner or  household decision maker accessed financial account without permissi,float64,1026,4,False
+IPA2025_BGD,finabuse_savings,Partner or  household decision maker prevented access to funds (12 months),float64,1026,3,False
+IPA2025_BGD,finabuse_loan,Partner or  household decision maker took out loan in respondent's name without ,float64,1026,4,False
+IPA2025_BGD,finabuse_conflict,Conflict with partner or  household decision maker following financial disagreem,float64,1026,2,False
+IPA2025_BGD,key,Key,object,1032,1032,False
+IPA2025_BGD,skey,Short key,object,1032,1032,False
+IPA2025_BGD,text_audit,Text audit key,object,1032,1032,False
+IPA2025_BGD,providers_ps_1,bKash,float64,1004,2,False
+IPA2025_BGD,providers_ps_2,Nagad,float64,1004,2,False
+IPA2025_BGD,providers_ps_3,Rocket,float64,1004,2,False
+IPA2025_BGD,providers_ps_4,Upay,float64,1004,2,False
+IPA2025_BGD,providers_ps_5,Brac Bank,float64,1004,2,False
+IPA2025_BGD,providers_ps_6,Dutch-Bangla Bank Ltd (DBBL),float64,1004,2,False
+IPA2025_BGD,providers_ps_7,Islami Bank Bangladesh Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_8,City Bank,float64,1004,2,False
+IPA2025_BGD,providers_ps_9,Standard Chartered Bank,float64,1004,2,False
+IPA2025_BGD,providers_ps_10,United Commercial Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_11,NRBC Bank,float64,1004,2,False
+IPA2025_BGD,providers_ps_12,Agrani Bank,float64,1004,2,False
+IPA2025_BGD,providers_ps_13,Mutual Trust Bank,float64,1004,2,True
+IPA2025_BGD,providers_ps_14,AB Bank,float64,1004,2,False
+IPA2025_BGD,providers_ps_15,Sonali Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_17,Bank Asia Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_18,Janata Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_19,Al-Arafah Islami Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_20,Mercantile Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_21,Trust Bank Ltd,float64,1004,1,True
+IPA2025_BGD,providers_ps_22,NCC Bank,float64,1004,2,False
+IPA2025_BGD,providers_ps_23,Dhaka Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_24,LankaBangla Finance Ltd,float64,1004,1,False
+IPA2025_BGD,providers_ps_25,Exim Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_26,First Security Islami Bank Ltd,float64,1004,2,True
+IPA2025_BGD,providers_ps_27,IFIC Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_28,Modhumoti Bank Ltd,float64,1004,1,False
+IPA2025_BGD,providers_ps_29,ONE Bank Ltd,float64,1004,1,False
+IPA2025_BGD,providers_ps_30,Rupali Bank,float64,1004,2,False
+IPA2025_BGD,providers_ps_31,Premier Bank,float64,1004,1,False
+IPA2025_BGD,providers_ps_32,Prime Bank,float64,1004,2,False
+IPA2025_BGD,providers_ps_33,NATIONAL BANK Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_34,Pubali Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_35,Community Bank Bangladesh Ltd,float64,1004,1,False
+IPA2025_BGD,providers_ps_36,ICB Islamic Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_37,Jamuna Bank Ltd,float64,1004,1,False
+IPA2025_BGD,providers_ps_38,Midland Bank Ltd,float64,1004,1,False
+IPA2025_BGD,providers_ps_39,Southeast Bank Ltd,float64,1004,1,False
+IPA2025_BGD,providers_ps_40,Shahjalal Islami Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_41,Shimanto Bank Ltd,float64,1004,1,False
+IPA2025_BGD,providers_ps_42,Social Islami Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_43,Standard Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_44,Eastern Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_45,Premier Bank,float64,1004,1,False
+IPA2025_BGD,providers_ps_46,NRB Bank,float64,1004,1,False
+IPA2025_BGD,providers_ps_47,MEGHNA BANK Ltd,float64,1004,1,False
+IPA2025_BGD,providers_ps_48,Bangladesh Commerce Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_49,Uttara Bank Ltd,float64,1004,2,False
+IPA2025_BGD,providers_ps_50,BASIC Bank,float64,1004,2,False
+IPA2025_BGD,providers_ps__97,Other,float64,1004,2,False
+IPA2025_BGD,providers_dc_1,bKash Loan (Digital nano loan),float64,35,2,False
+IPA2025_BGD,providers_dc_2,BBL Shubidha,float64,35,2,False
+IPA2025_BGD,providers_dc_3,PrimeAgrim,float64,35,1,False
+IPA2025_BGD,providers_dc_4,e-Rin (Dhaka Bank),float64,35,2,False
+IPA2025_BGD,providers_dc__97,Other,float64,35,2,False
+IPA2025_BGD,N,,float32,1032,1,False
+IPA2025_BGD,n,,float32,1032,1,False
+IPA2025_BGD,age_grp3,Age,float32,1032,3,False
+IPA2025_BGD,age_1,Age 18-25,int8,1032,2,False
+IPA2025_BGD,age_2,Age 26-45,int8,1032,2,False
+IPA2025_BGD,age_3,Age 46+,int8,1032,2,False
+IPA2025_BGD,female,,float32,1032,2,False
+IPA2025_BGD,gender,Respondent gender,float32,1032,2,False
+IPA2025_BGD,educ,,float32,1032,3,False
+IPA2025_BGD,educ_1,Primary education or less,int8,1032,2,False
+IPA2025_BGD,educ_2,Some secondary education,int8,1032,2,False
+IPA2025_BGD,educ_3,Secondary education or more,int8,1032,2,False
+IPA2025_BGD,ppi_high,Poverty probability (high),float32,1032,2,False
+IPA2025_BGD,educ_1v2,,float32,473,2,False
+IPA2025_BGD,educ_2v3,,float32,839,2,False
+IPA2025_BGD,educ_3v1,,float32,752,2,False
+IPA2025_BGD,age_1v2,,float32,938,2,False
+IPA2025_BGD,age_2v3,,float32,715,2,False
+IPA2025_BGD,age_3v1,,float32,411,2,False
+IPA2025_BGD,phone_type,,float32,1026,3,False
+IPA2025_BGD,featurephone,Phone is a feature phone,float32,1032,3,False
+IPA2025_BGD,pin_sharing_other,Knows PIN: Other person apart from spouse,float32,323,2,True
+IPA2025_BGD,phone_sharing,Shares phone with someone else,float32,1026,2,True
+IPA2025_BGD,hh_relation_cat,,float32,1032,5,False
+IPA2025_BGD,marital_cat,,float32,1032,4,False
+IPA2025_BGD,selfemployed,Self-employed,float32,639,2,False
+IPA2025_BGD,prefers_ussd,,float32,739,2,False
+IPA2025_BGD,easy_c_ps,,float32,1004,4,False
+IPA2025_BGD,easy_c_dc,,float32,35,4,False
+IPA2025_BGD,difficult_compare_ps,Comparing prices of payment services is difficult,float32,1004,3,False
+IPA2025_BGD,difficult_compare_dc,Comparing prices of mobile loans is difficult,float32,35,3,False
+IPA2025_BGD,stopped_service,Stopped using a service provider,float32,1032,2,False
+IPA2025_BGD,compares_service,Compares price or services of providers,float32,1032,3,False
+IPA2025_BGD,num_providers_ps,Number of payment services providers used (12 months),float32,1032,8,False
+IPA2025_BGD,num_providers_dc,Number of mobile loan providers used (12 months),float32,1032,3,False
+IPA2025_BGD,many_providers_ps,,float32,1001,2,False
+IPA2025_BGD,many_providers_dc,,float32,31,2,False
+IPA2025_BGD,many_agents,,float32,1032,2,True
+IPA2025_BGD,ov_start_auto,,float32,7,2,False
+IPA2025_BGD,cc_payinfull_cat,,float32,66,4,False
+IPA2025_BGD,nm_credit_sacrifices_food,,float32,123,2,False
+IPA2025_BGD,nm_credit_sacrifices_debt,,float32,124,2,False
+IPA2025_BGD,nm_credit_sacrifices_assets,,float32,123,2,False
+IPA2025_BGD,nm_credit_sacrifices_school,,float32,123,2,False
+IPA2025_BGD,nm_credit_sacrifices_nonfood,,float32,124,2,False
+IPA2025_BGD,nm_credit_othdebt,,float32,123,2,False
+IPA2025_BGD,credit_coping_nr,,float32,125,5,False
+IPA2025_BGD,credit_coping_two,Used 2 or more debt coping strategies,float32,125,2,False
+IPA2025_BGD,credit_coping_three,Used 3 or more debt coping strategies,float32,125,2,False
+IPA2025_BGD,nr_agents,,float32,756,3,True
+IPA2025_BGD,ag_disclose_yn,Agent disclosed fee (at any point),float32,917,4,True
+IPA2025_BGD,ag_overcharged,,float32,917,2,True
+IPA2025_BGD,ag_discr_yn,,float32,917,4,False
+IPA2025_BGD,priceknowbefore,,float32,1004,5,False
+IPA2025_BGD,priceknowafter,,float32,1004,5,False
+IPA2025_BGD,priceknowever,,float32,1004,5,False
+IPA2025_BGD,priceknowbefore_never,,float32,1004,2,False
+IPA2025_BGD,priceknowafter_never,,float32,1004,1,False
+IPA2025_BGD,priceknow_never,,float32,1004,2,False
+IPA2025_BGD,defrauded_12mo_uncond,Lost money due to fraud (last 12 month),float32,1032,2,True
+IPA2025_BGD,fraud_12mo_uncond,Experienced fraud attempt (last 12 month),float32,1032,2,True
+IPA2025_BGD,defrauded_fakeapp_uncond,Lost money due to fraudulent fintech app,float32,1032,2,True
+IPA2025_BGD,morethanonce,,float32,213,2,False
+IPA2025_BGD,defrauded_redress_satisfied_cat,,float32,17,3,True
+IPA2025_BGD,fraud_formal_report,,float32,213,2,True
+IPA2025_BGD,fraud_action_any,,float32,213,2,True
+IPA2025_BGD,sq_challenge_12mo,,float32,1032,2,False
+IPA2025_BGD,sq_challenge_12mo_nopt,,float32,971,2,False
+IPA2025_BGD,sq_challenge_cc,Customer care challenge,float32,1032,2,False
+IPA2025_BGD,sq_challenge_service,Difficuly using/understanding service,float32,1032,2,False
+IPA2025_BGD,lm_mistake_uncond,,float32,1004,3,False
+IPA2025_BGD,redress_time2,Actual redress time,float32,90,5,True
+IPA2025_BGD,redress_time_expected2,Expected redress time,float32,90,5,True
+IPA2025_BGD,redress_impact,Redress incident had any impact on usage,float32,90,2,True
+IPA2025_BGD,redress_recovermoney_any,,float32,28,2,True
+IPA2025_BGD,redress_worst_recover_any,,float32,3,1,True
+IPA2025_BGD,redress_frequency,,float32,1032,3,True
+IPA2025_BGD,redress_dissatisfied,Somewhat or very satisfied with redress outcome,float32,90,2,True
+IPA2025_BGD,redress_satisfied_yes,,float32,90,2,True
+IPA2025_BGD,challenge_lostmoney,Lost money due to a challenge in the past 12 months,float32,1032,2,True
+IPA2025_BGD,sought_redress,Sought redress for challenge involving loss of funds,float32,170,2,True
+IPA2025_BGD,fh_funds30_difficult,Difficult to come up with emergency funds (30 days),float32,1032,4,False
+IPA2025_BGD,fh_funds30_difficult_pct,Difficult to come up with emergency funds (30 days),float32,1032,4,False
+IPA2025_BGD,fh_funds7_difficult,Difficult to come up with emergency funds (7 days),float32,1032,4,False
+IPA2025_BGD,fh_funds7_difficult_pct,Difficult to come up with emergency funds (7 days),float32,1032,4,False
+IPA2025_BGD,nm_trust_privacy_mm,,float32,1004,4,True
+IPA2025_BGD,nm_trust_help_mm,,float32,992,4,True
+IPA2025_BGD,nm_trust_safe_mm,,float32,1003,3,True
+IPA2025_BGD,nm_trust_privacy_mb,,float32,852,4,True
+IPA2025_BGD,nm_trust_help_mb,,float32,850,4,True
+IPA2025_BGD,nm_trust_safe_mb,,float32,874,3,True
+IPA2025_BGD,nm_trust_privacy_dc,,float32,883,4,True
+IPA2025_BGD,nm_trust_help_dc,,float32,866,4,True
+IPA2025_BGD,nm_trust_safe_dc,,float32,884,3,True
+IPA2025_BGD,nm_trust_privacy_ag,,float32,1001,4,True
+IPA2025_BGD,nm_trust_help_ag,,float32,998,4,True
+IPA2025_BGD,nm_trust_safe_ag,,float32,998,3,True
+IPA2025_BGD,trust_index_pca,Scores for component 1,float32,648,499,True
+IPA2025_BGD,trust_index,"Additive trust index (0-1, higher=more trust, DK/Refuse excluded via missing)",float32,1014,185,True
+IPA2025_BGD,trust_index_100,"Trust index, 0-100 scale (% of max, higher=more trust)",float32,1014,184,True
+IPA2025_BGD,trust_index_z,"Trust index, z-score (within-country: mean=0, sd=1, higher=more trust)",float32,1014,185,True
+IPA2025_BGD,trust_privacy_dc_alot,,float32,883,2,True
+IPA2025_BGD,trust_privacy_mm_alot,,float32,1004,2,True
+IPA2025_BGD,trust_privacy_ag_alot,,float32,1001,2,True
+IPA2025_BGD,trust_privacy_mb_alot,,float32,852,2,True
+IPA2025_BGD,trust_help_dc_alot,,float32,866,2,True
+IPA2025_BGD,trust_help_mm_alot,,float32,992,2,True
+IPA2025_BGD,trust_help_ag_alot,,float32,998,2,True
+IPA2025_BGD,trust_help_mb_alot,,float32,850,2,True
+IPA2025_BGD,trust_safe_dc_alot,,float32,884,2,True
+IPA2025_BGD,trust_safe_mm_alot,,float32,1003,2,True
+IPA2025_BGD,trust_safe_ag_alot,,float32,998,2,True
+IPA2025_BGD,trust_safe_mb_alot,,float32,874,2,True
+IPA2025_BGD,mb_trust_high,,float32,928,5,True
+IPA2025_BGD,mm_trust_high,,float32,1025,5,True
+IPA2025_BGD,dc_trust_high,,float32,954,5,True
+IPA2025_BGD,ag_trust_high,,float32,1026,5,True
+IPA2025_BGD,urban_pct,Urban data collection (%),float32,1032,2,False
+IPA2025_BGD,work_pay_acct_pct,Wage payment received through financial account (%),float32,401,2,False
+IPA2025_BGD,work_pay_phone_pct,Wage payment received through mobile phone (%),float32,401,2,False
+IPA2025_BGD,phone_pct,Used mobile phone in past 13 months (%),float32,1032,2,False
+IPA2025_BGD,phone_ownership_pct,Is the primary user of phone (%),float32,1026,2,False
+IPA2025_BGD,phone_smartphone_pct,Phone is a smartphone (%),float32,1026,2,False
+IPA2025_BGD,pin_know_pct,Able to change PIN/password on phone (%),float32,722,2,True
+IPA2025_BGD,pin_sharing_pct,Someone lese knows PIN/password of phone (%),float32,722,2,True
+IPA2025_BGD,pin_sharing_who_0_pct,Knows PIN/password: Spouse or Romantic Partner (%),float32,323,2,True
+IPA2025_BGD,pin_sharing_who_1_pct,Knows PIN/password: In-laws (%),float32,323,2,True
+IPA2025_BGD,pin_sharing_who_2_pct,Knows PIN/password: Parent (%),float32,323,2,True
+IPA2025_BGD,pin_sharing_who_3_pct,Knows PIN/password: Other household member (%),float32,323,2,True
+IPA2025_BGD,pin_sharing_who_4_pct,Knows PIN/password: Someone else  (%),float32,323,2,True
+IPA2025_BGD,dfs_acct_pct,Has an account (%),float32,1032,2,False
+IPA2025_BGD,dfs_ps_pct,"Used mobile phone to keep, save money, make payments, buy things, or to send or ",float32,1032,2,False
+IPA2025_BGD,dfs_mm_pct,Used mobile money (12 months) (%),float32,1032,2,False
+IPA2025_BGD,dfs_prepaid_pct,Used debit/ATM card (12 months) (%),float32,1032,2,False
+IPA2025_BGD,dfs_ag_pct,Used DFS agent (12 months) (%),float32,1032,2,True
+IPA2025_BGD,dfs_type_ps_pct,Used any payment service (%),float32,1032,2,False
+IPA2025_BGD,provider_ps_reason_1_pct,Least expensive (%),float32,1004,2,False
+IPA2025_BGD,provider_ps_reason_2_pct,Only option known or available (%),float32,1004,2,False
+IPA2025_BGD,provider_ps_reason_3_pct,Good customer service (%),float32,1004,2,False
+IPA2025_BGD,provider_ps_reason_4_pct,Respectful treatment (%),float32,1004,2,False
+IPA2025_BGD,provider_ps_reason_5_pct,My money is safe from fraud/scam (%),float32,1004,2,True
+IPA2025_BGD,provider_ps_reason_6_pct,Company is trustworthy (%),float32,1004,2,True
+IPA2025_BGD,provider_ps_reason_7_pct,Easy/quick access (%),float32,1004,2,False
+IPA2025_BGD,provider_ps_reason_8_pct,Fast transactions (%),float32,1004,2,False
+IPA2025_BGD,provider_ps_reason_9_pct,Person I am sending money to/ receiving money from uses this service (%),float32,1004,2,False
+IPA2025_BGD,provider_ps_reason_10_pct,A friend or family member uses this service (%),float32,1004,2,False
+IPA2025_BGD,provider_ps_reason_11_pct,I was already using this company for other services (%),float32,1004,2,False
+IPA2025_BGD,provider_ps_reason_12_pct,Linked to salary payment (%),float32,1004,2,False
+IPA2025_BGD,provider_ps_reason__97_pct,Other (%),float32,1004,2,False
+IPA2025_BGD,stopped_ps_reason_1_pct,Price (too expensive) (%),float32,255,2,False
+IPA2025_BGD,stopped_ps_reason_2_pct,Unexpected deductions/ fees (%),float32,255,2,False
+IPA2025_BGD,stopped_ps_reason_3_pct,Company is far away (%),float32,255,2,False
+IPA2025_BGD,stopped_ps_reason_4_pct,Company no longer in business (%),float32,255,2,False
+IPA2025_BGD,stopped_ps_reason_5_pct,Poor customer service (%),float32,255,2,False
+IPA2025_BGD,stopped_ps_reason_6_pct,Disrespectful treatment (%),float32,255,2,False
+IPA2025_BGD,stopped_ps_reason_7_pct,Fraud experience (%),float32,255,2,True
+IPA2025_BGD,stopped_ps_reason_8_pct,Better services offered by other company (%),float32,255,2,False
+IPA2025_BGD,stopped_ps_reason_9_pct,Problem with phone or account (%),float32,255,2,False
+IPA2025_BGD,stopped_ps_reason_10_pct,Low income flow (%),float32,255,2,False
+IPA2025_BGD,stopped_ps_reason_11_pct,No longer in need of services (%),float32,255,2,False
+IPA2025_BGD,stopped_ps_reason_12_pct,Poor network (%),float32,255,2,False
+IPA2025_BGD,stopped_ps_reason_13_pct,Outstanding debt with the company (%),float32,255,2,False
+IPA2025_BGD,stopped_ps_reason__97_pct,Other (%),float32,255,2,False
+IPA2025_BGD,notused_ps_able_pct,Not comfortable using this service by themselves (%),float32,137,2,False
+IPA2025_BGD,fraud_ever_pct,Experienced fraud attempt (ever) (%),float32,1032,2,True
+IPA2025_BGD,fraud_12mo_pct,Experienced fraud attempt (12 months) (%),float32,395,2,True
+IPA2025_BGD,fraud_ignore_1_pct,Fraud detection: The message comes from a regular number instead of a toll-free ,float32,213,2,True
+IPA2025_BGD,fraud_ignore_2_pct,"Fraud detection: The message containts poor spelling, grammar, or formatting. (%",float32,213,2,True
+IPA2025_BGD,fraud_ignore_3_pct,Fraud detection: The message asks for private information such as account number,float32,213,2,True
+IPA2025_BGD,fraud_ignore_4_pct,"Fraud detection: The message comes at unusual times, such as late at night. (%)",float32,213,2,True
+IPA2025_BGD,fraud_ignore_5_pct,Fraud detection: The message mentions transactions I haven't made or services I ,float32,213,2,True
+IPA2025_BGD,fraud_ignore_6_pct,Fraud detection: The sender incorrectly identifies me or doesn’t know my name. (,float32,213,2,True
+IPA2025_BGD,fraud_ignore_7_pct,Fraud detection: The message offers free money. (%),float32,213,2,True
+IPA2025_BGD,fraud_ignore_8_pct,Fraud detection:  rely on experiences shared by others about fraud (%),float32,213,2,True
+IPA2025_BGD,fraud_ignore_9_pct,Fraud detection: I follow warnings or advice from my bank or other trusted sourc,float32,213,2,True
+IPA2025_BGD,fraud_ignore_10_pct,"Fraud detection: I recognize that my bank contacts me through specific, secure c",float32,213,2,True
+IPA2025_BGD,fraud_ignore_11_pct,"Fraud detection: I trust my instincts, even if there’s no specific reason to dou",float32,213,2,True
+IPA2025_BGD,fraud_ignore_12_pct,Fraud detection: I check the veracity (truthfulness) of a message with the perso,float32,213,2,True
+IPA2025_BGD,fraud_detect_1_pct,Fraud detection skills: Intuition/own experience (%),float32,213,2,True
+IPA2025_BGD,fraud_detect_2_pct,Fraud detection skills: Family members/friends (%),float32,213,2,True
+IPA2025_BGD,fraud_detect_3_pct,Fraud detection skills: Social media (%),float32,213,2,True
+IPA2025_BGD,fraud_detect_4_pct,Fraud detection skills: SMS (%),float32,213,2,True
+IPA2025_BGD,fraud_detect_5_pct,Fraud detection skills: TV/Radio (%),float32,213,2,True
+IPA2025_BGD,fraud_detect_source_1_pct,Source of fraud detection skills: Government (%),float32,98,2,True
+IPA2025_BGD,fraud_detect_source_2_pct,Source of fraud detection skills: Service company (%),float32,98,2,True
+IPA2025_BGD,fraud_detect_source_3_pct,Source of fraud detection skills: Other consumers (%),float32,98,2,True
+IPA2025_BGD,defrauded_ever_pct,Experienced successful fraud (ever) (%),float32,1032,2,True
+IPA2025_BGD,defrauded_12mo_pct,Experienced successful fraud (12 months) (%),float32,128,2,True
+IPA2025_BGD,defrauded_fakeapp_pct,Lost money to fake or fraudulent smartphone application (%),float32,128,2,True
+IPA2025_BGD,defraud_psych_worried_pct,Impact of successful fraud:  I felt anxious or worried (%),float32,60,2,True
+IPA2025_BGD,defraud_psych_confidence_pct,Impact of successful fraud:  I lost confidence (%),float32,60,2,True
+IPA2025_BGD,defraud_psych_helpless_pct,Impact of successful fraud:  I felt helpless or vulnerable (%),float32,60,2,True
+IPA2025_BGD,defraud_psych_ashamed_pct,Impact of successful fraud:  I felt embarrassed or ashamed (%),float32,60,2,True
+IPA2025_BGD,defrauded_redress_pct,Sought redress for successful fraud (%),float32,60,2,True
+IPA2025_BGD,defrauded_response_1_pct,Successful fraud impact on usage: Stopped using this company (%),float32,128,2,True
+IPA2025_BGD,defrauded_response_2_pct,"Successful fraud impact on usage: Stopped using this service entirely, from any ",float32,128,2,True
+IPA2025_BGD,defrauded_response_3_pct,Successful fraud impact on usage: Decreased your usage of DFS across all service,float32,128,2,True
+IPA2025_BGD,defrauded_response_4_pct,Successful fraud impact on usage: Changed passoword or PIN (%),float32,128,2,True
+IPA2025_BGD,defrauded_response_5_pct,Became more cautious or vigilant (%),float32,128,2,True
+IPA2025_BGD,ag_reason_1_pct,Least expensive (%),float32,917,2,False
+IPA2025_BGD,ag_reason_2_pct,The agent is close to my home or work place (%),float32,917,2,True
+IPA2025_BGD,ag_reason_3_pct,Good customer service (%),float32,917,2,False
+IPA2025_BGD,ag_reason_4_pct,Respectful treatment (%),float32,917,2,False
+IPA2025_BGD,ag_reason_5_pct,Agent is respected or trustworthy (%),float32,917,2,True
+IPA2025_BGD,ag_reason_6_pct,Is available longer/ better hours (%),float32,917,2,False
+IPA2025_BGD,ag_reason_7_pct,Fast transactions (%),float32,917,2,False
+IPA2025_BGD,ag_reason_8_pct,Agent is a friend or family member (%),float32,917,2,True
+IPA2025_BGD,ag_reason_9_pct,A friend/ family member recommended this agent (%),float32,917,2,True
+IPA2025_BGD,ag_reason_10_pct,Has enough cash or float (%),float32,917,2,False
+IPA2025_BGD,ag_reason_11_pct,Offers all the companies/services (%),float32,917,2,False
+IPA2025_BGD,ag_reason_12_pct,First one tried (%),float32,917,2,False
+IPA2025_BGD,stopped_ag_reason_1_pct,Price (Expensive/Charged extra or unexpected fees) (%),float32,266,2,False
+IPA2025_BGD,stopped_ag_reason_3_pct,Too far away from home or work place (%),float32,266,2,False
+IPA2025_BGD,stopped_ag_reason_4_pct,No longer in business (%),float32,266,2,False
+IPA2025_BGD,stopped_ag_reason_5_pct,Poor customer service (%),float32,266,2,False
+IPA2025_BGD,stopped_ag_reason_6_pct,Disrespectful treatment (%),float32,266,2,False
+IPA2025_BGD,stopped_ag_reason_7_pct,Fraud experience (%),float32,266,2,True
+IPA2025_BGD,stopped_ag_reason_8_pct,Did not offer all the providers/services needed (%),float32,266,2,False
+IPA2025_BGD,stopped_ag_reason_9_pct,Problem with phone or account (%),float32,266,2,False
+IPA2025_BGD,stopped_ag_reason_10_pct,Low income flow (%),float32,266,2,False
+IPA2025_BGD,stopped_ag_reason_11_pct,Unreliable service (often closed / no float) (%),float32,266,2,False
+IPA2025_BGD,stopped_ag_reason_12_pct,Did not keep my financial information safe/private (%),float32,266,2,False
+IPA2025_BGD,stopped_ag_reason_13_pct,Long wait times (%),float32,266,2,False
+IPA2025_BGD,ag_oc_redress_pct,Sought redress for agent overcharging (%),float32,66,2,True
+IPA2025_BGD,ag_discrimination_never_pct,Agent discrimination - Never (%),float32,917,2,True
+IPA2025_BGD,ag_discrimination_sometimes_pct,Agent discrimination - Sometimes (%),float32,917,2,True
+IPA2025_BGD,ag_discrimination_often_pct,Agent discrimination -Often (%),float32,917,2,True
+IPA2025_BGD,loan_use_1_pct,Use of last loan: Regular business or agricultural expenses (%),float32,344,2,False
+IPA2025_BGD,loan_use_2_pct,"Use of last loan: Investment for business or agriculture, such as new equipment ",float32,344,2,False
+IPA2025_BGD,loan_use_3_pct,Use of last loan: To repay another debt (%),float32,344,2,False
+IPA2025_BGD,loan_use_4_pct,"Use of last loan: Emergencies, for example to pay for a medical procedure (%)",float32,344,2,False
+IPA2025_BGD,loan_use_5_pct,"Use of last loan: Social events, for example weddings or festivals (%)",float32,344,2,False
+IPA2025_BGD,loan_use_6_pct,"Use of last loan: Regular household expenses, for example school fees or bills (",float32,344,2,False
+IPA2025_BGD,loan_use_7_pct,"Use of last loan: Large household purchases, for example new a new appliance (%)",float32,344,2,False
+IPA2025_BGD,loan_use_9_pct,Use of last loan: Airtime (%),float32,344,2,False
+IPA2025_BGD,dc_repay_period_days_pct,Repayment period: Less than a week (%),float32,35,2,False
+IPA2025_BGD,dc_repay_period_weeks_pct,Repayment period: 1 week-1 month (%),float32,35,2,False
+IPA2025_BGD,dc_repay_period_months_pct,Repayment period: 3 months - 1 year (%),float32,35,2,False
+IPA2025_BGD,dc_repay_period_years_pct,Repayment period: More than a year (%),float32,35,2,False
+IPA2025_BGD,provider_dc_reason_1_pct,Least expensive/ affordable interest rates (%),float32,35,2,False
+IPA2025_BGD,provider_dc_reason_2_pct,Only option known or available (%),float32,35,2,False
+IPA2025_BGD,provider_dc_reason_3_pct,Good customer service (%),float32,35,2,False
+IPA2025_BGD,provider_dc_reason_4_pct,Respectful treatment (%),float32,35,2,False
+IPA2025_BGD,provider_dc_reason_5_pct,Money is safe from fraud/scam (%),float32,35,2,True
+IPA2025_BGD,provider_dc_reason_6_pct,Provider is trustworthy (%),float32,35,2,True
+IPA2025_BGD,provider_dc_reason_7_pct,Easy/quick access (%),float32,35,2,False
+IPA2025_BGD,provider_dc_reason_8_pct,Fast transactions (%),float32,35,2,False
+IPA2025_BGD,provider_dc_reason_9_pct,Better repayment terms (e.g. longer or more flexible) (%),float32,35,2,False
+IPA2025_BGD,provider_dc_reason_12_pct,Does not ask for collateral (%),float32,35,2,False
+IPA2025_BGD,dc_multiple_pct,Has more than one active mobile loan (%),float32,35,2,False
+IPA2025_BGD,dc_reminder_pct,Receieved payment reminders (last completed loan) (%),float32,35,2,False
+IPA2025_BGD,dc_repay_mode_1_pct,Repayment mode: Automatic deduction from your financial account. (%),float32,35,2,False
+IPA2025_BGD,dc_repay_mode_2_pct,Repayment mode: Manual payments from your financial account (%),float32,35,2,False
+IPA2025_BGD,dc_repay_mode_3_pct,Repayment mode: Cash payments (%),float32,35,2,False
+IPA2025_BGD,dc_repay_mode_0_pct,Repayment mode: No completed loans (%),float32,35,2,False
+IPA2025_BGD,dc_repay_early_pct,Repaid mobile loan early (last completed loan) (%),float32,28,2,False
+IPA2025_BGD,dc_discount_pct,Paid less in fees for early repayment (%),float32,23,2,False
+IPA2025_BGD,ov_notification_pct,Receieved notification about overdraft fee (%),float32,7,2,False
+IPA2025_BGD,ov_start_1_pct,Started overdraft: Signed up knowingly (%),float32,7,2,False
+IPA2025_BGD,ov_start_2_pct,"Started overdraft: Automatic enrollment, unaware (%)",float32,7,2,False
+IPA2025_BGD,intensity_bnpl_never_pct,Paid BNPL fee: Never (%),float32,37,2,False
+IPA2025_BGD,intensity_bnpl_sometimes_pct,Paid BNPL fee: Sometimes (%),float32,37,2,False
+IPA2025_BGD,intensity_bnpl_always_pct,Paid BNPL fee: Mostly/always (%),float32,37,2,False
+IPA2025_BGD,bnpl_surprisefee_pct,Charged unexpected fee for BNPL services (12 months) (%),float32,37,2,False
+IPA2025_BGD,credit_aware_1_pct,Property /asset seizure (%),float32,125,2,False
+IPA2025_BGD,credit_aware_2_pct,Forced payments /automatic deductions from account (%),float32,125,2,False
+IPA2025_BGD,credit_aware_3_pct,Credit bureau listing/Impact on credit score (%),float32,125,2,False
+IPA2025_BGD,credit_aware_4_pct,Account/service blocking (%),float32,125,2,False
+IPA2025_BGD,credit_aware_5_pct,Stress/anxiety (%),float32,125,2,False
+IPA2025_BGD,credit_aware_6_pct,More expensive future loans (%),float32,125,2,False
+IPA2025_BGD,credit_aware_7_pct,Harassment by debt collectors (%),float32,125,2,False
+IPA2025_BGD,credit_aware_8_pct,Arrest/police involvement (%),float32,125,2,True
+IPA2025_BGD,credit_aware_9_pct,Public humiliation (%),float32,125,2,False
+IPA2025_BGD,credit_harassment_phone_pct,Harassment from debt collector: Repeated phone calls or messages (%),float32,9,2,False
+IPA2025_BGD,credit_harassment_shaming_pct,"Harassment from debt collector:  Public shaming, including contacting friends or",float32,9,2,False
+IPA2025_BGD,credit_harassment_legal_pct,Harassment from debt collector: Threats of legal action (%),float32,9,2,False
+IPA2025_BGD,credit_harassment_home_pct,Harassment from debt collector: Phyiscal intimidation or home visits (%),float32,9,2,False
+IPA2025_BGD,pricinginfo_ps_0_pct,Learns PS prices: Does not know prices (%),float32,1004,2,False
+IPA2025_BGD,pricinginfo_ps_1_pct,"Learns PS prices: Online, provider's website (%)",float32,1004,2,False
+IPA2025_BGD,pricinginfo_ps_2_pct,"Learns PS prices: Online, another website (%)",float32,1004,2,False
+IPA2025_BGD,pricinginfo_ps_3_pct,Learns PS prices: App or USSD menu before transaction (%),float32,1004,2,False
+IPA2025_BGD,pricinginfo_ps_4_pct,Learns PS prices: Receipt or notification after completing transaction (%),float32,1004,2,False
+IPA2025_BGD,pricinginfo_ps_5_pct,Learns PS prices: Friends or family (%),float32,1004,2,False
+IPA2025_BGD,pricinginfo_ps_6_pct,Learns PS prices: Customer care representatives (any channel) (%),float32,1004,2,False
+IPA2025_BGD,pricinginfo_ps_7_pct,"Learns PS prices: Agent, including posted price list at agent location (%)",float32,1004,2,True
+IPA2025_BGD,pricinginfo_ps_8_pct,Work (%),float32,1004,2,False
+IPA2025_BGD,pricinginfo_ps_9_pct,Advertisements (%),float32,1004,2,False
+IPA2025_BGD,pricinginfo_ps__97_pct,Other way of learning ML prices (%),float32,1004,2,False
+IPA2025_BGD,pricinginfo_dc_1_pct,"Learns ML prices: Online, provider's website (%)",float32,35,2,False
+IPA2025_BGD,pricinginfo_dc_2_pct,"Learns ML prices: Online, another website (%)",float32,35,2,False
+IPA2025_BGD,pricinginfo_dc_3_pct,Learns ML prices: App or USSD menu before transaction (%),float32,35,2,False
+IPA2025_BGD,pricinginfo_dc_4_pct,Learns ML prices:  Receipt or notification after completing transaction or fee i,float32,35,2,False
+IPA2025_BGD,pricinginfo_dc_5_pct,Learns ML prices: Friends or family (%),float32,35,2,False
+IPA2025_BGD,pricinginfo_dc_6_pct,Learns ML prices: Customer care representatives (any channel) (%),float32,35,2,False
+IPA2025_BGD,pricinginfo_dc_7_pct,"Learns ML prices: Agent, including posted price list at agent location (%)",float32,35,2,True
+IPA2025_BGD,pricinginfo_dc_9_pct,Advertisements (%),float32,35,2,False
+IPA2025_BGD,pricinginfo_cc_0_pct,Learns CC prices: Does not know prices (%),float32,66,2,False
+IPA2025_BGD,pricinginfo_cc_1_pct,"Learns CC prices: Online, provider's website (%)",float32,66,2,False
+IPA2025_BGD,pricinginfo_cc_2_pct,"Learns CC prices: Online, another website (%)",float32,66,2,False
+IPA2025_BGD,pricinginfo_cc_3_pct,Learns CC prices: App or USSD menu before transaction (%),float32,66,2,False
+IPA2025_BGD,pricinginfo_cc_4_pct,Learns CC prices:  Receipt or notification after completing transaction or fee i,float32,66,2,False
+IPA2025_BGD,pricinginfo_cc_5_pct,Learns CC prices: Friends or family (%),float32,66,2,False
+IPA2025_BGD,pricinginfo_cc_6_pct,Learns CC prices: Customer care representatives (any channel) (%),float32,66,2,False
+IPA2025_BGD,pricinginfo_cc_7_pct,"Learns CC prices: Agent, including posted price list at agent location (%)",float32,66,2,True
+IPA2025_BGD,pricinginfo_cc_8_pct,Work (%),float32,66,2,False
+IPA2025_BGD,pricinginfo_cc_9_pct,Advertisements (%),float32,66,2,False
+IPA2025_BGD,pricinginfo_cc__97_pct,Other way of learning ML prices (%),float32,66,2,False
+IPA2025_BGD,pricinginfo_ov_0_pct,Learns OV prices: Does not know prices (%),float32,7,2,False
+IPA2025_BGD,pricinginfo_ov_1_pct,"Learns OV prices: Online, provider's website (%)",float32,7,2,False
+IPA2025_BGD,pricinginfo_ov_2_pct,"Learns OV prices: Online, another website (%)",float32,7,2,False
+IPA2025_BGD,pricinginfo_ov_3_pct,Learns OV prices: App or USSD menu before transaction (%),float32,7,2,False
+IPA2025_BGD,pricinginfo_ov_4_pct,Learns OV prices:  Receipt or notification after completing transaction or fee i,float32,7,2,False
+IPA2025_BGD,pricinginfo_ov_6_pct,Learns OV prices: Customer care representatives (any channel) (%),float32,7,2,False
+IPA2025_BGD,pricinginfo_ov_7_pct,"Learns OV prices: Agent, including posted price list at agent location (%)",float32,7,2,True
+IPA2025_BGD,pricinginfo_ov_9_pct,Advertisements (%),float32,7,2,False
+IPA2025_BGD,pricinginfo_bnpl_0_pct,Learns BNPL prices: Does not know prices (%),float32,37,2,False
+IPA2025_BGD,pricinginfo_bnpl_1_pct,"Learns BNPL prices: Online, provider's website (%)",float32,37,2,False
+IPA2025_BGD,pricinginfo_bnpl_2_pct,"Learns BNPL prices: Online, another website (%)",float32,37,2,False
+IPA2025_BGD,pricinginfo_bnpl_3_pct,Learns BNPL prices: App or USSD menu before transaction (%),float32,37,2,False
+IPA2025_BGD,pricinginfo_bnpl_4_pct,Learns BNPL prices:  Receipt or notification after completing transaction or fee,float32,37,2,False
+IPA2025_BGD,pricinginfo_bnpl_5_pct,Learns BNPL prices: Friends or family (%),float32,37,2,False
+IPA2025_BGD,pricinginfo_bnpl_6_pct,Learns BNPL prices: Customer care representatives (any channel) (%),float32,37,2,False
+IPA2025_BGD,uf_byprovider_provider_pct,"Unclear fee was charged by provider
+ (%)",float32,46,2,False
+IPA2025_BGD,uf_redress_pct,Sought formal redress for unclear fee (%),float32,124,2,True
+IPA2025_BGD,redress_12mo_pct,Sought redress for an issue in the past 12 months (%),float32,1032,2,True
+IPA2025_BGD,redress_channel_pers_pct,Channel used for redress: In-person (%),float32,90,2,True
+IPA2025_BGD,redress_channel_email_pct,Channel used for redress:  Email (%),float32,90,2,True
+IPA2025_BGD,redress_channel_media_pct,Channel used for redress: Social media (%),float32,90,2,True
+IPA2025_BGD,redress_channel_phone_pct,Channel used for redress: Phone call (%),float32,90,2,True
+IPA2025_BGD,redress_channel_else_pct,Channel used for redress: Had someone contact them on my behalf (%),float32,90,2,True
+IPA2025_BGD,redress_spentmoney_pct,Spent money to resolve redress incident (%),float32,90,2,True
+IPA2025_BGD,redress_impact_reduce_pct,Redress impact on usage: Reduced use of the service (%),float32,90,2,True
+IPA2025_BGD,redress_impact_change_pct,Redress impact on usage: Changed service provider (%),float32,90,2,True
+IPA2025_BGD,redress_impact_stop_pct,Redress impact on usage: Stopped using the service (%),float32,90,2,True
+IPA2025_BGD,redress_worst_different_pct,Worst redress incident is different from last incident (%),float32,45,2,True
+IPA2025_BGD,redress_worst_channel_pers_pct,Channel used for worst redress: In-person (%),float32,5,2,True
+IPA2025_BGD,redress_worst_channel_phone_pct,Channel used for worst redress: Phone call (%),float32,5,2,True
+IPA2025_BGD,redress_worst_lostmoney_pct,Worst redress incident involved loss of money (%),float32,5,2,True
+IPA2025_BGD,redress_worst_impact_pct,Worst redress incident impact on usage (%),float32,5,2,True
+IPA2025_BGD,sq_challenges_1_pct,Experienced difficulty reaching customer care (%),float32,1032,2,False
+IPA2025_BGD,sq_challenges_2_pct,Experienced poor network quality that impacted DFS usage (%),float32,1032,2,False
+IPA2025_BGD,sq_challenges_3_pct,Experienced difficulty understanding service terms and conditions (%),float32,1032,2,False
+IPA2025_BGD,sq_challenges_4_pct,Experienced difficulty navigating USSD menus (%),float32,1032,2,False
+IPA2025_BGD,sq_challenges_5_pct,Experienced difficulty navigating mobile applications (%),float32,1032,2,False
+IPA2025_BGD,sq_challenges_6_pct,Had to pay a fee to reach customer care (%),float32,1032,2,False
+IPA2025_BGD,sq_challenges_0_pct,Did not experience any service quality challenge (%),float32,1032,2,False
+IPA2025_BGD,sq_fault_pct,Provider should compensate for money lost due to service quality challenge (%),float32,10,2,False
+IPA2025_BGD,sq_redress_provider_pct,Response to SQ challenge: Reported it directly to the company providing that ser,float32,10,2,True
+IPA2025_BGD,sq_redress_warn_pct,"Response to SQ challenge: Warned others, including sharing with friends or famil",float32,10,2,True
+IPA2025_BGD,sq_redress_ag_pct,Response to SQ challenge: Reported it to an agent (%),float32,10,2,True
+IPA2025_BGD,sq_redress_none_pct,Response to SQ challenge: Did not take any action (%),float32,10,2,True
+IPA2025_BGD,sq_redress_pct,Sought formal redress for service quality challenge (%),float32,10,2,True
+IPA2025_BGD,lm_type_missent_pct,Type of money loss: Sent money that was not receieved (%),float32,35,2,True
+IPA2025_BGD,lm_type_stolen_pct,Type of money loss: Someone accessed account and took money (%),float32,35,2,True
+IPA2025_BGD,lm_fault_pct,Provider should compensate for non-illicit money loss (%),float32,35,2,True
+IPA2025_BGD,lm_redress_pct,Sought redress for non-illicit money loss (%),float32,35,2,True
+IPA2025_BGD,lm_sender_pct,Sends money using payment services account (%),float32,1004,2,False
+IPA2025_BGD,lm_provider_warning_pct,Extra verification step when sending money to new number/recipient (%),float32,513,2,False
+IPA2025_BGD,lm_mistake_redress_pct,Was able to recover money that was sent to incorrect number (%),float32,110,2,True
+IPA2025_BGD,othchall_fault_1_pct,Provider should compensate money lost in other challenge (1) (%),float32,2,2,False
+IPA2025_BGD,fl_index_pct,Financially literate (%),float32,1032,2,False
+IPA2025_BGD,finabuse_conflict_pct,Conflict with partner or  household decision maker following financial disagreem,float32,1026,2,False
+IPA2025_BGD,providers_ps_1_pct,bKash (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_2_pct,Nagad (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_3_pct,Rocket (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_4_pct,Upay (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_5_pct,Brac Bank (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_6_pct,Dutch-Bangla Bank Ltd (DBBL) (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_7_pct,Islami Bank Bangladesh Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_8_pct,City Bank (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_9_pct,Standard Chartered Bank (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_10_pct,United Commercial Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_11_pct,NRBC Bank (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_12_pct,Agrani Bank (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_13_pct,Mutual Trust Bank (%),float32,1004,2,True
+IPA2025_BGD,providers_ps_14_pct,AB Bank (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_15_pct,Sonali Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_17_pct,Bank Asia Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_18_pct,Janata Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_19_pct,Al-Arafah Islami Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_20_pct,Mercantile Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_22_pct,NCC Bank (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_23_pct,Dhaka Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_25_pct,Exim Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_26_pct,First Security Islami Bank Ltd (%),float32,1004,2,True
+IPA2025_BGD,providers_ps_27_pct,IFIC Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_30_pct,Rupali Bank (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_32_pct,Prime Bank (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_33_pct,NATIONAL BANK Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_34_pct,Pubali Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_36_pct,ICB Islamic Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_40_pct,Shahjalal Islami Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_42_pct,Social Islami Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_43_pct,Standard Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_44_pct,Eastern Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_48_pct,Bangladesh Commerce Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_49_pct,Uttara Bank Ltd (%),float32,1004,2,False
+IPA2025_BGD,providers_ps_50_pct,BASIC Bank (%),float32,1004,2,False
+IPA2025_BGD,providers_ps__97_pct,Other (%),float32,1004,2,False
+IPA2025_BGD,providers_dc_1_pct,bKash Loan (Digital nano loan) (%),float32,35,2,False
+IPA2025_BGD,providers_dc_2_pct,BBL Shubidha (%),float32,35,2,False
+IPA2025_BGD,providers_dc_4_pct,e-Rin (Dhaka Bank) (%),float32,35,2,False
+IPA2025_BGD,providers_dc__97_pct,Other (%),float32,35,2,False
+IPA2025_BGD,age_1_pct,Age 18-25 (%),float32,1032,2,False
+IPA2025_BGD,age_2_pct,Age 26-45 (%),float32,1032,2,False
+IPA2025_BGD,age_3_pct,Age 46+ (%),float32,1032,2,False
+IPA2025_BGD,female_pct, (%),float32,1032,2,False
+IPA2025_BGD,educ_1_pct,Primary education or less (%),float32,1032,2,False
+IPA2025_BGD,educ_2_pct,Some secondary education (%),float32,1032,2,False
+IPA2025_BGD,educ_3_pct,Secondary education or more (%),float32,1032,2,False
+IPA2025_BGD,ppi_high_pct,Poverty probability (high) (%),float32,1032,2,False
+IPA2025_BGD,educ_1v2_pct, (%),float32,473,2,False
+IPA2025_BGD,educ_2v3_pct, (%),float32,839,2,False
+IPA2025_BGD,educ_3v1_pct, (%),float32,752,2,False
+IPA2025_BGD,age_1v2_pct, (%),float32,938,2,False
+IPA2025_BGD,age_2v3_pct, (%),float32,715,2,False
+IPA2025_BGD,age_3v1_pct, (%),float32,411,2,False
+IPA2025_BGD,pin_sharing_other_pct,Knows PIN: Other person apart from spouse (%),float32,323,2,True
+IPA2025_BGD,phone_sharing_pct,Shares phone with someone else (%),float32,1026,2,True
+IPA2025_BGD,selfemployed_pct,Self-employed (%),float32,639,2,False
+IPA2025_BGD,prefers_ussd_pct, (%),float32,739,2,False
+IPA2025_BGD,stopped_service_pct,Stopped using a service provider (%),float32,1032,2,False
+IPA2025_BGD,many_providers_ps_pct, (%),float32,1001,2,False
+IPA2025_BGD,many_providers_dc_pct, (%),float32,31,2,False
+IPA2025_BGD,many_agents_pct, (%),float32,1032,2,True
+IPA2025_BGD,ov_start_auto_pct, (%),float32,7,2,False
+IPA2025_BGD,nm_credit_sacrifices_food_pct, (%),float32,123,2,False
+IPA2025_BGD,nm_credit_sacrifices_debt_pct, (%),float32,124,2,False
+IPA2025_BGD,nm_credit_sacrifices_assets_pct, (%),float32,123,2,False
+IPA2025_BGD,nm_credit_sacrifices_school_pct, (%),float32,123,2,False
+IPA2025_BGD,nm_credit_sacrifices_nonfood_pct, (%),float32,124,2,False
+IPA2025_BGD,nm_credit_othdebt_pct, (%),float32,123,2,False
+IPA2025_BGD,credit_coping_two_pct,Used 2 or more debt coping strategies (%),float32,125,2,False
+IPA2025_BGD,credit_coping_three_pct,Used 3 or more debt coping strategies (%),float32,125,2,False
+IPA2025_BGD,ag_overcharged_pct, (%),float32,917,2,True
+IPA2025_BGD,priceknowbefore_never_pct, (%),float32,1004,2,False
+IPA2025_BGD,priceknow_never_pct, (%),float32,1004,2,False
+IPA2025_BGD,defrauded_12mo_uncond_pct,Lost money due to fraud (last 12 month) (%),float32,1032,2,True
+IPA2025_BGD,fraud_12mo_uncond_pct,Experienced fraud attempt (last 12 month) (%),float32,1032,2,True
+IPA2025_BGD,defrauded_fakeapp_uncond_pct,Lost money due to fraudulent fintech app (%),float32,1032,2,True
+IPA2025_BGD,morethanonce_pct, (%),float32,213,2,False
+IPA2025_BGD,fraud_formal_report_pct, (%),float32,213,2,True
+IPA2025_BGD,fraud_action_any_pct, (%),float32,213,2,True
+IPA2025_BGD,sq_challenge_12mo_pct, (%),float32,1032,2,False
+IPA2025_BGD,sq_challenge_12mo_nopt_pct, (%),float32,971,2,False
+IPA2025_BGD,sq_challenge_cc_pct,Customer care challenge (%),float32,1032,2,False
+IPA2025_BGD,sq_challenge_service_pct,Difficuly using/understanding service (%),float32,1032,2,False
+IPA2025_BGD,redress_impact_pct,Redress incident had any impact on usage (%),float32,90,2,True
+IPA2025_BGD,redress_recovermoney_any_pct, (%),float32,28,2,True
+IPA2025_BGD,redress_dissatisfied_pct,Somewhat or very satisfied with redress outcome (%),float32,90,2,True
+IPA2025_BGD,redress_satisfied_yes_pct, (%),float32,90,2,True
+IPA2025_BGD,challenge_lostmoney_pct,Lost money due to a challenge in the past 12 months (%),float32,1032,2,True
+IPA2025_BGD,sought_redress_pct,Sought redress for challenge involving loss of funds (%),float32,170,2,True
+IPA2025_BGD,trust_privacy_dc_alot_pct, (%),float32,883,2,True
+IPA2025_BGD,trust_privacy_mm_alot_pct, (%),float32,1004,2,True
+IPA2025_BGD,trust_privacy_ag_alot_pct, (%),float32,1001,2,True
+IPA2025_BGD,trust_privacy_mb_alot_pct, (%),float32,852,2,True
+IPA2025_BGD,trust_help_dc_alot_pct, (%),float32,866,2,True
+IPA2025_BGD,trust_help_mm_alot_pct, (%),float32,992,2,True
+IPA2025_BGD,trust_help_ag_alot_pct, (%),float32,998,2,True
+IPA2025_BGD,trust_help_mb_alot_pct, (%),float32,850,2,True
+IPA2025_BGD,trust_safe_dc_alot_pct, (%),float32,884,2,True
+IPA2025_BGD,trust_safe_mm_alot_pct, (%),float32,1003,2,True
+IPA2025_BGD,trust_safe_ag_alot_pct, (%),float32,998,2,True
+IPA2025_BGD,trust_safe_mb_alot_pct, (%),float32,874,2,True
+IPA2025_BGD,pricinginfo_ps_97,,float32,1004,2,False
+IPA2025_BGD,pricinginfo_dc_97,,float32,35,1,False
+IPA2025_BGD,pricinginfo_cc_97,,float32,66,2,False
+IPA2025_BGD,pricinginfo_ov_97,,float32,7,1,False
+IPA2025_BGD,pricinginfo_bnpl_97,,float32,37,1,False
+IPA2025_BGD,pinfo_ps_1,,float32,1004,2,False
+IPA2025_BGD,pinfo_ps_2,,float32,1004,2,False
+IPA2025_BGD,pinfo_ps_3,,float32,1004,2,False
+IPA2025_BGD,pinfo_ps_4,,float32,1004,2,False
+IPA2025_BGD,pinfo_ps_5,,float32,1004,2,False
+IPA2025_BGD,pinfo_ps_6,,float32,1004,2,False
+IPA2025_BGD,pinfo_dc_1,,float32,35,1,False
+IPA2025_BGD,pinfo_dc_2,,float32,35,2,False
+IPA2025_BGD,pinfo_dc_3,,float32,35,2,False
+IPA2025_BGD,pinfo_dc_4,,float32,35,2,False
+IPA2025_BGD,pinfo_dc_5,,float32,35,2,False
+IPA2025_BGD,pinfo_dc_6,,float32,35,2,False
+IPA2025_BGD,pinfo_cc_1,,float32,66,2,False
+IPA2025_BGD,pinfo_cc_2,,float32,66,2,False
+IPA2025_BGD,pinfo_cc_3,,float32,66,2,False
+IPA2025_BGD,pinfo_cc_4,,float32,66,2,False
+IPA2025_BGD,pinfo_cc_5,,float32,66,2,False
+IPA2025_BGD,pinfo_cc_6,,float32,66,2,False
+IPA2025_BGD,pinfo_ov_1,,float32,7,2,False
+IPA2025_BGD,pinfo_ov_2,,float32,7,2,False
+IPA2025_BGD,pinfo_ov_3,,float32,7,2,False
+IPA2025_BGD,pinfo_ov_4,,float32,7,2,False
+IPA2025_BGD,pinfo_ov_5,,float32,7,2,False
+IPA2025_BGD,pinfo_ov_6,,float32,7,2,False
+IPA2025_BGD,pinfo_bnpl_1,,float32,37,2,False
+IPA2025_BGD,pinfo_bnpl_2,,float32,37,2,False
+IPA2025_BGD,pinfo_bnpl_3,,float32,37,2,False
+IPA2025_BGD,pinfo_bnpl_4,,float32,37,2,False
+IPA2025_BGD,pinfo_bnpl_5,,float32,37,2,False
+IPA2025_BGD,pinfo_bnpl_6,,float32,37,2,False
+IPA2025_BGD,defrauded_amnt_12mo_w,"defrauded_amnt_12mo, Winsorized fraction .05, high only",float32,60,30,True
+IPA2025_BGD,defrauded_amnt_w,"defrauded_amnt, Winsorized fraction .05, high only",float32,60,33,True
+IPA2025_BGD,num_agents_used_w,"num_agents_used, Winsorized fraction .05, high only",float64,917,16,True
+IPA2025_BGD,uf_amt_12mo_w,"uf_amt_12mo, Winsorized fraction .05, high only",float32,124,33,False
+IPA2025_BGD,uf_amt_w,"uf_amt, Winsorized fraction .05, high only",float32,124,37,False
+IPA2025_BGD,dc_amount_w,"dc_amount, Winsorized fraction .05, high only",float32,35,18,False
+IPA2025_BGD,lm_amnt_w,"lm_amnt, Winsorized fraction .05, high only",float32,35,25,False
+IPA2025_BGD,redress_lostmoney_amt_w,"redress_lostmoney_amt, Winsorized fraction .05, high only",float32,28,20,True
+IPA2025_BGD,fraud_channel_media,,float32,213,2,True
+IPA2025_BGD,fraud_channel_phone,,float32,213,2,True
+IPA2025_BGD,fraud_channel_email,,float32,213,1,True
+IPA2025_BGD,fraud_channel_sms,,float32,213,2,True
+IPA2025_BGD,fraud_channel_app,,float32,213,2,True
+IPA2021_BGD,hh_indoor,Household or indoor market,object,605,2,False
+IPA2021_BGD,knowresp_2,Do you know the beneficiary?,float64,23,1,False
+IPA2021_BGD,givenumber_2,Do you have the number of the beneficiary?,float64,23,1,False
+IPA2021_BGD,finalnumber,Final Phone number that was used to reach the beneficiary,object,605,1,False
+IPA2021_BGD,phone_response,What was the initial response?,int8,605,1,False
+IPA2021_BGD,resp_full_name,resp_full_name What is your full name?,object,605,1,False
+IPA2021_BGD,fin_trans,"fin_trans In the past 90 days, have you used a phone to make any financial trans",int8,605,2,False
+IPA2021_BGD,fin_trans_agent,"fin_trans_agent In the past 90 days, have you made a financial transaction using",int8,605,2,True
+IPA2021_BGD,reason_notrans,reason_notrans Why did not you use mobile money in the past 90 days?,float64,0,0,False
+IPA2021_BGD,reason_notrans_oth_eng,reason_notrans_oth_eng,object,605,1,False
+IPA2021_BGD,consent,"consent If I have answered all your questions, do you agree to participate in th",int8,605,1,False
+IPA2021_BGD,refusal_reason,refusal_reason Why did the respondent refuse to participate in the survey?,float64,0,0,False
+IPA2021_BGD,refusal_reason_oth_eng,refusal_reason_oth_eng,object,605,1,False
+IPA2021_BGD,consent_audio,consent_audio Do you consent to a possible audio recording?,int8,605,2,False
+IPA2021_BGD,division,In which division you are currently living in?,object,605,7,False
+IPA2021_BGD,district,In which district you are currently living in?,object,605,38,False
+IPA2021_BGD,upazila,In which upazila you are currently living in?,object,605,120,False
+IPA2021_BGD,upazila_oth_eng,upazila_oth_eng,object,605,1,False
+IPA2021_BGD,union,In which union you are currently living in?,object,605,357,False
+IPA2021_BGD,union_oth_eng,union_oth_eng,object,605,1,False
+IPA2021_BGD,resp_edu,resp_edu Completed education,int8,605,11,False
+IPA2021_BGD,headhousehold,headhousehold Are you the head of this household?,int8,605,2,False
+IPA2021_BGD,hhh_name,hhh_name What is the name of the HH head?,object,605,1,False
+IPA2021_BGD,hhh_relation,hhh_relation What is your relationship to HH Head ${hhh_name}?,float64,274,12,False
+IPA2021_BGD,hhh_relation_oth_eng,hhh_relation_oth_eng,object,605,3,False
+IPA2021_BGD,hh_members,hh_members How many members do you have in your household?,int8,605,17,False
+IPA2021_BGD,hh_members_adult,hh_members_adult How many adult members do you have in your household?,int8,605,12,False
+IPA2021_BGD,hh_members_child,hh_members_child How many child members do you have in your household?,int8,605,9,False
+IPA2021_BGD,total_member,Household member,object,605,17,False
+IPA2021_BGD,mob_money_own,mob_money_own Do you have a mobile money account in your name?,int8,605,2,False
+IPA2021_BGD,mob_bank_trans,mob_bank_trans Have you ever made a mobile banking transaction using a phone?,int8,605,2,False
+IPA2021_BGD,mob_bank_own,mob_bank_own Do you have a mobile banking account in your name?,float64,30,2,False
+IPA2021_BGD,mob_loan_ever,mob_loan_ever Have you ever taken a loan using your mobile phone?,int8,605,1,False
+IPA2021_BGD,reasons_agent,reasons_agent What are the main reasons you don't use a personal mobile money or,object,605,33,True
+IPA2021_BGD,reasons_agent_1,Not sure what it is/ don't know what it is used for,float64,138,2,True
+IPA2021_BGD,reasons_agent_2,Don't have a mobile phone,float64,138,2,True
+IPA2021_BGD,reasons_agent_4,Network outages/ unreliable network/ too much down time,float64,138,1,True
+IPA2021_BGD,reasons_agent_5,I tried but could not figure out how / The menus are too confusing,float64,138,2,True
+IPA2021_BGD,reasons_agent_6,Don't have the right documents,float64,138,2,True
+IPA2021_BGD,reasons_agent_7,Transaction fees are too high/ Too expensive,float64,138,2,True
+IPA2021_BGD,reasons_agent_8,I've heard bad things about mobile financial services,float64,138,2,True
+IPA2021_BGD,reasons_agent_9,I might get scammed,float64,138,2,True
+IPA2021_BGD,reasons_agent_10,Don't trust providers/banks,float64,138,1,True
+IPA2021_BGD,reasons_agent_11,My money was lost/stolen when I used these services,float64,138,2,True
+IPA2021_BGD,reasons_agent_12,It's too new,float64,138,2,True
+IPA2021_BGD,reasons_agent_13,Poor customer care,float64,138,2,True
+IPA2021_BGD,reasons_agent_14,No one I need to send money to/ receive money from uses mobile money,float64,138,2,True
+IPA2021_BGD,reasons_agent_15,Don't see the use/ need,float64,138,2,True
+IPA2021_BGD,reasons_agent_16,No reason just hasn't tried it,float64,138,2,True
+IPA2021_BGD,reasons_agent_17,Prefer to use cash,float64,138,2,True
+IPA2021_BGD,internet,internet Is the phone you are using right now able to connect to the internet?,int8,605,2,False
+IPA2021_BGD,socialmedia,socialmedia Is the phone you are using right now able to access social media lik,float64,261,2,False
+IPA2021_BGD,phn_own,phn_own Do you own the phone that you use?,int8,605,2,False
+IPA2021_BGD,phn_use,phn_use Do you share the phone you are using right now with someone else?,int8,605,2,True
+IPA2021_BGD,phn_multi,phn_multi With who?,object,605,15,False
+IPA2021_BGD,phn_multi_1,Spouse,float64,75,2,False
+IPA2021_BGD,phn_multi_2,Father,float64,75,2,False
+IPA2021_BGD,phn_multi_3,Mother,float64,75,2,False
+IPA2021_BGD,phn_multi_4,Son,float64,75,2,False
+IPA2021_BGD,phn_multi_5,Daughter,float64,75,2,False
+IPA2021_BGD,phn_multi_6,Brother,float64,75,2,False
+IPA2021_BGD,phn_multi_7,Sister,float64,75,2,False
+IPA2021_BGD,phn_multi_8,Uncle,float64,75,1,False
+IPA2021_BGD,phn_multi_9,Aunt,float64,75,2,False
+IPA2021_BGD,phn_multi_10,Male cousin,float64,75,1,False
+IPA2021_BGD,phn_multi_11,Female cousin,float64,75,1,False
+IPA2021_BGD,phn_multi_12,Friends,float64,75,2,False
+IPA2021_BGD,phn_multi_13,Neighbours,float64,75,1,False
+IPA2021_BGD,phn_multi_14,Brother in law,float64,75,1,False
+IPA2021_BGD,phn_multi_15,sister in law,float64,75,1,False
+IPA2021_BGD,phn_multi__96,"Other, specify ________?",float64,75,2,False
+IPA2021_BGD,phn_multi_oth_eng,phn_multi_oth_eng,object,605,2,False
+IPA2021_BGD,sim_use,sim_use Do you share the SIM card you are using right now with someone else?,int8,605,2,True
+IPA2021_BGD,sim_multi,sim_multi With who?,object,605,13,False
+IPA2021_BGD,sim_multi_1,Spouse,float64,62,2,False
+IPA2021_BGD,sim_multi_2,Father,float64,62,2,False
+IPA2021_BGD,sim_multi_3,Mother,float64,62,2,False
+IPA2021_BGD,sim_multi_4,Son,float64,62,2,False
+IPA2021_BGD,sim_multi_5,Daughter,float64,62,2,False
+IPA2021_BGD,sim_multi_6,Brother,float64,62,2,False
+IPA2021_BGD,sim_multi_7,Sister,float64,62,1,False
+IPA2021_BGD,sim_multi_8,Uncle,float64,62,1,False
+IPA2021_BGD,sim_multi_9,Aunt,float64,62,1,False
+IPA2021_BGD,sim_multi_10,Male cousin,float64,62,1,False
+IPA2021_BGD,sim_multi_11,Female cousin,float64,62,1,False
+IPA2021_BGD,sim_multi_12,Friends,float64,62,1,False
+IPA2021_BGD,sim_multi_13,Neighbours,float64,62,1,False
+IPA2021_BGD,sim_multi_14,Brother in law,float64,62,1,False
+IPA2021_BGD,sim_multi_15,sister in law,float64,62,1,False
+IPA2021_BGD,sim_multi__96,"Other, specify ________?",float64,62,1,False
+IPA2021_BGD,sim_reg,sim_reg Is the SIM card registered under your name or someone else's?,int8,605,2,False
+IPA2021_BGD,sim_own,sim_own What is your relationship to the person who your SIM card is registered ,float64,207,15,False
+IPA2021_BGD,sim_own_oth_eng,sim_own_oth_eng,object,605,9,False
+IPA2021_BGD,ever_mobprov,ever_mobprov Which mobile money providers have you ever used?,object,605,18,False
+IPA2021_BGD,ever_mobprov_1,Bkash,float64,514,2,False
+IPA2021_BGD,ever_mobprov_2,Rocket,float64,514,2,False
+IPA2021_BGD,ever_mobprov_3,SureCash,float64,514,2,False
+IPA2021_BGD,ever_mobprov_4,Nagad,float64,514,2,False
+IPA2021_BGD,ever_mobprov_5,Upay,float64,514,2,False
+IPA2021_BGD,ever_mobprov__96,"Other, specify ________?",float64,514,2,False
+IPA2021_BGD,ever_mobprov_oth_eng,ever_mobprov_oth_eng,object,605,3,False
+IPA2021_BGD,mobprov_account,mobprov_account Which of the mobile money providers do you have an account with?,object,605,18,False
+IPA2021_BGD,mobprov_account_1,Bkash,float64,514,2,False
+IPA2021_BGD,mobprov_account_2,Rocket,float64,514,2,False
+IPA2021_BGD,mobprov_account_3,SureCash,float64,514,2,False
+IPA2021_BGD,mobprov_account_4,Nagad,float64,514,2,False
+IPA2021_BGD,mobprov_account_5,Upay,float64,514,2,False
+IPA2021_BGD,mobprov_account__96,"Other, specify ________?",float64,514,2,False
+IPA2021_BGD,mobprov_account_oth_eng,mobprov_account_oth_eng,object,605,4,False
+IPA2021_BGD,mobprov_use,"mobprov_use Have you used a mobile money account in the last 90 days, either you",float64,514,2,False
+IPA2021_BGD,mobprov_list,mobprov_list Which of the mobile money providers have you used in the last 90 da,object,605,10,False
+IPA2021_BGD,mobprov_list_1,Bkash,float64,460,2,False
+IPA2021_BGD,mobprov_list_2,Rocket,float64,460,2,False
+IPA2021_BGD,mobprov_list_3,SureCash,float64,460,2,False
+IPA2021_BGD,mobprov_list_4,Nagad,float64,460,2,False
+IPA2021_BGD,mobprov_list_5,Upay,float64,460,2,False
+IPA2021_BGD,mobprov_list__96,"Other, specify ________?",float64,460,1,False
+IPA2021_BGD,reason_use_prov,reason_use_prov What do you use mobile money for?,object,605,62,False
+IPA2021_BGD,reason_use_prov_1,Send money to friends/family,float64,460,2,False
+IPA2021_BGD,reason_use_prov_2,Receive money from friends or family,float64,460,2,False
+IPA2021_BGD,reason_use_prov_3,Receive salary,float64,460,2,False
+IPA2021_BGD,reason_use_prov_4,Receive money from government or charity,float64,460,2,False
+IPA2021_BGD,reason_use_prov_5,Receive payments for business,float64,460,2,False
+IPA2021_BGD,reason_use_prov_6,Make payments for business,float64,460,2,False
+IPA2021_BGD,reason_use_prov_7,Pay bills/purchase items,float64,460,2,False
+IPA2021_BGD,reason_use_prov_8,Save or keep money,float64,460,2,False
+IPA2021_BGD,reason_use_prov_9,Buy airtime,float64,460,2,False
+IPA2021_BGD,use_prov_most,use_prov_most Which of these mobile money providers have you used most often in ,float64,460,5,False
+IPA2021_BGD,shopped_prov,shopped_prov Did you shop around when opening an account with a provider?,float64,460,2,False
+IPA2021_BGD,more_providers,"other_prov When you opened the account with ${use_prov_most_cal}, did you ask a",float64,460,2,False
+IPA2021_BGD,most_prov_res,most_prov_res Why did you decide to open the account with ${use_prov_most_cal}?,object,605,149,False
+IPA2021_BGD,most_prov_res_1,A friend/family member uses this service,float64,460,2,False
+IPA2021_BGD,most_prov_res_2,Person I am sending money to/ receiving money from uses this service,float64,460,2,False
+IPA2021_BGD,most_prov_res_3,Only provider my closest agent offers,float64,460,2,True
+IPA2021_BGD,most_prov_res_4,Least expensive provider (lowest fees) my agent offers,float64,460,2,True
+IPA2021_BGD,most_prov_res_5,I tried this provider first,float64,460,2,False
+IPA2021_BGD,most_prov_res_6,This provider is reputable/ I trust this provider,float64,460,2,True
+IPA2021_BGD,most_prov_res_7,This is the only provider I know,float64,460,2,False
+IPA2021_BGD,most_prov_res_8,Some transactions are now free,float64,460,2,False
+IPA2021_BGD,most_prov_res_9,I was already using this provider for my phone services,float64,460,2,False
+IPA2021_BGD,most_prov_res_10,Better network quality/coverage,float64,460,2,False
+IPA2021_BGD,most_prov_res_11,Fast transaction,float64,460,2,False
+IPA2021_BGD,most_prov_res_12,No need to follow a long queue to transact,float64,460,2,False
+IPA2021_BGD,most_prov_res_13,Transaction can be made any time in a day,float64,460,2,False
+IPA2021_BGD,most_prov_res_14,Receive salary/pension,float64,460,2,False
+IPA2021_BGD,most_prov_res__96,"Other, specify ________?",float64,460,2,False
+IPA2021_BGD,most_prov_res_oth_eng,most_prov_res_oth_eng,object,605,11,False
+IPA2021_BGD,prov_use_reason,prov_use_reason Why do you use ${use_prov_most_cal} most often for mobile money,object,605,141,False
+IPA2021_BGD,prov_use_reason_1,A friend/family member uses this service,float64,460,2,False
+IPA2021_BGD,prov_use_reason_2,Person I am sending money to/ receiving money from uses this service,float64,460,2,False
+IPA2021_BGD,prov_use_reason_3,Only provider my closest agent offers,float64,460,2,True
+IPA2021_BGD,prov_use_reason_4,Least expensive provider (lowest fees) my agent offers,float64,460,2,True
+IPA2021_BGD,prov_use_reason_5,I tried this provider first,float64,460,2,False
+IPA2021_BGD,prov_use_reason_6,This provider is reputable/ I trust this provider,float64,460,2,True
+IPA2021_BGD,prov_use_reason_7,This is the only provider I know,float64,460,2,False
+IPA2021_BGD,prov_use_reason_8,Some transactions are now free,float64,460,2,False
+IPA2021_BGD,prov_use_reason_9,I was already using this provider for my phone services,float64,460,2,False
+IPA2021_BGD,prov_use_reason_10,Better network quality/coverage,float64,460,2,False
+IPA2021_BGD,prov_use_reason_11,Fast transaction,float64,460,2,False
+IPA2021_BGD,prov_use_reason_12,No need to follow a long queue to transact,float64,460,2,False
+IPA2021_BGD,prov_use_reason_13,Transaction can be made any time in a day,float64,460,2,False
+IPA2021_BGD,prov_use_reason_14,Receive salary/pension,float64,460,2,False
+IPA2021_BGD,prov_use_reason__96,"Other, specify ________?",float64,460,2,False
+IPA2021_BGD,prov_use_reason_oth_eng,prov_use_reason_oth_eng,object,605,6,False
+IPA2021_BGD,prov_last_use,prov_last_use When was the last time you made a mobile money transaction using \,float64,460,7,False
+IPA2021_BGD,prov_trans,prov_trans What transaction did you do?,float64,460,9,False
+IPA2021_BGD,sent_reason,sent_reason To whom did you send the money?,float64,119,3,False
+IPA2021_BGD,sent_reason_oth_eng,sent_reason_oth_eng,object,605,4,False
+IPA2021_BGD,sent_account,sent_account Did the seller have a personal account or merchant account?,float64,21,2,False
+IPA2021_BGD,agent_trans,agent_trans Was the transaction ${prov_trans_cal} done in the presence of a mob,float64,460,2,True
+IPA2021_BGD,tran_amount,tran_amount What was the amount of money ${mob_prov_cal} in this transaction?,float64,460,85,False
+IPA2021_BGD,tran_fee_paid,tran_fee_paid What fee did you pay for this transaction? ( ${mob_prov_cal} ),float32,460,77,False
+IPA2021_BGD,tran_fee_info,tran_fee_info How did you know the fee for this transaction?,float64,291,7,False
+IPA2021_BGD,tran_fee_info_oth_eng,tran_fee_info_oth_eng,object,605,7,False
+IPA2021_BGD,bank_use,bank_use Which banks have you ever accessed via your mobile phone?,object,605,14,False
+IPA2021_BGD,bank_use_1,Dutch Bangla Bank Ltd,float64,30,2,False
+IPA2021_BGD,bank_use_2,Brac Bank Ltd,float64,30,2,False
+IPA2021_BGD,bank_use_3,Islami Bank Bangladesh Ltd,float64,30,2,False
+IPA2021_BGD,bank_use_4,Mercantile Bank Ltd,float64,30,2,False
+IPA2021_BGD,bank_use_5,United Commercial Bank Ltd,float64,30,1,False
+IPA2021_BGD,bank_use_6,Prime Bank Limited,float64,30,2,False
+IPA2021_BGD,bank_use_7,Trust Bank,float64,30,2,True
+IPA2021_BGD,bank_use_8,National Credit and Commerce Bank Limited,float64,30,2,False
+IPA2021_BGD,bank_use_9,Bank Asia Limited,float64,30,1,False
+IPA2021_BGD,bank_use_10,Dhaka Bank,float64,30,1,False
+IPA2021_BGD,bank_use_11,AB Bank,float64,30,1,False
+IPA2021_BGD,bank_use_12,South East Bank,float64,30,1,False
+IPA2021_BGD,bank_use_13,First Security Islami Bank,float64,30,1,True
+IPA2021_BGD,bank_use_14,Bangladesh Commerce Bank,float64,30,1,False
+IPA2021_BGD,bank_use_15,Standard Bank,float64,30,1,False
+IPA2021_BGD,bank_use_16,United Commerce Bank,float64,30,2,False
+IPA2021_BGD,bank_use_17,City Bank,float64,30,2,False
+IPA2021_BGD,bank_use_18,Rupali Bank,float64,30,2,False
+IPA2021_BGD,bank_use__96,"Other, specify ________?",float64,30,2,False
+IPA2021_BGD,bank_use_oth_eng,bank_use_oth_eng,object,605,6,False
+IPA2021_BGD,bank_phn,bank_phn Have you used your phone to access a bank in the past 90 days?,float64,30,2,False
+IPA2021_BGD,bank_list,bank_list Which of these banks have you accessed via your phone most often in th,float64,18,9,False
+IPA2021_BGD,bank_list_cal,bank_list_cal,object,605,11,False
+IPA2021_BGD,reason_bank_use,reason_bank_use Why do you use this bank ${bank_list_cal} most often?,object,605,13,False
+IPA2021_BGD,reason_bank_use_1,A friend/family member uses this service,float64,18,2,False
+IPA2021_BGD,reason_bank_use_2,Person I am sending money to/ receiving money from uses this service,float64,18,2,False
+IPA2021_BGD,reason_bank_use_3,Only provider my closest agent offers,float64,18,2,True
+IPA2021_BGD,reason_bank_use_4,Least expensive provider (lowest fees) my agent offers,float64,18,2,True
+IPA2021_BGD,reason_bank_use_5,I tried this provider first,float64,18,2,False
+IPA2021_BGD,reason_bank_use_6,This provider is reputable/ I trust this provider,float64,18,2,True
+IPA2021_BGD,reason_bank_use_7,Linked to my bank account / salary payment,float64,18,2,False
+IPA2021_BGD,reason_bank_use_8,This is the only provider I know,float64,18,1,False
+IPA2021_BGD,reason_bank_use_9,Some transactions are now free,float64,18,1,False
+IPA2021_BGD,reason_bank_use_10,Interface is easy to use,float64,18,1,False
+IPA2021_BGD,reason_bank_use__96,"Other, specify ________?",float64,18,2,False
+IPA2021_BGD,reason_bank_use_oth_eng,reason_bank_use_oth_eng,object,605,3,False
+IPA2021_BGD,ml_ever_pvd,ml_ever_pvd Which mobile loan providers have you ever used?,object,605,1,False
+IPA2021_BGD,ml_ever_pvd_1,Dutch Bangla Bank Ltd,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_2,Brac Bank Ltd,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_3,Islami Bank Bangladesh Ltd,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_4,Mercantile Bank Ltd,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_5,United Commercial Bank Ltd,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_6,Prime Bank Limited,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_7,Trust Bank,float64,0,0,True
+IPA2021_BGD,ml_ever_pvd_8,National Credit and Commerce Bank Limited,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_9,Bank Asia Limited,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_10,Dhaka Bank,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_11,AB Bank,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_12,South East Bank,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_13,First Security Islami Bank,float64,0,0,True
+IPA2021_BGD,ml_ever_pvd_14,Bangladesh Commerce Bank,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_15,Standard Bank,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_16,United Commerce Bank,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_17,City Bank,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_18,Rupali Bank,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd_19,BKash,float64,0,0,False
+IPA2021_BGD,ml_ever_pvd__96,"Other, specify ________?",float64,0,0,False
+IPA2021_BGD,ml_last90,ml_last90 Have you accessed a loan on your phone in the past 90 days?,float64,0,0,False
+IPA2021_BGD,ml_last90_pvd,ml_last90_pvd Which of these loan providers have you used most often in the last,float64,0,0,False
+IPA2021_BGD,ml_last90_pvd_cal,ml_last90_pvd_cal,object,605,1,False
+IPA2021_BGD,ml_last90_reason,ml_last90_reason Why do you use ${ml_last90_pvd_cal} most often for mobile loan,float64,0,0,False
+IPA2021_BGD,ml_purpose,"ml_purpose For the last loan you took, what did you use the loan for?",object,605,1,False
+IPA2021_BGD,ml_purpose_1,Borrowing money for business expenses,float64,0,0,False
+IPA2021_BGD,ml_purpose_2,Borrowing money to pay back other loans,float64,0,0,False
+IPA2021_BGD,ml_purpose_3,Borrowing money to pay household or personal expenses,float64,0,0,False
+IPA2021_BGD,ml_purpose_4,Borrowing money to pay school fees,float64,0,0,False
+IPA2021_BGD,ml_purpose_5,Saving money,float64,0,0,False
+IPA2021_BGD,ml_purpose_6,"Emergencies (health expenses, burials, etc.)",float64,0,0,False
+IPA2021_BGD,ml_purpose_7,"Agriculture (inputs, laborers, etc.)",float64,0,0,False
+IPA2021_BGD,ml_purpose__96,"Other, specify ________?",float64,0,0,False
+IPA2021_BGD,ml_mult,ml_mult Have you ever had more than one mobile loan active at the same time?,float64,0,0,False
+IPA2021_BGD,ml_sacrifice,ml_sacrifice Have you ever had to make any of the following sacrifices to pay ba,object,605,1,False
+IPA2021_BGD,ml_sacrifice_1,Not pay school fees,float64,0,0,False
+IPA2021_BGD,ml_sacrifice_2,Not pay back another debt,float64,0,0,False
+IPA2021_BGD,ml_sacrifice_3,Take a second loan to pay the original loan,float64,0,0,False
+IPA2021_BGD,ml_sacrifice_4,Sold personal or household assets to repay the loan,float64,0,0,False
+IPA2021_BGD,ml_sacrifice_5,Reduce expenditure on food,float64,0,0,False
+IPA2021_BGD,ml_sacrifice_6,Reduce expenditure on non-food items,float64,0,0,False
+IPA2021_BGD,ml_sacrifice__96,"Other, specify ________?",float64,0,0,False
+IPA2021_BGD,ml_difrepay,ml_difrepay Have you ever been unable to repay a mobile loan on time?,float64,0,0,False
+IPA2021_BGD,ml_difrepay_back,ml_difrepay_back Have you ever not paid back a mobile loan you took?,float64,0,0,False
+IPA2021_BGD,agent_use,agent_use What do you use agents for?,object,605,32,True
+IPA2021_BGD,agent_use_1,Send money,float64,520,2,True
+IPA2021_BGD,agent_use_2,Receive money,float64,520,2,True
+IPA2021_BGD,agent_use_3,Cash out money,float64,521,2,True
+IPA2021_BGD,agent_use_4,Deposit money,float64,520,2,True
+IPA2021_BGD,agent_use_5,Pay bill,float64,520,2,True
+IPA2021_BGD,agent_use_6,Buy airtime,float64,520,2,True
+IPA2021_BGD,agent_use__96,"Other, specify ________?",float64,521,2,True
+IPA2021_BGD,agent_use_oth_eng,agent_use_oth_eng,object,605,2,True
+IPA2021_BGD,agent_use_send,agent_use_send When you send money with an agent whose account do you use?,float64,0,0,True
+IPA2021_BGD,agent_use_receive,agent_use_receive When you receive money with an agent whose account do you use?,float64,0,0,True
+IPA2021_BGD,agent_decide,agent_decide How do you decide which agent to use?,object,605,1,True
+IPA2021_BGD,agent_decide_1,S/he is a friend,float64,520,2,True
+IPA2021_BGD,agent_decide_2,A friend/ family member recommended this agent,float64,520,2,True
+IPA2021_BGD,agent_decide_3,The agent is a respected person/ trustworthy,float64,520,2,True
+IPA2021_BGD,agent_decide_4,There is only one agent who works with my preferred provider near me,float64,520,2,True
+IPA2021_BGD,agent_decide_5,There is only one agent close to me,float64,520,2,True
+IPA2021_BGD,agent_decide_6,I chose the one close by,float64,520,2,True
+IPA2021_BGD,agent_decide_7,I know this agent has enough cash/float for me,float64,520,2,True
+IPA2021_BGD,agent_decide_8,The agent charges less than other agents,float64,520,2,True
+IPA2021_BGD,agent_decide_9,The agent does not charge any extra fees,float64,520,2,True
+IPA2021_BGD,agent_decide__96,"Other, specify ________?",float64,520,2,True
+IPA2021_BGD,agent_decide_oth_eng,agent_decide_oth_eng,object,605,6,True
+IPA2021_BGD,number_agent,"number_agent In the last 30 days, how many agents have you used?",float64,0,0,True
+IPA2021_BGD,visit_no_agent,"visit_no_agent In the last 30 days, how many visits to an agent have you made?",float64,0,0,True
+IPA2021_BGD,success_visit_no,"success_visit_no In the last 30 days, in how many of these visits ${visit_no_ag",float64,0,0,False
+IPA2021_BGD,extra_fee,"extra_fee Agents sometimes ask customers to pay extra money, either in cash or f",float64,0,0,True
+IPA2021_BGD,extra_fee_amount,"extra_fee_amount The last time an agent charged you extra money, how much extra ",float32,0,0,True
+IPA2021_BGD,extra_fee_method,extra_fee_method How did you pay the ${extra_fee_amount} taka to agent?,float64,0,0,True
+IPA2021_BGD,extra_fee_method_oth_eng,extra_fee_method_oth_eng,object,605,2,False
+IPA2021_BGD,pin_inf,"pin_inf When doing financial transactions, have you ever shared your PIN or othe",float64,0,0,True
+IPA2021_BGD,cash_withdraw,cash_withdraw Have you ever had an agent withdraw cash for you without you being,float64,0,0,True
+IPA2021_BGD,own_acc,"own_acc In the last 30 days, how many times have you conducted a financial trans",float64,0,0,False
+IPA2021_BGD,agent_acc,"agent_acc In the last 30 days, how many times have you conducted a financial tra",float64,0,0,True
+IPA2021_BGD,scam_moneyaccount,scam_moneyaccount Have you ever received SMS or phone calls from parties you did,int8,605,2,True
+IPA2021_BGD,scam_prodservice,scam_prodservice Have you ever received SMS or phone calls from parties you didn,int8,605,2,True
+IPA2021_BGD,scam_time,scam_time When was the last time you received one of these SMSs or calls?,float64,174,7,True
+IPA2021_BGD,scam_request,scam_request What did they request?,object,605,30,True
+IPA2021_BGD,scam_request_1,Send them money,float64,174,2,True
+IPA2021_BGD,scam_request_2,Share personal  information,float64,174,2,True
+IPA2021_BGD,scam_request_3,Reverse a payment,float64,174,2,True
+IPA2021_BGD,scam_request_4,Password / PIN,float64,174,2,True
+IPA2021_BGD,scam_request_5,Other account details,float64,174,2,True
+IPA2021_BGD,scam_request_6,Help a friend or relative in need,float64,174,1,True
+IPA2021_BGD,scam_request_7,Scammer offered to send respondent money,float64,174,2,True
+IPA2021_BGD,scam_request_8,Sell me a loan,float64,174,1,True
+IPA2021_BGD,scam_request_9,Sell me healthcare product,float64,174,2,True
+IPA2021_BGD,scam_request_10,Sell me a product (specify),float64,174,2,True
+IPA2021_BGD,scam_request_11,Sell me insurance,float64,174,2,True
+IPA2021_BGD,scam_request_12,Offer an investment opportunity,float64,174,2,True
+IPA2021_BGD,scam_request_13,Offered me a prize or lottery award,float64,174,2,True
+IPA2021_BGD,scam_request__96,"Other, specify ________?",float64,174,2,True
+IPA2021_BGD,scam_request_prod_eng,scam_request_prod_eng,object,605,3,True
+IPA2021_BGD,scam_request_oth_eng,scam_request_oth_eng,object,605,4,True
+IPA2021_BGD,scam_channel,scam_channel How did they contact you?,object,605,4,True
+IPA2021_BGD,scam_channel_1,Phone call,float64,174,2,True
+IPA2021_BGD,scam_channel_2,SMS,float64,174,2,True
+IPA2021_BGD,scam_action,scam_action Did you respond to the scammer's message?,float64,174,2,True
+IPA2021_BGD,scam_response,scam_response What did you say when you responded to the message?,object,605,5,True
+IPA2021_BGD,scam_response_1,Complied with scammer's request,float64,27,2,True
+IPA2021_BGD,scam_response_2,Declined offer/request,float64,27,2,True
+IPA2021_BGD,scam_response_3,Exposed scam/insulted scammer,float64,27,2,True
+IPA2021_BGD,scam_response_4,Asked questions about the scammer's story/request/offer,float64,27,1,True
+IPA2021_BGD,scam_response__96,"Other, specify ________?",float64,27,1,True
+IPA2021_BGD,scam_identity,scam_identity What made you ignore it?,object,605,22,True
+IPA2021_BGD,scam_identity_1,"Regular number, not toll free or short code",float64,147,2,True
+IPA2021_BGD,scam_identity_2,Poor English or Bangla/grammar/formatting,float64,147,2,True
+IPA2021_BGD,scam_identity_3,Requests personal information such as account details or PIN/password,float64,147,2,True
+IPA2021_BGD,scam_identity_4,Unusual time -- evening or night,float64,147,2,True
+IPA2021_BGD,scam_identity_5,No transactions recently,float64,147,2,True
+IPA2021_BGD,scam_identity_6,Never used that service,float64,147,1,True
+IPA2021_BGD,scam_identity_7,Incorrectly identified me or didn't know my name,float64,147,2,True
+IPA2021_BGD,scam_identity_8,From other people's experiences,float64,147,2,True
+IPA2021_BGD,scam_identity_9,Information campaigns or messaging about phishing scams,float64,147,2,True
+IPA2021_BGD,scam_identity__96,"Other, specify ________?",float64,147,2,True
+IPA2021_BGD,scam_identity_oth_eng,scam_identity_oth_eng,object,605,6,True
+IPA2021_BGD,scam_lostmoney,scam_lostmoney Did you lose money from this scam?,float64,174,2,True
+IPA2021_BGD,scam_lostmoney_amt,scam_lostmoney_amt How much money did you lose from this scam?,float64,12,11,True
+IPA2021_BGD,chal_label,chal_label,float64,0,0,False
+IPA2021_BGD,chal_q1,chal_q1 Agent did not keep my information safe or private,float64,514,1,True
+IPA2021_BGD,chal_q2,chal_q2 Agent charged me extra to complete a transaction,float64,514,2,True
+IPA2021_BGD,chal_q3,chal_q3 Merchant added extra fees when I used mobile money or mobile banking ins,float64,464,2,True
+IPA2021_BGD,chal_q4,chal_q4 Money was missing or taken without my permission from my account or mobi,float64,465,2,False
+IPA2021_BGD,chal_q5,chal_q5 Difficulty using shortcode menu or smartphone app,float64,465,2,False
+IPA2021_BGD,chal_q6,chal_q6 Incorrectly sent money,int8,605,2,False
+IPA2021_BGD,chal_q7,chal_q7 Unexpected or unclear charges or fees,int8,605,2,False
+IPA2021_BGD,chal_q8,chal_q8 Poor quality of customer care,int8,605,2,False
+IPA2021_BGD,chal_q9,chal_q9 Could not figure out how to reach customer care when I needed it,int8,605,2,False
+IPA2021_BGD,cha_occurq1,cha_occurq1 Did Agent did not keep my information safe or private happen when us,float64,0,0,True
+IPA2021_BGD,cha_occur_monbank1,cha_occur_monbank1 Did Agent did not keep my information safe or private happen ,float64,0,0,True
+IPA2021_BGD,cha_occur_provq1,cha_occur_provq1 Which provider did this occur with?,float64,0,0,False
+IPA2021_BGD,cha_occur_bankq1,cha_occur_bankq1 Which provider did this occur with?,float64,0,0,False
+IPA2021_BGD,cha_occurq2,cha_occurq2 Did Agent charged me extra to complete a transaction happen when usi,float64,25,2,True
+IPA2021_BGD,cha_occur_monbank2,cha_occur_monbank2 Did Agent charged me extra to complete a transaction happen w,float64,2,1,True
+IPA2021_BGD,cha_occur_provq2,cha_occur_provq2 Which provider did this occur with?,float64,25,2,False
+IPA2021_BGD,cha_occur_bankq2,cha_occur_bankq2 Which provider did this occur with?,float64,0,0,False
+IPA2021_BGD,cha_occurq3,cha_occurq3 Did Merchant added extra fees when I used mobile money or mobile ban,float64,2,1,True
+IPA2021_BGD,cha_occur_provq3,cha_occur_provq3 Which provider did this occur with?,float64,2,2,False
+IPA2021_BGD,cha_occur_bankq3,cha_occur_bankq3 Which provider did this occur with?,float64,0,0,False
+IPA2021_BGD,cha_occurq4,cha_occurq4 Did Money was missing or taken without my permission from my account,float64,7,2,False
+IPA2021_BGD,cha_occur_provq4,cha_occur_provq4 Which provider did this occur with?,float64,6,2,False
+IPA2021_BGD,cha_occur_bankq4,cha_occur_bankq4 Which provider did this occur with?,float64,1,1,False
+IPA2021_BGD,cha_occurq5,cha_occurq5 Did Difficulty using shortcode menu or smartphone app happen when us,float64,8,1,False
+IPA2021_BGD,cha_occur_provq5,cha_occur_provq5 Which provider did this occur with?,float64,8,1,False
+IPA2021_BGD,cha_occur_bankq5,cha_occur_bankq5 Which provider did this occur with?,float64,0,0,False
+IPA2021_BGD,cha_occurq6,"cha_occurq6 Did Incorrectly sent money happen when using mobile money, mobile ba",float64,14,2,False
+IPA2021_BGD,cha_occur_monbank6,cha_occur_monbank6 Did Incorrectly sent money happen when using mobile money or ,float64,1,1,False
+IPA2021_BGD,cha_occur_provq6,cha_occur_provq6 Which provider did this occur with?,float64,14,2,False
+IPA2021_BGD,cha_occur_bankq6,cha_occur_bankq6 Which provider did this occur with?,float64,0,0,False
+IPA2021_BGD,cha_occurq7,cha_occurq7 Did Unexpected or unclear charges or fees happen when using mobile m,float64,9,2,False
+IPA2021_BGD,cha_occur_monbank7,cha_occur_monbank7 Did Unexpected or unclear charges or fees happen when using m,float64,2,1,False
+IPA2021_BGD,cha_occur_provq7,cha_occur_provq7 Which provider did this occur with?,float64,9,2,False
+IPA2021_BGD,cha_occur_bankq7,cha_occur_bankq7 Which provider did this occur with?,float64,0,0,False
+IPA2021_BGD,cha_occurq8,"cha_occurq8 Did > Poor quality of customer care happen when using mobile money, ",float64,16,2,False
+IPA2021_BGD,cha_occur_monbank8,cha_occur_monbank8 Did Poor quality of customer care happen when using mobile mo,float64,2,1,False
+IPA2021_BGD,cha_occur_provq8,cha_occur_provq8 Which provider did this occur with?,float64,16,1,False
+IPA2021_BGD,cha_occur_bankq8,cha_occur_bankq8 Which provider did this occur with?,float64,0,0,False
+IPA2021_BGD,cha_occurq9,cha_occurq9 Did Could not figure out how to reach customer care when I needed it,float64,8,1,False
+IPA2021_BGD,cha_occur_monbank9,cha_occur_monbank9 Did Could not figure out how to reach customer care when I ne,float64,0,0,False
+IPA2021_BGD,cha_occur_provq9,cha_occur_provq9 Which provider did this occur with?,float64,8,2,False
+IPA2021_BGD,cha_occur_bankq9,cha_occur_bankq9 Which provider did this occur with?,float64,0,0,False
+IPA2021_BGD,big_chal,big_chal Please think of all the different challenges you've experienced with mo,int8,605,8,False
+IPA2021_BGD,bigchal_when,bigchal_when About how long ago did this ${worst_big_chal} occur?,float64,54,7,False
+IPA2021_BGD,bigchal_lossamt,bigchal_lossamt How much of your money was lost or stolen in this ${worst_big_c,float64,36,24,True
+IPA2021_BGD,bigchal_aware,bigchal_aware How did you become aware of this ${worst_big_chal} issue?,object,605,9,False
+IPA2021_BGD,bigchal_aware_1,Transaction receipt,float64,54,2,False
+IPA2021_BGD,bigchal_aware_2,Account statement,float64,54,2,False
+IPA2021_BGD,bigchal_aware_3,Balance check,float64,54,2,False
+IPA2021_BGD,bigchal_aware_4,Provider contacted me,float64,54,2,False
+IPA2021_BGD,bigchal_aware__96,"Other, specify ________?",float64,54,2,False
+IPA2021_BGD,bigchal_aware_oth_eng,bigchal_aware_oth_eng,object,605,2,False
+IPA2021_BGD,bigchal_responsible,bigchal_responsible Who did you think was responsible for this ${worst_big_chal,float64,54,4,False
+IPA2021_BGD,bigchal_responsible_oth,"bigchal_responsible_oth If yes, Please specify",object,605,2,False
+IPA2021_BGD,bigchal_responsible_oth_eng,bigchal_responsible_oth_eng,object,605,2,False
+IPA2021_BGD,bigchal_resolve,bigchal_resolve How did you try to resolve this ${worst_big_chal} issue?,object,605,9,False
+IPA2021_BGD,bigchal_resolve_0,No action taken,float64,54,2,False
+IPA2021_BGD,bigchal_resolve_1,Contacted agent,float64,54,2,True
+IPA2021_BGD,bigchal_resolve_2,Contacted provider,float64,54,2,False
+IPA2021_BGD,bigchal_resolve_3,Contacted local authorities (police),float64,54,2,True
+IPA2021_BGD,bigchal_resolve_4,Stopped using this account,float64,54,1,False
+IPA2021_BGD,bigchal_resolve_5,Asked a friend for help,float64,54,2,False
+IPA2021_BGD,bigchal_resolve_6,Contacted regulatory authority,float64,54,1,False
+IPA2021_BGD,bigchal_resolve__96,"Other, specify ________?",float64,54,1,False
+IPA2021_BGD,bigchal_resolve_contact,bigchal_resolve_contact How did you contact these people?,object,605,8,False
+IPA2021_BGD,bigchal_resolve_contact_1,In-person,float64,24,2,False
+IPA2021_BGD,bigchal_resolve_contact_2,Via trusted friend or family member,float64,24,2,True
+IPA2021_BGD,bigchal_resolve_contact_3,Via phone call,float64,24,2,False
+IPA2021_BGD,bigchal_resolve_contact_4,Social media,float64,24,1,False
+IPA2021_BGD,bigchal_resolve_contact_5,Email,float64,24,1,False
+IPA2021_BGD,bigchal_resolve_contact_6,Comments on the Google Play store,float64,24,1,False
+IPA2021_BGD,bigchal_resolve_contact_7,Had someone contact them on my behalf,float64,24,2,False
+IPA2021_BGD,bigchal_resolve_contact__96,"Other, specify ________?",float64,24,1,False
+IPA2021_BGD,bigchal_result,bigchal_result What happened as a result of that action?,float64,54,3,False
+IPA2021_BGD,bigchal_effect,bigchal_effect How did this experience affect use of this service?,float64,54,5,False
+IPA2021_BGD,bigchal_effect_oth_eng,bigchal_effect_oth_eng,object,605,2,False
+IPA2021_BGD,personal_comment,personal_comment Would you like to share any other comments or information about,int8,605,2,True
+IPA2021_BGD,personal_comment_yes_eng,personal_comment_yes_eng,object,605,17,False
+IPA2021_BGD,work_status,work_status Have you worked for someone else for pay within the past 12 months?,int8,605,2,False
+IPA2021_BGD,work_letter,work_letter Do you have a formal (written) employment contract?,int8,605,2,False
+IPA2021_BGD,comp_use,comp_use Do you ever use a computer for your job?,int8,605,2,False
+IPA2021_BGD,income_personal,income_personal What was your total personal monthly income last month? (INSERT ,int32,605,58,False
+IPA2021_BGD,income_hh,income_hh What was your total household monthly income last month? (INSERT LAST ,int32,605,66,False
+IPA2021_BGD,debit_credit,debit_credit Do you have a debit or credit card?,int8,605,2,False
+IPA2021_BGD,last_week_wage,last_week_wage Did you work in last week for wage?,int8,605,2,False
+IPA2021_BGD,inc_cash_dep,inc_cash_dep How did you receive YOUR LAST wage PAYMENT,float64,110,2,False
+IPA2021_BGD,ttl_mobile,ttl_mobile How many mobile phones do you have?,int8,605,5,False
+IPA2021_BGD,ttl_number,ttl_number How many phone numbers do you have?,int8,605,9,False
+IPA2021_BGD,phn_purpose,phn_purpose For what purpose do you use your phone numbers?,object,605,3,False
+IPA2021_BGD,phn_purpose_1,Personal use ,int8,605,2,False
+IPA2021_BGD,phn_purpose_2,Business use,int8,605,2,False
+IPA2021_BGD,phone_no,phone_no Please provide a phone number which is the best way to reach you,object,605,1,False
+IPA2021_BGD,phone_no_extra,phone_no_extra Can you provide a phone number of another household member or a n,int8,605,2,False
+IPA2021_BGD,phone2_no,phone2_no Phone number,object,605,1,False
+IPA2021_BGD,newnumber2_owner,newnumber2_owner Whose number is this?,float64,66,13,False
+IPA2021_BGD,newnumber2_owner_oth_eng,newnumber2_owner_oth_eng,object,605,6,False
+IPA2021_BGD,newnumber2_owner_relation,newnumber2_owner_relation What is the relationship to HH Head?,float64,66,13,False
+IPA2021_BGD,check,check Did the respondent check with others for information to answer any questio,int8,605,2,False
+IPA2021_BGD,influence,influence Do you think anyone influenced the respondent's answers during the int,int8,605,2,False
+IPA2021_BGD,willing_to_share,willing_to_share Did you feel that the respondent was willing to share informati,int8,605,2,True
+IPA2021_BGD,honest_resp,honest_resp Was the respondent honest with you?,int8,605,3,False
+IPA2021_BGD,surveydone,surveydone What is the status of this survey?,int8,605,1,False
+IPA2021_BGD,incomplete_reason,incomplete_reason Why the survey is incomplete?,float64,0,0,False
+IPA2021_BGD,incomplete_reason_oth_eng,incomplete_reason_oth_eng,object,605,1,False
+IPA2021_BGD,gender,gender_hh What is your gender?,float32,605,2,False
+IPA2021_BGD,age_respondent,How old are you?,float32,605,50,False
+IPA2021_BGD,final_status,What is the final status of the survey?,object,605,1,False
+IPA2021_BGD,sample_type,Is this a primary sample or replacement?,object,605,4,False
+IPA2021_BGD,upazila_code_clean,In which upazila you are currently living in?,object,605,120,False
+IPA2021_BGD,urban,,float32,605,2,False
+IPA2021_BGD,caseid,,float32,605,605,False
+Findex2025_BGD,year,,int64,1000,1,False
+Findex2025_BGD,economy,,object,1000,1,False
+Findex2025_BGD,economycode,,object,1000,1,False
+Findex2025_BGD,regionwb,,object,1000,1,False
+Findex2025_BGD,pop_adult,,int64,1000,1,False
+Findex2025_BGD,wpid_random,,int64,1000,1000,False
+Findex2025_BGD,wgt,,float64,1000,727,False
+Findex2025_BGD,female,,int64,1000,2,False
+Findex2025_BGD,age,,int64,1000,61,False
+Findex2025_BGD,educ,,float64,999,3,False
+Findex2025_BGD,inc_q,,int64,1000,5,False
+Findex2025_BGD,emp_in,,int64,1000,2,False
+Findex2025_BGD,urbanicity,,int64,1000,2,False
+Findex2025_BGD,account_fin,,int64,1000,2,False
+Findex2025_BGD,account_mob,,int64,1000,2,False
+Findex2025_BGD,account,,int64,1000,2,False
+Findex2025_BGD,dig_account,,int64,1000,2,False
+Findex2025_BGD,borrowed,,int64,1000,2,False
+Findex2025_BGD,saved,,int64,1000,2,False
+Findex2025_BGD,receive_wages,,int64,1000,5,False
+Findex2025_BGD,receive_transfers,,int64,1000,4,False
+Findex2025_BGD,receive_pensions,,int64,1000,2,False
+Findex2025_BGD,receive_agriculture,,int64,1000,4,False
+Findex2025_BGD,merchantpay_dig,,int64,1000,2,False
+Findex2025_BGD,pay_utilities,,int64,1000,5,False
+Findex2025_BGD,domestic_remittances,,float64,998,3,False
+Findex2025_BGD,anydigpayment,,int64,1000,2,False
+Findex2025_BGD,fin2,,int64,1000,4,False
+Findex2025_BGD,fin3,,float64,220,3,False
+Findex2025_BGD,fin4,,float64,220,2,False
+Findex2025_BGD,fin5,,float64,220,6,False
+Findex2025_BGD,fin6,,float64,220,5,False
+Findex2025_BGD,fin7,,float64,120,3,False
+Findex2025_BGD,fin8,,float64,220,3,False
+Findex2025_BGD,fin9a,,float64,220,3,False
+Findex2025_BGD,fin9b,,float64,220,3,False
+Findex2025_BGD,fin10,,float64,220,3,False
+Findex2025_BGD,fin11_0,,float64,712,3,False
+Findex2025_BGD,fin11_1,,float64,712,4,False
+Findex2025_BGD,fin11_2,,float64,712,3,False
+Findex2025_BGD,fin11a,,float64,712,3,False
+Findex2025_BGD,fin11b,,float64,712,3,False
+Findex2025_BGD,fin11c,,float64,712,3,False
+Findex2025_BGD,fin11d,,float64,712,3,False
+Findex2025_BGD,fin11e,,float64,712,3,False
+Findex2025_BGD,fin11f,,float64,712,2,False
+Findex2025_BGD,fin13_1,,float64,85,3,False
+Findex2025_BGD,fin13a,,float64,149,5,False
+Findex2025_BGD,fin13b,,float64,149,6,False
+Findex2025_BGD,fin13c,,float64,149,6,False
+Findex2025_BGD,fin13d,,float64,149,3,False
+Findex2025_BGD,fin13e,,float64,149,2,False
+Findex2025_BGD,fin13f,,float64,149,2,False
+Findex2025_BGD,fin13f_1,,float64,30,2,False
+Findex2025_BGD,fin14a,,float64,648,4,False
+Findex2025_BGD,fin14b,,float64,648,3,False
+Findex2025_BGD,fin14c,,float64,648,3,False
+Findex2025_BGD,fin14d,,float64,648,2,False
+Findex2025_BGD,fin14e,,float64,648,3,False
+Findex2025_BGD,fin15,,float64,648,2,False
+Findex2025_BGD,fin16,,float64,648,3,False
+Findex2025_BGD,fin17a,,int64,1000,2,False
+Findex2025_BGD,fin17b,,float64,332,2,False
+Findex2025_BGD,fin17c,,int64,1000,4,False
+Findex2025_BGD,fin17d,,float64,87,5,False
+Findex2025_BGD,fin17e,,float64,87,2,False
+Findex2025_BGD,fin17f,,float64,87,2,False
+Findex2025_BGD,fin18,,float64,831,2,False
+Findex2025_BGD,fin19,,int64,1000,3,False
+Findex2025_BGD,fin20,,int64,1000,3,False
+Findex2025_BGD,fin21,,float64,27,2,False
+Findex2025_BGD,fin22a,,int64,1000,2,False
+Findex2025_BGD,fin22a_1,,float64,332,3,False
+Findex2025_BGD,fin22b,,int64,1000,3,False
+Findex2025_BGD,fin22c,,float64,91,2,False
+Findex2025_BGD,fin22d,,int64,1000,2,False
+Findex2025_BGD,fin22e,,int64,1000,3,False
+Findex2025_BGD,fin22f,,int64,1000,3,False
+Findex2025_BGD,fin22g,,float64,11,2,False
+Findex2025_BGD,fin22h,,float64,6,2,False
+Findex2025_BGD,fin23,,float64,611,2,False
+Findex2025_BGD,fin24,,int64,1000,9,False
+Findex2025_BGD,fin24a,,float64,945,4,False
+Findex2025_BGD,fin24b,,int64,1000,6,False
+Findex2025_BGD,fin24c,,int64,1000,3,False
+Findex2025_BGD,fin24d1,,float64,358,2,False
+Findex2025_BGD,fin24d2,,float64,358,3,False
+Findex2025_BGD,fin24d3,,float64,158,2,False
+Findex2025_BGD,fin25e1,,float64,437,2,False
+Findex2025_BGD,fin25e2,,float64,437,3,False
+Findex2025_BGD,fin25e3,,float64,15,3,False
+Findex2025_BGD,fin25e4,,float64,422,7,False
+Findex2025_BGD,fin26a,,float64,437,2,False
+Findex2025_BGD,fin26b,,float64,437,2,False
+Findex2025_BGD,fin27,,float64,55,3,False
+Findex2025_BGD,fh1,,int64,1000,3,False
+Findex2025_BGD,fin28,,float64,83,2,False
+Findex2025_BGD,fh2,,int64,1000,3,False
+Findex2025_BGD,fin29,,float64,206,2,False
+Findex2025_BGD,fh2a,,int64,1000,3,False
+Findex2025_BGD,fin30,,int64,1000,3,False
+Findex2025_BGD,fin31a,,float64,342,2,False
+Findex2025_BGD,fin31b,,float64,342,3,False
+Findex2025_BGD,fin31c,,float64,66,2,False
+Findex2025_BGD,fin31d,,float64,159,2,False
+Findex2025_BGD,fin32,,int64,1000,3,False
+Findex2025_BGD,fin33,,float64,215,2,False
+Findex2025_BGD,fin34a,,float64,215,2,False
+Findex2025_BGD,fin34b,,float64,215,2,False
+Findex2025_BGD,fin34c,,float64,179,2,False
+Findex2025_BGD,fin34d,,float64,6,1,False
+Findex2025_BGD,fin35,,float64,36,2,False
+Findex2025_BGD,fin36,,float64,36,2,False
+Findex2025_BGD,fin36a,,float64,36,2,False
+Findex2025_BGD,fin37,,int64,1000,2,False
+Findex2025_BGD,fin38,,int64,1000,2,False
+Findex2025_BGD,fin39a,,float64,79,2,False
+Findex2025_BGD,fin39b,,float64,79,2,False
+Findex2025_BGD,fin39c,,float64,31,2,False
+Findex2025_BGD,fin39d,,float64,10,2,False
+Findex2025_BGD,fin40,,float64,49,2,False
+Findex2025_BGD,fin41,,float64,49,2,False
+Findex2025_BGD,fin41a,,float64,49,3,False
+Findex2025_BGD,fin42,,int64,1000,2,False
+Findex2025_BGD,fin43a,,float64,117,2,False
+Findex2025_BGD,fin43b,,float64,117,2,False
+Findex2025_BGD,fin43c,,float64,116,2,False
+Findex2025_BGD,fin43d,,float64,5,2,False
+Findex2025_BGD,fin44,,float64,117,2,False
+Findex2025_BGD,fin45,,int64,1000,8,False
+Findex2025_BGD,internet_use,,int64,1000,2,False
+Findex2025_BGD,con1,,int64,1000,2,False
+Findex2025_BGD,con2a,,float64,208,3,False
+Findex2025_BGD,con2b,,float64,208,4,False
+Findex2025_BGD,con2c,,float64,208,3,False
+Findex2025_BGD,con2d,,float64,208,4,False
+Findex2025_BGD,con2e,,float64,208,4,False
+Findex2025_BGD,con2f,,float64,208,3,False
+Findex2025_BGD,con2g,,float64,208,2,False
+Findex2025_BGD,con3,,float64,186,8,False
+Findex2025_BGD,con4,,float64,208,2,False
+Findex2025_BGD,con5,,float64,84,2,False
+Findex2025_BGD,con6,,float64,84,2,False
+Findex2025_BGD,con7,,float64,84,2,False
+Findex2025_BGD,con8,,float64,124,2,False
+Findex2025_BGD,con9,,float64,792,2,False
+Findex2025_BGD,con10,,float64,499,2,False
+Findex2025_BGD,con11,,float64,792,3,False
+Findex2025_BGD,con12,,float64,792,4,False
+Findex2025_BGD,con13,,float64,1,1,False
+Findex2025_BGD,con14,,float64,792,3,False
+Findex2025_BGD,con15,,float64,322,2,False
+Findex2025_BGD,con16,,float64,322,2,False
+Findex2025_BGD,con17,,float64,792,5,False
+Findex2025_BGD,con18,,float64,792,3,False
+Findex2025_BGD,con19,,float64,302,2,False
+Findex2025_BGD,con20,,float64,792,2,False
+Findex2025_BGD,con21,,float64,792,3,False
+Findex2025_BGD,con22,,float64,86,2,False
+Findex2025_BGD,con23,,float64,792,3,False
+Findex2025_BGD,con24,,int64,1000,3,False
+Findex2025_BGD,con25,,float64,714,3,False
+Findex2025_BGD,con26,,float64,324,5,False
+Findex2025_BGD,con27,,float64,324,3,False
+Findex2025_BGD,con28,,float64,198,4,False
+Findex2025_BGD,con29,,float64,126,3,False
+Findex2025_BGD,con30a,,float64,352,3,False
+Findex2025_BGD,con30b,,float64,352,3,False
+Findex2025_BGD,con30c,,float64,352,2,False
+Findex2025_BGD,con30d,,float64,352,2,False
+Findex2025_BGD,con30e,,float64,352,3,False
+Findex2025_BGD,con30f,,float64,352,2,False
+Findex2025_BGD,con30g,,float64,352,2,False
+Findex2025_BGD,con30h,,float64,352,3,False
+Findex2025_BGD,con31a,,float64,499,2,False
+Findex2025_BGD,con31b,,float64,499,3,False
+Findex2025_BGD,con31c,,float64,499,3,False
+Findex2025_BGD,con31d,,float64,499,3,False
+Findex2025_BGD,con31e,,float64,499,3,False
+Findex2025_BGD,con31f,,float64,499,3,False
+Findex2025_BGD,con31g,,float64,499,2,False
+Findex2025_BGD,con31h,,float64,499,3,False
+Findex2025_BGD,con32,,float64,481,10,False
+Findex2025_BGD,fin46,,int64,1000,2,False
+Findex2025_BGD,fin47,,float64,899,3,False
+Findex2025_BGD,fin48a,,float64,101,3,False
+Findex2025_BGD,fin48b,,float64,101,2,False
+Findex2025_BGD,fin48c,,float64,101,3,False
+Findex2025_BGD,fin48d,,float64,101,2,False
+Findex2025_BGD,fin48e,,float64,101,3,False
+Findex2025_BGD,fin48f,,float64,101,3,False
+Findex2025_BGD,fin49a,,float64,101,3,False
+Findex2025_BGD,fin49b,,float64,101,2,False
+Findex2025_BGD,fin49c,,float64,101,2,False
+Findex2025_BGD,fin49d,,float64,101,4,False
+Findex2025_BGD,fin49e,,float64,101,3,False
+Findex2025_BGD,fin49f,,float64,101,3,False
+Findex2025_BGD,fin50,,float64,0,0,False
+Findex2025_BGD,fin51,,float64,0,0,False
+Findex2021_BGD,economy,,object,1000,1,False
+Findex2021_BGD,economycode,,object,1000,1,False
+Findex2021_BGD,wpid_random,,int64,1000,1000,False
+Findex2021_BGD,wgt,,float64,1000,611,False
+Findex2021_BGD,female,,int64,1000,2,False
+Findex2021_BGD,age,,int64,1000,65,False
+Findex2021_BGD,educ,,int64,1000,4,False
+Findex2021_BGD,inc_q,,int64,1000,5,False
+Findex2021_BGD,emp_in,,int64,1000,2,False
+Findex2021_BGD,urbanicity_f2f,,int64,1000,2,False
+Findex2021_BGD,account,,int64,1000,2,False
+Findex2021_BGD,account_fin,,int64,1000,2,False
+Findex2021_BGD,account_mob,,int64,1000,2,False
+Findex2021_BGD,fin1_1a,,float64,257,3,False
+Findex2021_BGD,fin1_1b,,float64,257,3,False
+Findex2021_BGD,fin2,,int64,1000,3,False
+Findex2021_BGD,fin4,,float64,47,2,False
+Findex2021_BGD,fin4a,,float64,6,2,False
+Findex2021_BGD,fin5,,float64,260,2,False
+Findex2021_BGD,fin6,,float64,260,3,False
+Findex2021_BGD,fin7,,float64,260,3,False
+Findex2021_BGD,fin8,,float64,7,2,False
+Findex2021_BGD,fin8a,,float64,3,2,False
+Findex2021_BGD,fin8b,,float64,7,3,False
+Findex2021_BGD,fin9,,float64,260,3,False
+Findex2021_BGD,fin9a,,float64,94,2,False
+Findex2021_BGD,fin10,,float64,260,4,False
+Findex2021_BGD,fin10a,,float64,107,3,False
+Findex2021_BGD,fin10b,,float64,260,2,False
+Findex2021_BGD,fin11_1,,float64,471,3,False
+Findex2021_BGD,fin11a,,float64,740,3,False
+Findex2021_BGD,fin11b,,float64,740,3,False
+Findex2021_BGD,fin11c,,float64,740,3,False
+Findex2021_BGD,fin11d,,float64,740,3,False
+Findex2021_BGD,fin11e,,float64,740,3,False
+Findex2021_BGD,fin11f,,float64,740,3,False
+Findex2021_BGD,fin11g,,float64,740,3,False
+Findex2021_BGD,fin11h,,float64,740,3,False
+Findex2021_BGD,fin13a,,float64,224,2,False
+Findex2021_BGD,fin13b,,float64,224,2,False
+Findex2021_BGD,fin13c,,float64,224,3,False
+Findex2021_BGD,fin13d,,float64,236,2,False
+Findex2021_BGD,fin14_1,,int64,1000,2,False
+Findex2021_BGD,fin14_2,,float64,26,3,False
+Findex2021_BGD,fin14_2_China,,float64,0,0,False
+Findex2021_BGD,fin14a,,int64,1000,3,False
+Findex2021_BGD,fin14a1,,int64,1000,3,False
+Findex2021_BGD,fin14b,,int64,1000,2,False
+Findex2021_BGD,fin14c,,float64,24,3,False
+Findex2021_BGD,fin14c_2,,float64,24,3,False
+Findex2021_BGD,fin14c_2_China,,float64,0,0,False
+Findex2021_BGD,fin16,,int64,1000,3,False
+Findex2021_BGD,fin17a,,int64,1000,3,False
+Findex2021_BGD,fin17a1,,float64,313,3,False
+Findex2021_BGD,fin17b,,int64,1000,3,False
+Findex2021_BGD,fin20,,int64,1000,3,False
+Findex2021_BGD,fin22a,,int64,1000,2,False
+Findex2021_BGD,fin22b,,int64,1000,2,False
+Findex2021_BGD,fin22c,,float64,89,2,False
+Findex2021_BGD,fin24,,int64,1000,8,False
+Findex2021_BGD,fin24a,,float64,866,4,False
+Findex2021_BGD,fin24b,,float64,866,5,False
+Findex2021_BGD,fin26,,int64,1000,3,False
+Findex2021_BGD,fin27_1,,float64,152,3,False
+Findex2021_BGD,fin27c1,,float64,18,3,False
+Findex2021_BGD,fin27c2,,float64,18,2,False
+Findex2021_BGD,fin28,,int64,1000,3,False
+Findex2021_BGD,fin29_1,,float64,274,2,False
+Findex2021_BGD,fin29c1,,float64,12,2,False
+Findex2021_BGD,fin29c2,,float64,12,3,False
+Findex2021_BGD,fin30,,int64,1000,3,False
+Findex2021_BGD,fin31a,,float64,365,3,False
+Findex2021_BGD,fin31b,,float64,365,3,False
+Findex2021_BGD,fin31b1,,float64,250,4,False
+Findex2021_BGD,fin31b1_China,,float64,0,0,False
+Findex2021_BGD,fin31c,,float64,115,3,False
+Findex2021_BGD,fin32,,int64,1000,3,False
+Findex2021_BGD,fin33,,float64,172,2,False
+Findex2021_BGD,fin34a,,float64,172,2,False
+Findex2021_BGD,fin34b,,float64,172,2,False
+Findex2021_BGD,fin34d,,float64,132,2,False
+Findex2021_BGD,fin34e,,float64,9,3,False
+Findex2021_BGD,fin35,,float64,41,2,False
+Findex2021_BGD,fin37,,int64,1000,2,False
+Findex2021_BGD,fin38,,int64,1000,3,False
+Findex2021_BGD,fin39a,,float64,121,2,False
+Findex2021_BGD,fin39b,,float64,121,2,False
+Findex2021_BGD,fin39d,,float64,33,2,False
+Findex2021_BGD,fin39e,,float64,9,2,False
+Findex2021_BGD,fin42,,int64,1000,2,False
+Findex2021_BGD,fin42a,,float64,163,2,False
+Findex2021_BGD,fin43a,,float64,163,2,False
+Findex2021_BGD,fin43b,,float64,163,2,False
+Findex2021_BGD,fin43d,,float64,159,2,False
+Findex2021_BGD,fin43e,,float64,10,1,False
+Findex2021_BGD,fin44a,,int64,1000,4,False
+Findex2021_BGD,fin44b,,int64,1000,5,False
+Findex2021_BGD,fin44c,,int64,1000,5,False
+Findex2021_BGD,fin44d,,int64,1000,5,False
+Findex2021_BGD,fin45,,float64,900,6,False
+Findex2021_BGD,fin45_1,,int64,1000,4,False
+Findex2021_BGD,fin45_1_China,,float64,0,0,False
+Findex2021_BGD,saved,,int64,1000,2,False
+Findex2021_BGD,borrowed,,int64,1000,2,False
+Findex2021_BGD,receive_wages,,int64,1000,5,False
+Findex2021_BGD,receive_transfers,,int64,1000,4,False
+Findex2021_BGD,receive_pension,,int64,1000,5,False
+Findex2021_BGD,receive_agriculture,,int64,1000,4,False
+Findex2021_BGD,pay_utilities,,int64,1000,5,False
+Findex2021_BGD,remittances,,int64,1000,6,False
+Findex2021_BGD,mobileowner,,int64,1000,2,False
+Findex2021_BGD,internetaccess,,int64,1000,3,False
+Findex2021_BGD,anydigpayment,,int64,1000,2,False
+Findex2021_BGD,merchantpay_dig,,int64,1000,2,False
+TCI2022_BGD,country,,object,4428,1,False
+TCI2022_BGD,method,,object,4428,4,False
+TCI2022_BGD,intercept_type,,object,934,3,False
+TCI2022_BGD,urban,,object,4428,2,False
+TCI2022_BGD,starttime,,object,3412,2564,False
+TCI2022_BGD,endtime,,object,4428,2807,False
+TCI2022_BGD,enum_assisted,,object,1517,2,False
+TCI2022_BGD,enum_id,,object,4428,36,False
+TCI2022_BGD,enum_female,,object,4428,2,False
+TCI2022_BGD,ca_id,,object,4428,79,False
+TCI2022_BGD,agent_id,,object,4428,666,True
+TCI2022_BGD,location_type,,object,2911,1,False
+TCI2022_BGD,agent_female,,object,3661,2,True
+TCI2022_BGD,wait_survey,,float64,913,64,False
+TCI2022_BGD,customer_id,,object,2451,934,False
+TCI2022_BGD,customer_female,,object,2451,2,False
+TCI2022_BGD,customer_age,,float64,2451,34,False
+TCI2022_BGD,customer_education,,object,149,4,False
+TCI2022_BGD,customer_ethnicity,,float64,0,0,False
+TCI2022_BGD,customer_ethnicity_oth,,float64,0,0,False
+TCI2022_BGD,visit_type,,object,934,3,False
+TCI2022_BGD,visit_type_other,,float64,0,0,False
+TCI2022_BGD,dist_home,,object,1481,7,False
+TCI2022_BGD,mm_account,,object,108,2,False
+TCI2022_BGD,mm_account_yrs,,float64,597,9,False
+TCI2022_BGD,mm_wagepayments,,object,597,3,False
+TCI2022_BGD,customer_home,,object,1090,1,False
+TCI2022_BGD,customer_home_cont,,object,1090,1,False
+TCI2022_BGD,customer_agent_count,,float64,1090,3,True
+TCI2022_BGD,customer_provider_acct,,object,1090,2,False
+TCI2022_BGD,customer_providers_yn,,object,1090,2,False
+TCI2022_BGD,customer_oth_providers,,object,1045,4,False
+TCI2022_BGD,customer_phone,,object,1090,1,False
+TCI2022_BGD,customer_whatsapp,,float64,0,0,False
+TCI2022_BGD,customer_test_pass,,float64,0,0,False
+TCI2022_BGD,customer_phone_function,,float64,0,0,False
+TCI2022_BGD,network_coverage,,object,1977,5,False
+TCI2022_BGD,transaction_type,,object,4230,10,False
+TCI2022_BGD,transaction_type__2,,object,2,2,False
+TCI2022_BGD,transaction_value,,float64,4187,32,False
+TCI2022_BGD,transaction_value__2,,float64,13,6,False
+TCI2022_BGD,transaction_value_actual,,float64,693,44,False
+TCI2022_BGD,transaction_value_actual__2,,float64,13,6,False
+TCI2022_BGD,transaction_value_actual__3,,float64,5,3,False
+TCI2022_BGD,transaction_value_actual__4,,float64,1,1,False
+TCI2022_BGD,provider,,object,4187,2,False
+TCI2022_BGD,provider_oth,,float64,0,0,False
+TCI2022_BGD,provider__2,,object,13,2,False
+TCI2022_BGD,pre_balance,,float64,3494,2310,False
+TCI2022_BGD,post_balance,,float64,2418,1795,False
+TCI2022_BGD,agent_present,,object,3493,2,True
+TCI2022_BGD,wait_time,,float64,2049,18,False
+TCI2022_BGD,transaction_time,,float64,2893,16,False
+TCI2022_BGD,othcust_n,,float64,2893,11,False
+TCI2022_BGD,device,,object,3553,14,False
+TCI2022_BGD,price_list,,object,2893,2,False
+TCI2022_BGD,price_list_official,,object,2783,16,False
+TCI2022_BGD,agent_knowname,,object,2082,2,True
+TCI2022_BGD,agent_usedbefore,,object,2082,2,True
+TCI2022_BGD,agent_freq,,object,2172,7,True
+TCI2022_BGD,merchant_freq,,object,1481,7,False
+TCI2022_BGD,agent_interactions,,object,844,7,True
+TCI2022_BGD,mm_pvd_ever,,object,1481,9,False
+TCI2022_BGD,mm_pvd_ever_oth,,float64,0,0,False
+TCI2022_BGD,mm_pvd_active,,object,1481,8,False
+TCI2022_BGD,mm_pvd_active_oth,,float64,0,0,False
+TCI2022_BGD,experience_selfserve,,object,1481,4,False
+TCI2022_BGD,experience_agent,,object,1481,20,True
+TCI2022_BGD,challenge_agent,,object,1481,2,True
+TCI2022_BGD,challenge_agent_know_redress,,object,19,2,True
+TCI2022_BGD,challenge_agent_redress,,object,19,5,True
+TCI2022_BGD,challenge_agent_redress_oth,,float64,0,0,True
+TCI2022_BGD,challenge_agent_resolve,,object,13,2,True
+TCI2022_BGD,merchant_price,,float64,115,46,False
+TCI2022_BGD,item_pay_yesno,,object,115,2,False
+TCI2022_BGD,merchant_paymode,,float64,114,2,False
+TCI2022_BGD,merchant_paymode_other,,float64,0,0,False
+TCI2022_BGD,merchant_fee_yn,,object,3,1,False
+TCI2022_BGD,merchant_fee,,float64,0,0,False
+TCI2022_BGD,ag_pvd_no,,float64,693,14,False
+TCI2022_BGD,ag_pvd_no__2,,float64,13,5,False
+TCI2022_BGD,ag_pvd_no__3,,float64,5,3,False
+TCI2022_BGD,ag_pvd_no__4,,float64,1,1,False
+TCI2022_BGD,ag_trans_no,,float64,661,9,False
+TCI2022_BGD,ag_trans_no__2,,float64,13,5,False
+TCI2022_BGD,ag_trans_no__3,,float64,5,4,False
+TCI2022_BGD,ag_trans_no__4,,float64,1,1,False
+TCI2022_BGD,ag_trans_why,,object,268,8,False
+TCI2022_BGD,ag_trans_why__2,,float64,5,2,False
+TCI2022_BGD,ag_trans_why__3,,float64,2,2,False
+TCI2022_BGD,ag_trans_why__4,,float64,1,1,False
+TCI2022_BGD,ag_trans_why_oth,,object,19,16,False
+TCI2022_BGD,ag_trans_why_oth__2,,float64,0,0,False
+TCI2022_BGD,ag_trans_why_oth__3,,float64,0,0,False
+TCI2022_BGD,ag_trans_why_oth__4,,float64,0,0,False
+TCI2022_BGD,provider_recipient,,object,360,3,False
+TCI2022_BGD,provider_recipient__2,,object,10,2,False
+TCI2022_BGD,provider_recipient__3,,object,5,2,False
+TCI2022_BGD,provider_recipient__4,,float64,0,0,False
+TCI2022_BGD,success,,object,3510,2,False
+TCI2022_BGD,success__2,,object,13,1,False
+TCI2022_BGD,success__3,,object,5,1,False
+TCI2022_BGD,success__4,,object,1,1,False
+TCI2022_BGD,fail_attempt,,object,399,2,False
+TCI2022_BGD,fail_attempt__2,,float64,0,0,False
+TCI2022_BGD,fail_attempt__3,,float64,0,0,False
+TCI2022_BGD,fail_attempt__4,,float64,0,0,False
+TCI2022_BGD,fail_why,,object,399,11,False
+TCI2022_BGD,fail_why__2,,float64,0,0,False
+TCI2022_BGD,fail_why_oth,,object,31,30,False
+TCI2022_BGD,fail_alt,,object,399,14,False
+TCI2022_BGD,fail_alt__2,,float64,0,0,False
+TCI2022_BGD,fail_alt_oth,,object,11,11,False
+TCI2022_BGD,fee_informed,,object,693,2,False
+TCI2022_BGD,fee_informed__2,,object,13,1,False
+TCI2022_BGD,fee_informed__3,,object,5,1,False
+TCI2022_BGD,fee_informed__4,,object,1,1,False
+TCI2022_BGD,fee_when,,object,1157,3,False
+TCI2022_BGD,fee_provider,,float64,1862,81,False
+TCI2022_BGD,fee_provider__2,,float64,13,2,False
+TCI2022_BGD,fee_provider__3,,float64,5,1,False
+TCI2022_BGD,fee_provider__4,,float64,1,1,False
+TCI2022_BGD,fee_acct,,float64,699,6,False
+TCI2022_BGD,fee_acct__2,,float64,13,1,False
+TCI2022_BGD,fee_acct__3,,float64,5,1,False
+TCI2022_BGD,fee_acct__4,,float64,1,1,False
+TCI2022_BGD,fee_cash,,float64,706,10,False
+TCI2022_BGD,fee_cash__2,,float64,13,2,False
+TCI2022_BGD,fee_cash__3,,float64,5,1,False
+TCI2022_BGD,fee_cash__4,,float64,1,1,False
+TCI2022_BGD,fee_official,,float64,3383,51,False
+TCI2022_BGD,fee_official__2,,float64,6,2,False
+TCI2022_BGD,fee_official__3,,float64,5,1,False
+TCI2022_BGD,fee_official__4,,float64,1,1,False
+TCI2022_BGD,fee_moddisclose,,object,1148,4,False
+TCI2022_BGD,trans_mode,,object,2184,6,False
+TCI2022_BGD,trans_mode__2,,float64,0,0,False
+TCI2022_BGD,trans_mode_oth,,float64,0,0,False
+TCI2022_BGD,trans_mode_choice,,object,663,2,False
+TCI2022_BGD,trans_mode_choice__2,,float64,0,0,False
+TCI2022_BGD,otc_mode,,object,642,2,False
+TCI2022_BGD,otc_mode_oth,,object,3927,1,False
+TCI2022_BGD,split,,object,2009,2,False
+TCI2022_BGD,split__2,,object,12,2,False
+TCI2022_BGD,split__3,,object,5,1,False
+TCI2022_BGD,split__4,,object,1,1,False
+TCI2022_BGD,split_num,,float64,3,1,False
+TCI2022_BGD,split_num__2,,float64,1,1,False
+TCI2022_BGD,split_value_r_1_2,,float64,1,1,False
+TCI2022_BGD,split_value_r_2_2,,float64,1,1,False
+TCI2022_BGD,receipt,,object,3111,2,False
+TCI2022_BGD,receipt__2,,object,13,2,False
+TCI2022_BGD,receipt__3,,object,5,2,False
+TCI2022_BGD,receipt__4,,object,1,1,False
+TCI2022_BGD,receipt_type,,float64,2435,4,False
+TCI2022_BGD,receipt_type__2,,object,5,1,False
+TCI2022_BGD,receipt_type__3,,object,1,1,False
+TCI2022_BGD,receipt_type__4,,object,1,1,False
+TCI2022_BGD,receipt_type_oth,,object,6,5,False
+TCI2022_BGD,othcust_overhear,,object,2997,2,False
+TCI2022_BGD,pin_hidden,,object,2418,2,True
+TCI2022_BGD,security,,object,3661,10,True
+TCI2022_BGD,security_expl,,object,10,7,True
+TCI2022_BGD,privacy,,object,3661,11,True
+TCI2022_BGD,privacy_expl,,object,10,5,True
+TCI2022_BGD,attitude,,object,3661,10,False
+TCI2022_BGD,attitude_expl,,object,17,13,False
+TCI2022_BGD,invasion,,object,2893,2,False
+TCI2022_BGD,suggestive,,object,2893,2,False
+TCI2022_BGD,teasing,,object,2893,2,False
+TCI2022_BGD,rude,,object,2893,2,False
+TCI2022_BGD,discrimination_gender,,object,2893,2,False
+TCI2022_BGD,discrimination_gender_expl,,float64,0,0,False
+TCI2022_BGD,discrimination_age,,object,2893,2,False
+TCI2022_BGD,discrimination_age_expl,,object,1,1,False
+TCI2022_BGD,discrimination_ethnicity,,object,2893,2,False
+TCI2022_BGD,discrimination_ethnicity_expl,,float64,0,0,False
+TCI2022_BGD,save_location_sm,,object,1481,14,False
+TCI2022_BGD,save_location_oth,,object,1,1,False
+TCI2022_BGD,save_location_amt_1,,float64,0,0,False
+TCI2022_BGD,save_location_amt_2,,float64,0,0,False
+TCI2022_BGD,save_location_amt_3,,float64,0,0,False
+TCI2022_BGD,save_location_amt_4,,float64,0,0,False
+TCI2022_BGD,mm_payments,,object,1481,4,False
+TCI2022_BGD,cash_advantages,,object,1481,23,False
+TCI2022_BGD,cash_advantages_oth,,float64,0,0,False
+TCI2022_BGD,mm_overdrawn,,object,1517,2,False
+TCI2022_BGD,customercount_male,,float64,844,9,False
+TCI2022_BGD,customercount_female,,float64,844,7,False
+TCI2022_BGD,known_agent,,object,1517,2,True
+TCI2022_BGD,key,,object,3458,2788,False
+TCI2023_BGD,country,,object,1565,1,False
+TCI2023_BGD,method,,object,1565,1,False
+TCI2023_BGD,urban,,object,1565,2,False
+TCI2023_BGD,starttime,,object,1565,1357,False
+TCI2023_BGD,endtime,,object,1565,1217,False
+TCI2023_BGD,enum_assisted,,object,1565,1,False
+TCI2023_BGD,enum_id,,object,1565,36,False
+TCI2023_BGD,enum_female,,object,1565,2,False
+TCI2023_BGD,ca_id,,object,1565,77,False
+TCI2023_BGD,agent_id,,object,1565,409,True
+TCI2023_BGD,agent_gps,,object,1565,400,True
+TCI2023_BGD,location_type,,object,1565,1,False
+TCI2023_BGD,agent_female,,object,1322,2,True
+TCI2023_BGD,agent_age,,object,1322,4,True
+TCI2023_BGD,customer_id,,object,1565,304,False
+TCI2023_BGD,customer_female,,object,1565,2,False
+TCI2023_BGD,customer_age,,int64,1565,33,False
+TCI2023_BGD,customer_education,,object,1535,6,False
+TCI2023_BGD,mm_account_yrs,,int64,1565,9,False
+TCI2023_BGD,mm_wagepayments,,object,1565,24,False
+TCI2023_BGD,customer_phone,,object,1565,2,False
+TCI2023_BGD,network_coverage,,object,1565,5,False
+TCI2023_BGD,transaction_type,,object,1565,3,False
+TCI2023_BGD,transaction_value,,int64,1565,1,False
+TCI2023_BGD,provider,,object,1565,2,False
+TCI2023_BGD,pre_balance,,float64,1565,1206,False
+TCI2023_BGD,post_balance,,float64,1175,1084,False
+TCI2023_BGD,agent_present,,object,1565,2,True
+TCI2023_BGD,agent_open_when,,object,1565,2,True
+TCI2023_BGD,agent_open_time,,object,1055,80,True
+TCI2023_BGD,wait_time,,float64,1322,12,False
+TCI2023_BGD,transaction_time,,float64,1322,13,False
+TCI2023_BGD,othcust_n,,float64,1322,9,False
+TCI2023_BGD,othcust_n_female,,float64,1049,5,False
+TCI2023_BGD,othcust_n_male,,float64,1049,9,False
+TCI2023_BGD,employees_n,,float64,1322,5,False
+TCI2023_BGD,device,,object,1322,11,False
+TCI2023_BGD,device_oth,,object,2,2,False
+TCI2023_BGD,price_list,,object,1322,2,False
+TCI2023_BGD,price_list_official,,object,1235,9,False
+TCI2023_BGD,agent_knowname,,object,1322,2,True
+TCI2023_BGD,agent_usedbefore,,object,1322,2,True
+TCI2023_BGD,agent_freq,,object,1322,6,True
+TCI2023_BGD,experience_agent,,object,1565,12,True
+TCI2023_BGD,challenge_agent,,object,1565,2,True
+TCI2023_BGD,success,,object,1322,2,False
+TCI2023_BGD,fail_attempt,,object,147,2,False
+TCI2023_BGD,fail_why_asked,,object,147,2,False
+TCI2023_BGD,fail_why,,object,147,8,False
+TCI2023_BGD,fail_why_oth,,object,6,6,False
+TCI2023_BGD,fail_alt_asked,,object,147,2,False
+TCI2023_BGD,fail_alt,,object,147,12,False
+TCI2023_BGD,fail_alt_oth,,object,4,4,False
+TCI2023_BGD,fee,,float64,1175,10,False
+TCI2023_BGD,fee_when,,object,715,3,False
+TCI2023_BGD,fee_moddisclose,,object,715,4,False
+TCI2023_BGD,fee_mode,,object,1122,5,False
+TCI2023_BGD,fee_provider,,float64,696,10,False
+TCI2023_BGD,fee_acct,,float64,17,4,False
+TCI2023_BGD,fee_cash,,float64,5,3,False
+TCI2023_BGD,fee_official,,float64,1565,4,False
+TCI2023_BGD,otc_mode,,float64,0,0,False
+TCI2023_BGD,otc_mode_oth,,float64,0,0,False
+TCI2023_BGD,receipt,,object,1175,2,False
+TCI2023_BGD,receipt_type,,object,1147,3,False
+TCI2023_BGD,receipt_type_oth,,object,1,1,False
+TCI2023_BGD,othcust_overhear,,object,1175,2,False
+TCI2023_BGD,pin_hidden,,object,1175,2,True
+TCI2023_BGD,security,,object,1322,8,True
+TCI2023_BGD,security_expl,,object,777,2,True
+TCI2023_BGD,privacy,,object,1322,8,True
+TCI2023_BGD,privacy_expl,,object,777,2,True
+TCI2023_BGD,attitude,,object,1322,9,False
+TCI2023_BGD,attitude_expl,,object,7,7,False
+TCI2023_BGD,invasion,,object,1322,2,False
+TCI2023_BGD,suggestive,,object,1322,2,False
+TCI2023_BGD,teasing,,object,1322,2,False
+TCI2023_BGD,rude,,object,1322,2,False
+TCI2023_BGD,discrimination_gender,,object,1322,2,False
+TCI2023_BGD,discrimination_gender_expl,,object,1,1,False
+TCI2023_BGD,discrimination_age,,object,1322,2,False
+TCI2023_BGD,discrimination_age_expl,,object,2,2,False
+TCI2023_BGD,discrimination_ethnicity,,object,1322,1,False
+TCI2023_BGD,discrimination_ethnicity_expl,,float64,0,0,False
+TCI2023_BGD,cash_advantages,,object,1565,16,False
+TCI2023_BGD,cash_advantages_oth,,float64,0,0,False
+TCI2023_BGD,mm_overdrawn,,object,1565,2,False
+TCI2023_BGD,identifying_key,,object,1175,2,False

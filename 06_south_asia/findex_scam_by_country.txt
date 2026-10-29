@@ -1,0 +1,16 @@
+country, item, wtd%, ~95%CI (Kish n_eff, approx), n_valid, n_yes
+## Bangladesh: rows=1000 cols=199 con21 answered=791 not-asked/NaN=208
+  con21 unknown caller asked for money: 12.7% [10.1-15.3] n=791 yes=86
+  con22 sent money (of con21 yes):      16.4% [7.7-25.1] n=86 yes=14
+## India: rows=3000 cols=199 con21 answered=2145 not-asked/NaN=855
+  con21 unknown caller asked for money: 9.4% [7.9-10.8] n=2145 yes=219
+  con22 sent money (of con21 yes):      21.0% [14.5-27.4] n=219 yes=45
+## Nepal: rows=1000 cols=199 con21 answered=821 not-asked/NaN=177
+  con21 unknown caller asked for money: 6.3% [4.4-8.3] n=821 yes=60
+  con22 sent money (of con21 yes):      8.7% [0.1-17.2] n=60 yes=6
+## Pakistan: rows=1000 cols=199 con21 answered=675 not-asked/NaN=320
+  con21 unknown caller asked for money: 19.1% [15.3-22.8] n=675 yes=158
+  con22 sent money (of con21 yes):      10.6% [4.7-16.6] n=158 yes=17
+## Sri Lanka: rows=1000 cols=199 con21 answered=763 not-asked/NaN=237
+  con21 unknown caller asked for money: 4.1% [2.3-5.8] n=763 yes=28
+  con22 sent money (of con21 yes):      10.9% [0.0-25.6] n=28 yes=2

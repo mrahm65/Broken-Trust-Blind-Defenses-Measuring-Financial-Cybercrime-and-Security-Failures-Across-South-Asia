@@ -1,0 +1,28 @@
+Label      HAM  PROMO  SPAM    All
+Source                            
+SMS       3723   3681   280   7684
+Telegram   181     14  2404   2599
+All       3904   3695  2684  10283
+{'ANNOTATOR-REVIEWED': 9287, 'MANUAL': 996}
+label     normal  promo  smish   All
+source                              
+Banglish     650    443    708  1801
+Bengali      644    439    707  1790
+CodeMix      593    398    688  1679
+English      601    428    706  1735
+All         2488   1708   2809  7005
+{'SMS': 1701, 'Email': 1170, 'App Notification': 699, 'Facebook Post': 440, 'Messenger': 410, 'Web Portal Notice': 400, 'Push Notification': 400, 'Website Text': 320, 'Facebook_Message': 240, 'Website_Text': 120, 'Website Notice': 100}
+label       legitimate  scam
+split                       
+test               450   450
+train             2100  2100
+validation         450   450
+BanglaPhish train∩test exact texts: 2 of test 815
+{'ham': 59.8, 'scam': 70.0}
+    label                                                               message
+187  scam         Your bank loan has been approved. Send documents to finalize.
+460  scam                  আপনার ব্যাংক অ্যাকাউন্টের বিস্তারিত তথ্য আপডেট করুন।
+491  scam             আজকের বিশেষ অফার! আপনার ডিসকাউন্ট এনজয় করতে কল করুন আজই।
+306  scam  Congratulations! You won a free iPhone. Claim now at secure-link.com
+{0: 0.001, 1: 0.002}
+{(0, 'https'): 0.746, (0, 'http'): 0.254, (1, 'http'): 0.974, (1, 'https'): 0.026}

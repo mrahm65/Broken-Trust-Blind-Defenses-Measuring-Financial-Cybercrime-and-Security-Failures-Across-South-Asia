@@ -1,0 +1,61 @@
+
+## FSD (523, 2)
+cols: ['label', 'message']
+dup rows: 3
+
+## BTTC (10283, 5)
+cols: ['Text', 'Text_Clean', 'Label', 'Source', 'Annotation_Process']
+dup rows: 0
+
+## BengaliSMS (7005, 4)
+cols: ['label', 'text', 'source', 'split']
+dup rows: 0
+
+## Bangalabarta_clean (1205, 3)
+cols: ['label', 'text', 'split']
+dup rows: 0
+
+## Bangalabarta_raw (2772, 2)
+cols: ['label', 'text']
+dup rows: 1563
+
+## BanglaPhish (6000, 28)
+cols: ['sample_id', 'dataset_name', 'version', 'domain_id', 'domain', 'subcategory', 'text_bn', 'label', 'label_binary', 'split', 'benchmark_split', 'source_type']
+dup rows: 0
+
+## PhishBD (131167, 75)
+cols: ['url', 'label', 'url_length', 'domain_length', 'subdomain_length', 'path_length', 'query_length', 'dot_count', 'hyphen_count', 'underscore_count', 'slash_count', 'at_count']
+dup rows: 0
+FSD text col: message | label cols: ['label']
+{'scam': 310, 'ham': 213}
+exact dup texts: 3 | normalized dup texts: 7
+BTTC text col: Text | label cols: ['Label']
+{'HAM': 3904, 'PROMO': 3695, 'SPAM': 2684}
+exact dup texts: 0 | normalized dup texts: 3480
+BengaliSMS text col: text | label cols: ['label']
+{'smish': 2809, 'normal': 2488, 'promo': 1708}
+exact dup texts: 0 | normalized dup texts: 320
+Bangalabarta_clean text col: text | label cols: ['label']
+{'smish': 520, 'normal': 439, 'promo': 246}
+exact dup texts: 0 | normalized dup texts: 99
+Bangalabarta_raw text col: text | label cols: ['label']
+{'smish': 924, 'promo': 924, 'normal': 924}
+exact dup texts: 1564 | normalized dup texts: 1666
+BanglaPhish text col: text_bn | label cols: ['subcategory', 'label', 'label_binary', 'source_type']
+{'Delivered': 40, 'Service Information': 40, 'Customer Support Ticket': 40, 'Security Notification No Action': 40, 'Result Publication': 40, 'Customer Care Ticket': 40, 'Balance Update Alert': 40, 'Transaction Confirmation': 40}
+{'scam': 3000, 'legitimate': 3000}
+exact dup texts: 584 | normalized dup texts: 645
+
+== normalized text overlap (unique texts) ==
+BTTC ∩ BengaliSMS: 40  (0.6% of BTTC, 0.6% of BengaliSMS)
+BTTC ∩ Bangalabarta_clean: 40  (0.6% of BTTC, 3.6% of Bangalabarta_clean)
+BTTC ∩ Bangalabarta_raw: 40  (0.6% of BTTC, 3.6% of Bangalabarta_raw)
+BengaliSMS ∩ Bangalabarta_clean: 1106  (16.5% of BengaliSMS, 100.0% of Bangalabarta_clean)
+BengaliSMS ∩ Bangalabarta_raw: 1106  (16.5% of BengaliSMS, 100.0% of Bangalabarta_raw)
+Bangalabarta_clean ∩ Bangalabarta_raw: 1106  (100.0% of Bangalabarta_clean, 100.0% of Bangalabarta_raw)
+
+PhishBD cols 75
+['label']
+{1: 91817, 0: 39350}
+url cols ['url', 'url_length', 'entropy_url', 'cv_ratio_url', 'tld_count_in_url', 'new_url_digit_letter_ratio', 'bd_brand_in_url']
+dup urls 0
