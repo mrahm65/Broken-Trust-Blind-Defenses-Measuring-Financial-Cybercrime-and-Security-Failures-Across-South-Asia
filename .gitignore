@@ -13,3 +13,36 @@ TCI_Fieldwork*.csv
 *.pdf.bak
 cache.json
 progress.log
+
+# ==================================================
+# MFS Research - Restricted Evidence
+# ==================================================
+
+# Reviewer evidence and internal annotation
+**/Reviewer_Evidence.csv
+**/*Sanitized_Evidence*.csv
+**/*Blank_Annotations*.csv
+**/*Completed_Annotations*.csv
+**/*Calibration_Reference_Key*.csv
+**/*Reviewer_Assignment_Register*.csv
+
+# Privacy audits and approval records
+**/*Privacy_Audit*.csv
+**/*Redaction_Audit*.csv
+**/*Release_Status*.csv
+**/*Launch_Status*.csv
+
+# Archived technical evidence
+**/*Technical_Evidence*.tsv
+**/WAYBACK-*.html
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+__pycache__/
+.ipynb_checkpoints/
+
