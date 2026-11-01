@@ -1,0 +1,4 @@
+﻿"file_name","total_rows","columns","matching_case_ids","case_ids"
+"Phase11_5_10_Final_Manifest.csv","3","artifact_id; filename; size_bytes; sha256; validation_status","0",""
+"training_corpus.csv","1085","text; label; source","0",""
+"mohtasib_fraud_cases.csv","4","case; page; attack_sequence; payments; authorization_evidence; control_failures_found_by_ruling; outcome; research_note","0",""
