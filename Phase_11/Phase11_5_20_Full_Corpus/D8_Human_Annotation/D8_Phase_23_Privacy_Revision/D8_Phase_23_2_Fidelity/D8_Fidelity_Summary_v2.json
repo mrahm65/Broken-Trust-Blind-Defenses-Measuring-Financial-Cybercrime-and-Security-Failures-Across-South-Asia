@@ -1,0 +1,28 @@
+﻿{
+    "phase":  "D8.2D.23.2",
+    "original_corpus_paragraphs":  282,
+    "total_flagged_records":  46,
+    "revision_proposals":  44,
+    "targeted_proposals":  9,
+    "new_drafted_proposals":  35,
+    "unresolved_escalations":  2,
+    "automated_comparisons_completed":  44,
+    "numeric_change_review_records":  40,
+    "mechanism_term_change_review_records":  35,
+    "sensitive_pattern_review_records":  4,
+    "substantive_semantic_reviews_completed":  0,
+    "independently_source_verified_revisions":  0,
+    "human_approved_revisions":  0,
+    "original_evidence_matching":  "PASS",
+    "privacy_resolution_status":  "PENDING",
+    "source_fidelity_status":  "PENDING",
+    "release_authorized":  false,
+    "limitations":  [
+                        "Numeric-token differences are screening signals, not verified factual errors.",
+                        "Mechanism-term comparison is lexical and cannot establish semantic fidelity.",
+                        "Privacy regex checks do not detect all identifying information.",
+                        "Retained numbers may still be sensitive.",
+                        "Escalated records are excluded from revision approval.",
+                        "Independent source verification and human review remain pending."
+                    ]
+}

@@ -1,0 +1,32 @@
+{
+  "phase": "E.6-D.7F.4",
+  "passed": true,
+  "checked_inputs": [
+    {
+      "input": "catalog",
+      "hash_match": true,
+      "size_match": true,
+      "d7d_match": true
+    },
+    {
+      "input": "evidence",
+      "hash_match": true,
+      "size_match": true,
+      "d7d_match": true
+    },
+    {
+      "input": "codebook",
+      "hash_match": true,
+      "size_match": true,
+      "d7d_match": true
+    },
+    {
+      "input": "annotations",
+      "hash_match": true,
+      "size_match": true,
+      "d7d_match": true
+    }
+  ],
+  "errors": [],
+  "human_validation": "NOT_PERFORMED"
+}

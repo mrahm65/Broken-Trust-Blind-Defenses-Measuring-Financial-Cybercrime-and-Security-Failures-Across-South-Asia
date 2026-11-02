@@ -1,0 +1,86 @@
+﻿PHASE 11.5.20-E.5
+INDEPENDENT ANNOTATION INSTRUCTIONS
+
+PROJECT
+Broken Trust, Blind Defenses:
+Measuring Financial Cybercrime and Security Failures Across South Asia
+
+OBJECTIVE
+Independently identify financial cybercrime mechanisms
+documented in 20 Bangladesh investigations.
+
+INPUT MATERIALS
+1. E5_Annotation_Codebook.csv
+2. E5_Blinded_Evidence_Corpus.csv
+3. E5_Blinded_Reviewer_Sheet.csv
+
+ANNOTATION UNIT
+Each case is the primary annotation unit.
+
+Multiple mechanisms may be assigned to one case.
+
+ANNOTATION PROCEDURE
+1. Read the evidence associated with each case.
+2. Examine the mechanism definitions in the codebook.
+3. Assign all mechanisms directly supported by evidence.
+4. Record paragraph IDs supporting each assigned mechanism.
+5. Document relevant limitations and alternative explanations.
+6. Distinguish reported attempts from completed transactions.
+7. Record confidence and an evidence level.
+8. Work independently without consulting another reviewer.
+
+EVIDENCE LEVELS
+E1 = Inspectable technical evidence.
+E2 = Behavior directly reported as observed by investigators.
+E3 = Secondhand reporting, victim statements, or contextual evidence.
+
+EVIDENCE LEVEL CAUTION
+Evidence levels describe support for individual claims.
+They are not overall case-quality scores.
+
+DECISION VALUES
+SUPPORTED
+INSUFFICIENT_EVIDENCE
+NOT_APPLICABLE
+
+CONFIDENCE VALUES
+HIGH
+MEDIUM
+LOW
+
+MULTIPLE MECHANISMS
+Separate mechanism codes with semicolons.
+
+EXAMPLE
+APM;BRAND_IMPERSONATION
+
+NEGATIVE EVIDENCE
+INSUFFICIENT_EVIDENCE does not mean a mechanism is absent.
+It means the available evidence does not establish it.
+
+TECHNICAL VULNERABILITIES
+Do not classify ordinary fraud or social engineering
+as a payment-provider software vulnerability without
+specific evidence of a technical control failure.
+
+PAYMENT OUTCOMES
+A payment request does not establish a completed transfer.
+An OTP request does not establish account compromise.
+
+INDEPENDENCE REQUIREMENT
+Do not consult the existing E.2 or E.4 classifications.
+Do not compare answers with another reviewer before submission.
+
+SOURCE LIMITATION
+This evidence corpus consists of selected paragraphs.
+Reviewers must flag decisions requiring full publisher context
+or archived technical artifacts.
+
+PRIVACY
+Do not circulate victim names, phone numbers,
+financial identifiers, or sensitive documents
+without appropriate review and minimization.
+
+AFTER ANNOTATION
+Submit the completed reviewer sheet.
+Do not alter the original evidence corpus.

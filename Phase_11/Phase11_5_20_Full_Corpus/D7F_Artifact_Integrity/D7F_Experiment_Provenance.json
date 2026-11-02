@@ -1,0 +1,13 @@
+﻿{
+    "project":  "Broken Trust, Blind Defenses: Measuring Financial Cybercrime and Security Failures Across South Asia",
+    "research_phase":  "E.6-D.7F",
+    "git_commit":  "37d493737d3d0cb45b95b05728b65be86aaff15c",
+    "timestamp_utc":  "2026-11-01T15:47:47.0955508Z",
+    "cases":  20,
+    "evidence_paragraphs":  282,
+    "mechanisms":  13,
+    "case_mechanism_pairs":  260,
+    "classification_status":  "AI_PRELIMINARY",
+    "independent_human_validation":  "NOT_PERFORMED",
+    "input_manifest":  "D7F_Input_Integrity_Manifest.csv"
+}

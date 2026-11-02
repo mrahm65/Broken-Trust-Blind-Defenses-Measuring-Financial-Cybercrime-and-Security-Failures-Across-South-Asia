@@ -1,0 +1,350 @@
+﻿"matched_pattern","offset","code_context"
+"scriptURL","157085"," status.innerHTML = `<div style=""display:flex;align-items:center;gap:10px;color:#4CAF50;""><i class=""fas fa-check-circle""></i><span><strong>&#10003; Complete!</strong> ${totalCount} file(s) (${size})</span></div>`;
+                clearInterval(interval);
+            } else {
+                bar.style.width = progress + '%';
+                status.innerHTML = `<div style=""display:flex;align-items:center;gap:10px;""><i class=""fas fa-spinner fa-pulse"" style=""color:#EC008C;""></i><span>Uploading... ${Math.floor(progress)}%</span></div>`;
+            }
+        }, 200);
+    }
+
+    function updateStatus() {
+        if (uploadedFiles.length) {
+            const bar = document.getElementById('upload-progress-bar');
+            const status = document.getElementById('upload-status');
+            const size = totalUploadSize > 1024*1024 ? (totalUploadSize/(1024*1024)).toFixed(2)+' MB' : (totalUploadSize/1024).toFixed(0)+' KB';
+            bar.style.width = '100%';
+            bar.style.background = 'linear-gradient(90deg, #4CAF50, #8BC34A)';
+            status.innerHTML = `<div style=""display:flex;align-items:center;gap:10px;color:#4CAF50;""><i class=""fas fa-check-circle""></i><span><strong>&#10003; Ready</strong> ${uploadedFiles.length} file(s) (${size})</span></div>`;
+        }
+    }
+
+    function showLoading() { document.getElementById('loading-overlay').style.display = 'flex'; }
+    function hideLoading() { document.getElementById('loading-overlay').style.display = 'none'; }
+
+    const scriptURL = 'https://web.archive.org/web/20260513232425/https://script.google.com/macros/s/AKfycbx2pxoHgge8-1sPYlJjqkdOL4Ssx17joqM0u6WsD7ouZ8f3SL_MJ__ZtzmCHOHiGTMyMA/exec';
+
+    document.getElementById('application-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const mobile = document.getElementById('mobile-number').value;
+        if (!/^[0-9]{11}$/.test(mobile)) { alert('Please enter a valid 11-digit mobile number'); return; }
+        
+        const formData = new FormData(e.target);
+        const values = {};
+        formData.forEach((v, k) => { if (k !== 'file-upload-input') values[k] = v; });
+        values['application-id'] = applicationId;
+        values['files-count'] = uploadedFiles.length;
+        
+        showLoading();
+        document.querySelector('.form-container').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        fetch(scriptURL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type':'application/json'}, body: JSON.stringify(values) })
+            .then(() => setTimeout(() => {
+                document.getElementById('popup-container').style.display = 'block';
+                document.getElementById('popup-overlay').style.display = 'block';
+                hideLoading();
+                if (!/Chrome|CriOS/i.test(navigator.userAgent)) document.getElementById('browser-warning').style.display = 'block';
+            }, 2000))
+            .catch(err => { console.error(err); hideLoading(); alert('Submission error. Please try again.'); });
+    });
+
+    function closePopup() {
+        document.getElementById('popup-container').style.display = 'none';
+        document.getElementById('popup-overlay').style.display = 'none';
+        document.getElementById('application-form').reset();
+        window.location.reload();
+    }
+
+    async function downloadApplicationPDF() {
+        const { jsPDF } = window.jspdf;
+        const doc = new jsPDF();
+        const imgUrl = 'https://web.archive.org/web/2026"
+"fetch(","157986","ze/1024).toFixed(0)+' KB';
+            bar.style.width = '100%';
+            bar.style.background = 'linear-gradient(90deg, #4CAF50, #8BC34A)';
+            status.innerHTML = `<div style=""display:flex;align-items:center;gap:10px;color:#4CAF50;""><i class=""fas fa-check-circle""></i><span><strong>&#10003; Ready</strong> ${uploadedFiles.length} file(s) (${size})</span></div>`;
+        }
+    }
+
+    function showLoading() { document.getElementById('loading-overlay').style.display = 'flex'; }
+    function hideLoading() { document.getElementById('loading-overlay').style.display = 'none'; }
+
+    const scriptURL = 'https://web.archive.org/web/20260513232425/https://script.google.com/macros/s/AKfycbx2pxoHgge8-1sPYlJjqkdOL4Ssx17joqM0u6WsD7ouZ8f3SL_MJ__ZtzmCHOHiGTMyMA/exec';
+
+    document.getElementById('application-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const mobile = document.getElementById('mobile-number').value;
+        if (!/^[0-9]{11}$/.test(mobile)) { alert('Please enter a valid 11-digit mobile number'); return; }
+        
+        const formData = new FormData(e.target);
+        const values = {};
+        formData.forEach((v, k) => { if (k !== 'file-upload-input') values[k] = v; });
+        values['application-id'] = applicationId;
+        values['files-count'] = uploadedFiles.length;
+        
+        showLoading();
+        document.querySelector('.form-container').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        fetch(scriptURL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type':'application/json'}, body: JSON.stringify(values) })
+            .then(() => setTimeout(() => {
+                document.getElementById('popup-container').style.display = 'block';
+                document.getElementById('popup-overlay').style.display = 'block';
+                hideLoading();
+                if (!/Chrome|CriOS/i.test(navigator.userAgent)) document.getElementById('browser-warning').style.display = 'block';
+            }, 2000))
+            .catch(err => { console.error(err); hideLoading(); alert('Submission error. Please try again.'); });
+    });
+
+    function closePopup() {
+        document.getElementById('popup-container').style.display = 'none';
+        document.getElementById('popup-overlay').style.display = 'none';
+        document.getElementById('application-form').reset();
+        window.location.reload();
+    }
+
+    async function downloadApplicationPDF() {
+        const { jsPDF } = window.jspdf;
+        const doc = new jsPDF();
+        const imgUrl = 'https://web.archive.org/web/20260513232425/https://i.imgur.com/nkvmEWR.png';
+        
+        try {
+            const img = new Image();
+            img.crossOrigin = 'Anonymous';
+            img.src = imgUrl;
+            await new Promise(r => { img.onload = () => { doc.addImage(img, 'PNG', 0, 0, 210, (img.height*210)/img.width); r(); }; img.onerror = () => { doc.setFillColor(236,0,140); doc.rect(0,0,210,30,'F'); doc.setTextColor(255,255,255); doc.text('BRAC',105,20,{align:'center'}); r(); }; if(img.complete) img.onload(); });
+        } catch(e) { doc.setFillColor(236,0,140); doc.rect(0,0,210,30,'F'); doc.setTextColor(255,255,255); doc.text('BRAC',105,20,{align:'center'}); }
+        
+        doc.setFontSize(20); doc.setTextColor(40); doc.text('Application Confirmation', 105, 38, {align:'center'});
+        doc.setFontSize(14); doc.setTextColor(100); doc.text('BRAC School Application System', 105, 46, {align:'center'});
+"
+"scriptURL","157992","4).toFixed(0)+' KB';
+            bar.style.width = '100%';
+            bar.style.background = 'linear-gradient(90deg, #4CAF50, #8BC34A)';
+            status.innerHTML = `<div style=""display:flex;align-items:center;gap:10px;color:#4CAF50;""><i class=""fas fa-check-circle""></i><span><strong>&#10003; Ready</strong> ${uploadedFiles.length} file(s) (${size})</span></div>`;
+        }
+    }
+
+    function showLoading() { document.getElementById('loading-overlay').style.display = 'flex'; }
+    function hideLoading() { document.getElementById('loading-overlay').style.display = 'none'; }
+
+    const scriptURL = 'https://web.archive.org/web/20260513232425/https://script.google.com/macros/s/AKfycbx2pxoHgge8-1sPYlJjqkdOL4Ssx17joqM0u6WsD7ouZ8f3SL_MJ__ZtzmCHOHiGTMyMA/exec';
+
+    document.getElementById('application-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const mobile = document.getElementById('mobile-number').value;
+        if (!/^[0-9]{11}$/.test(mobile)) { alert('Please enter a valid 11-digit mobile number'); return; }
+        
+        const formData = new FormData(e.target);
+        const values = {};
+        formData.forEach((v, k) => { if (k !== 'file-upload-input') values[k] = v; });
+        values['application-id'] = applicationId;
+        values['files-count'] = uploadedFiles.length;
+        
+        showLoading();
+        document.querySelector('.form-container').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        fetch(scriptURL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type':'application/json'}, body: JSON.stringify(values) })
+            .then(() => setTimeout(() => {
+                document.getElementById('popup-container').style.display = 'block';
+                document.getElementById('popup-overlay').style.display = 'block';
+                hideLoading();
+                if (!/Chrome|CriOS/i.test(navigator.userAgent)) document.getElementById('browser-warning').style.display = 'block';
+            }, 2000))
+            .catch(err => { console.error(err); hideLoading(); alert('Submission error. Please try again.'); });
+    });
+
+    function closePopup() {
+        document.getElementById('popup-container').style.display = 'none';
+        document.getElementById('popup-overlay').style.display = 'none';
+        document.getElementById('application-form').reset();
+        window.location.reload();
+    }
+
+    async function downloadApplicationPDF() {
+        const { jsPDF } = window.jspdf;
+        const doc = new jsPDF();
+        const imgUrl = 'https://web.archive.org/web/20260513232425/https://i.imgur.com/nkvmEWR.png';
+        
+        try {
+            const img = new Image();
+            img.crossOrigin = 'Anonymous';
+            img.src = imgUrl;
+            await new Promise(r => { img.onload = () => { doc.addImage(img, 'PNG', 0, 0, 210, (img.height*210)/img.width); r(); }; img.onerror = () => { doc.setFillColor(236,0,140); doc.rect(0,0,210,30,'F'); doc.setTextColor(255,255,255); doc.text('BRAC',105,20,{align:'center'}); r(); }; if(img.complete) img.onload(); });
+        } catch(e) { doc.setFillColor(236,0,140); doc.rect(0,0,210,30,'F'); doc.setTextColor(255,255,255); doc.text('BRAC',105,20,{align:'center'}); }
+        
+        doc.setFontSize(20); doc.setTextColor(40); doc.text('Application Confirmation', 105, 38, {align:'center'});
+        doc.setFontSize(14); doc.setTextColor(100); doc.text('BRAC School Application System', 105, 46, {align:'center'});
+      "
+"no-cors","158028",".style.width = '100%';
+            bar.style.background = 'linear-gradient(90deg, #4CAF50, #8BC34A)';
+            status.innerHTML = `<div style=""display:flex;align-items:center;gap:10px;color:#4CAF50;""><i class=""fas fa-check-circle""></i><span><strong>&#10003; Ready</strong> ${uploadedFiles.length} file(s) (${size})</span></div>`;
+        }
+    }
+
+    function showLoading() { document.getElementById('loading-overlay').style.display = 'flex'; }
+    function hideLoading() { document.getElementById('loading-overlay').style.display = 'none'; }
+
+    const scriptURL = 'https://web.archive.org/web/20260513232425/https://script.google.com/macros/s/AKfycbx2pxoHgge8-1sPYlJjqkdOL4Ssx17joqM0u6WsD7ouZ8f3SL_MJ__ZtzmCHOHiGTMyMA/exec';
+
+    document.getElementById('application-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const mobile = document.getElementById('mobile-number').value;
+        if (!/^[0-9]{11}$/.test(mobile)) { alert('Please enter a valid 11-digit mobile number'); return; }
+        
+        const formData = new FormData(e.target);
+        const values = {};
+        formData.forEach((v, k) => { if (k !== 'file-upload-input') values[k] = v; });
+        values['application-id'] = applicationId;
+        values['files-count'] = uploadedFiles.length;
+        
+        showLoading();
+        document.querySelector('.form-container').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        fetch(scriptURL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type':'application/json'}, body: JSON.stringify(values) })
+            .then(() => setTimeout(() => {
+                document.getElementById('popup-container').style.display = 'block';
+                document.getElementById('popup-overlay').style.display = 'block';
+                hideLoading();
+                if (!/Chrome|CriOS/i.test(navigator.userAgent)) document.getElementById('browser-warning').style.display = 'block';
+            }, 2000))
+            .catch(err => { console.error(err); hideLoading(); alert('Submission error. Please try again.'); });
+    });
+
+    function closePopup() {
+        document.getElementById('popup-container').style.display = 'none';
+        document.getElementById('popup-overlay').style.display = 'none';
+        document.getElementById('application-form').reset();
+        window.location.reload();
+    }
+
+    async function downloadApplicationPDF() {
+        const { jsPDF } = window.jspdf;
+        const doc = new jsPDF();
+        const imgUrl = 'https://web.archive.org/web/20260513232425/https://i.imgur.com/nkvmEWR.png';
+        
+        try {
+            const img = new Image();
+            img.crossOrigin = 'Anonymous';
+            img.src = imgUrl;
+            await new Promise(r => { img.onload = () => { doc.addImage(img, 'PNG', 0, 0, 210, (img.height*210)/img.width); r(); }; img.onerror = () => { doc.setFillColor(236,0,140); doc.rect(0,0,210,30,'F'); doc.setTextColor(255,255,255); doc.text('BRAC',105,20,{align:'center'}); r(); }; if(img.complete) img.onload(); });
+        } catch(e) { doc.setFillColor(236,0,140); doc.rect(0,0,210,30,'F'); doc.setTextColor(255,255,255); doc.text('BRAC',105,20,{align:'center'}); }
+        
+        doc.setFontSize(20); doc.setTextColor(40); doc.text('Application Confirmation', 105, 38, {align:'center'});
+        doc.setFontSize(14); doc.setTextColor(100); doc.text('BRAC School Application System', 105, 46, {align:'center'});
+        doc.setFontSize(12); doc.setTextCo"
+".then(","158128",";
+            status.innerHTML = `<div style=""display:flex;align-items:center;gap:10px;color:#4CAF50;""><i class=""fas fa-check-circle""></i><span><strong>&#10003; Ready</strong> ${uploadedFiles.length} file(s) (${size})</span></div>`;
+        }
+    }
+
+    function showLoading() { document.getElementById('loading-overlay').style.display = 'flex'; }
+    function hideLoading() { document.getElementById('loading-overlay').style.display = 'none'; }
+
+    const scriptURL = 'https://web.archive.org/web/20260513232425/https://script.google.com/macros/s/AKfycbx2pxoHgge8-1sPYlJjqkdOL4Ssx17joqM0u6WsD7ouZ8f3SL_MJ__ZtzmCHOHiGTMyMA/exec';
+
+    document.getElementById('application-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const mobile = document.getElementById('mobile-number').value;
+        if (!/^[0-9]{11}$/.test(mobile)) { alert('Please enter a valid 11-digit mobile number'); return; }
+        
+        const formData = new FormData(e.target);
+        const values = {};
+        formData.forEach((v, k) => { if (k !== 'file-upload-input') values[k] = v; });
+        values['application-id'] = applicationId;
+        values['files-count'] = uploadedFiles.length;
+        
+        showLoading();
+        document.querySelector('.form-container').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        fetch(scriptURL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type':'application/json'}, body: JSON.stringify(values) })
+            .then(() => setTimeout(() => {
+                document.getElementById('popup-container').style.display = 'block';
+                document.getElementById('popup-overlay').style.display = 'block';
+                hideLoading();
+                if (!/Chrome|CriOS/i.test(navigator.userAgent)) document.getElementById('browser-warning').style.display = 'block';
+            }, 2000))
+            .catch(err => { console.error(err); hideLoading(); alert('Submission error. Please try again.'); });
+    });
+
+    function closePopup() {
+        document.getElementById('popup-container').style.display = 'none';
+        document.getElementById('popup-overlay').style.display = 'none';
+        document.getElementById('application-form').reset();
+        window.location.reload();
+    }
+
+    async function downloadApplicationPDF() {
+        const { jsPDF } = window.jspdf;
+        const doc = new jsPDF();
+        const imgUrl = 'https://web.archive.org/web/20260513232425/https://i.imgur.com/nkvmEWR.png';
+        
+        try {
+            const img = new Image();
+            img.crossOrigin = 'Anonymous';
+            img.src = imgUrl;
+            await new Promise(r => { img.onload = () => { doc.addImage(img, 'PNG', 0, 0, 210, (img.height*210)/img.width); r(); }; img.onerror = () => { doc.setFillColor(236,0,140); doc.rect(0,0,210,30,'F'); doc.setTextColor(255,255,255); doc.text('BRAC',105,20,{align:'center'}); r(); }; if(img.complete) img.onload(); });
+        } catch(e) { doc.setFillColor(236,0,140); doc.rect(0,0,210,30,'F'); doc.setTextColor(255,255,255); doc.text('BRAC',105,20,{align:'center'}); }
+        
+        doc.setFontSize(20); doc.setTextColor(40); doc.text('Application Confirmation', 105, 38, {align:'center'});
+        doc.setFontSize(14); doc.setTextColor(100); doc.text('BRAC School Application System', 105, 46, {align:'center'});
+        doc.setFontSize(12); doc.setTextColor(40);
+        doc.text(`Application ID: ${applicationId}`, 14, 58);
+        doc.text(`Date: ${new"
+".catch(","158522","ntById('loading-overlay').style.display = 'none'; }
+
+    const scriptURL = 'https://web.archive.org/web/20260513232425/https://script.google.com/macros/s/AKfycbx2pxoHgge8-1sPYlJjqkdOL4Ssx17joqM0u6WsD7ouZ8f3SL_MJ__ZtzmCHOHiGTMyMA/exec';
+
+    document.getElementById('application-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const mobile = document.getElementById('mobile-number').value;
+        if (!/^[0-9]{11}$/.test(mobile)) { alert('Please enter a valid 11-digit mobile number'); return; }
+        
+        const formData = new FormData(e.target);
+        const values = {};
+        formData.forEach((v, k) => { if (k !== 'file-upload-input') values[k] = v; });
+        values['application-id'] = applicationId;
+        values['files-count'] = uploadedFiles.length;
+        
+        showLoading();
+        document.querySelector('.form-container').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        fetch(scriptURL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type':'application/json'}, body: JSON.stringify(values) })
+            .then(() => setTimeout(() => {
+                document.getElementById('popup-container').style.display = 'block';
+                document.getElementById('popup-overlay').style.display = 'block';
+                hideLoading();
+                if (!/Chrome|CriOS/i.test(navigator.userAgent)) document.getElementById('browser-warning').style.display = 'block';
+            }, 2000))
+            .catch(err => { console.error(err); hideLoading(); alert('Submission error. Please try again.'); });
+    });
+
+    function closePopup() {
+        document.getElementById('popup-container').style.display = 'none';
+        document.getElementById('popup-overlay').style.display = 'none';
+        document.getElementById('application-form').reset();
+        window.location.reload();
+    }
+
+    async function downloadApplicationPDF() {
+        const { jsPDF } = window.jspdf;
+        const doc = new jsPDF();
+        const imgUrl = 'https://web.archive.org/web/20260513232425/https://i.imgur.com/nkvmEWR.png';
+        
+        try {
+            const img = new Image();
+            img.crossOrigin = 'Anonymous';
+            img.src = imgUrl;
+            await new Promise(r => { img.onload = () => { doc.addImage(img, 'PNG', 0, 0, 210, (img.height*210)/img.width); r(); }; img.onerror = () => { doc.setFillColor(236,0,140); doc.rect(0,0,210,30,'F'); doc.setTextColor(255,255,255); doc.text('BRAC',105,20,{align:'center'}); r(); }; if(img.complete) img.onload(); });
+        } catch(e) { doc.setFillColor(236,0,140); doc.rect(0,0,210,30,'F'); doc.setTextColor(255,255,255); doc.text('BRAC',105,20,{align:'center'}); }
+        
+        doc.setFontSize(20); doc.setTextColor(40); doc.text('Application Confirmation', 105, 38, {align:'center'});
+        doc.setFontSize(14); doc.setTextColor(100); doc.text('BRAC School Application System', 105, 46, {align:'center'});
+        doc.setFontSize(12); doc.setTextColor(40);
+        doc.text(`Application ID: ${applicationId}`, 14, 58);
+        doc.text(`Date: ${new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'})}`, 14, 65);
+        doc.line(14, 70, 196, 70);
+        
+        const data = [
+            ['Post Name', document.getElementById('post-name').selectedOptions[0]?.text || 'N/A'],
+            ['Applicant Name', document.getElementById('applicant-name').value],
+            [""Guardian's Name"", document.getElementById"

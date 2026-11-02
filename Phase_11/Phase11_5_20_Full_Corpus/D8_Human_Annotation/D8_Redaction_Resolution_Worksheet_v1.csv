@@ -1,0 +1,4 @@
+﻿"case_id","paragraph_id","issue","proposed_correction","source_verified","mechanism_preserved","human_decision","reviewer_notes","resolution_status"
+"BD-P11-002","BD-P11-002-P0015","Location, family relationship, transaction amount and social-media context may permit re-identification.","","NO","PENDING","","","PENDING"
+"BD-P11-002","BD-P11-002-P0016","Social-media posting date, relationship and loss amount may identify the reporter or relative.","","NO","PENDING","","","PENDING"
+"BD-P11-012","BD-P11-012-P0006","Family relationship, social-media posting context and payment references may enable linkage.","","NO","PENDING","","","PENDING"

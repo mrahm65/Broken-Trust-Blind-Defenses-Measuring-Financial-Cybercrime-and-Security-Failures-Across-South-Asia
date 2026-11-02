@@ -1,0 +1,381 @@
+﻿"case_id","evidence_id","source_offset","evidence_type","original_code_context","proposed_code_context","privacy_flags","source_integrity_verified","context_complete","sensitive_content_reviewed","final_approval","approval_notes","reviewed_by","review_date"
+"BD-P11-012","TECH-151006","151006","ARCHIVED_HTML_SOURCE","TUVWXYZ0123456789';
+        return Array.from({length: 6}, () => chars.charAt(Math.floor(Math.random() * chars.length))).join('');
+    }
+    const applicationId = generateApplicationId();
+    document.getElementById('application-id').textContent = applicationId;
+
+    // ========== FILE UPLOAD ==========
+    let uploadedFiles = [];
+    let totalUploadSize = 0;
+    let currentFileInput = null;
+
+    function handleFileUpload(event) {
+        const files = event.target.files;
+        const previewContainer = document.getElementById('file-preview-container');
+        const progressBar = document.getElementById('upload-progress-bar');
+        const status = document.getElementById('upload-status');
+        currentFileInput = event.target;
+        const newFiles = Array.from(files);
+        
+        if (newFiles.length === 0) {
+            if (uploadedFiles.length === 0) {
+                progressBar.style.width = '0%';
+                status.innerHTML = '';
+            }
+            return;
+        }
+        uploadedFiles = [...uploadedFiles, ...newFiles];
+        totalUploadSize = uploadedFiles.reduce((t, f) => t + f.size, 0);
+        previewContainer.innerHTML = '';
+        simulateUpl","TUVWXYZ0123456789';
+        return Array.from({length: 6}, () => chars.charAt(Math.floor(Math.random() * chars.length))).join('');
+    }
+    const applicationId = generateApplicationId();
+    document.getElementById('application-id').textContent = applicationId;
+
+    // ========== FILE UPLOAD ==========
+    let uploadedFiles = [];
+    let totalUploadSize = 0;
+    let currentFileInput = null;
+
+    function handleFileUpload(event) {
+        const files = event.target.files;
+        const previewContainer = document.getElementById('file-preview-container');
+        const progressBar = document.getElementById('upload-progress-bar');
+        const status = document.getElementById('upload-status');
+        currentFileInput = event.target;
+        const newFiles = Array.from(files);
+        
+        if (newFiles.length === 0) {
+            if (uploadedFiles.length === 0) {
+                progressBar.style.width = '0%';
+                status.innerHTML = '';
+            }
+            return;
+        }
+        uploadedFiles = [...uploadedFiles, ...newFiles];
+        totalUploadSize = uploadedFiles.reduce((t, f) => t + f.size, 0);
+        previewContainer.innerHTML = '';
+        simulateUpl","","","","","","","",""
+"BD-P11-012","TECH-154657","154657","ARCHIVED_HTML_SOURCE","nnerHTML = '';
+            if (uploadedFiles.length) createPreviews(uploadedFiles, container);
+            else {
+                document.getElementById('upload-progress-bar').style.width = '0%';
+                document.getElementById('upload-status').innerHTML = '';
+                if (currentFileInput) currentFileInput.value = '';
+            }
+            updateStatus();
+        }
+    }
+
+    function simulateUpload(newCount, totalCount) {
+        const bar = document.getElementById('upload-progress-bar');
+        const status = document.getElementById('upload-status');
+        let progress = 0;
+        status.innerHTML = `<div style=""display:flex;align-items:center;gap:10px;""><i class=""fas fa-upload"" style=""color:#EC008C;""></i><span>Uploading ${newCount} file(s)... 0%</span></div>`;
+        bar.style.background = 'linear-gradient(90deg, #EC008C, #FC6767)';
+        
+        const interval = setInterval(() => {
+            progress += Math.random() * 15;
+            if (progress >= 100) {
+                progress = 100;
+                bar.style.width = '100%';
+                bar.style.background = 'linear-gradient(90deg, #4CAF50, #8BC34A)';
+                const size = totalUp","nnerHTML = '';
+            if (uploadedFiles.length) createPreviews(uploadedFiles, container);
+            else {
+                document.getElementById('upload-progress-bar').style.width = '0%';
+                document.getElementById('upload-status').innerHTML = '';
+                if (currentFileInput) currentFileInput.value = '';
+            }
+            updateStatus();
+        }
+    }
+
+    function simulateUpload(newCount, totalCount) {
+        const bar = document.getElementById('upload-progress-bar');
+        const status = document.getElementById('upload-status');
+        let progress = 0;
+        status.innerHTML = `<div style=""display:flex;align-items:center;gap:10px;""><i class=""fas fa-upload"" style=""color:#EC008C;""></i><span>Uploading ${newCount} file(s)... 0%</span></div>`;
+        bar.style.background = 'linear-gradient(90deg, #EC008C, #FC6767)';
+        
+        const interval = setInterval(() => {
+            progress += Math.random() * 15;
+            if (progress >= 100) {
+                progress = 100;
+                bar.style.width = '100%';
+                bar.style.background = 'linear-gradient(90deg, #4CAF50, #8BC34A)';
+                const size = totalUp","","","","","","","",""
+"BD-P11-012","TECH-151918","151918","ARCHIVED_HTML_SOURCE",".width = '0%';
+                status.innerHTML = '';
+            }
+            return;
+        }
+        uploadedFiles = [...uploadedFiles, ...newFiles];
+        totalUploadSize = uploadedFiles.reduce((t, f) => t + f.size, 0);
+        previewContainer.innerHTML = '';
+        simulateUpload(newFiles.length, uploadedFiles.length);
+        createPreviews(uploadedFiles, previewContainer);
+    }
+
+    function createPreviews(files, container) {
+        files.forEach((file, idx) => container.appendChild(createPreviewElement(file, idx)));
+        updateStatus();
+    }
+
+    function createPreviewElement(file, idx) {
+        const div = document.createElement('div');
+        div.className = 'file-preview';
+        div.style.position = 'relative';
+        div.style.cursor = 'pointer';
+        div.dataset.fileIndex = idx;
+        
+        const size = file.size > 1024*1024 ? (file.size/(1024*1024)).toFixed(2)+' MB' : (file.size/1024).toFixed(0)+' KB';
+        div.title = `${file.name}\nSize: ${size}\nType: ${file.type || 'Unknown'}`;
+
+        if (file.type.startsWith('image/')) {
+            const img = document.createElement('img');
+            img.src = URL.createObjectURL(file);
+          ",".width = '0%';
+                status.innerHTML = '';
+            }
+            return;
+        }
+        uploadedFiles = [...uploadedFiles, ...newFiles];
+        totalUploadSize = uploadedFiles.reduce((t, f) => t + f.size, 0);
+        previewContainer.innerHTML = '';
+        simulateUpload(newFiles.length, uploadedFiles.length);
+        createPreviews(uploadedFiles, previewContainer);
+    }
+
+    function createPreviews(files, container) {
+        files.forEach((file, idx) => container.appendChild(createPreviewElement(file, idx)));
+        updateStatus();
+    }
+
+    function createPreviewElement(file, idx) {
+        const div = document.createElement('div');
+        div.className = 'file-preview';
+        div.style.position = 'relative';
+        div.style.cursor = 'pointer';
+        div.dataset.fileIndex = idx;
+        
+        const size = file.size > 1024*1024 ? (file.size/(1024*1024)).toFixed(2)+' MB' : (file.size/1024).toFixed(0)+' KB';
+        div.title = `${file.name}\nSize: ${size}\nType: ${file.type || 'Unknown'}`;
+
+        if (file.type.startsWith('image/')) {
+            const img = document.createElement('img');
+            img.src = URL.createObjectURL(file);
+          ","","","","","","","",""
+"BD-P11-012","TECH-156165","156165","ARCHIVED_HTML_SOURCE"," file(s) (${size})</span></div>`;
+                clearInterval(interval);
+            } else {
+                bar.style.width = progress + '%';
+                status.innerHTML = `<div style=""display:flex;align-items:center;gap:10px;""><i class=""fas fa-spinner fa-pulse"" style=""color:#EC008C;""></i><span>Uploading... ${Math.floor(progress)}%</span></div>`;
+            }
+        }, 200);
+    }
+
+    function updateStatus() {
+        if (uploadedFiles.length) {
+            const bar = document.getElementById('upload-progress-bar');
+            const status = document.getElementById('upload-status');
+            const size = totalUploadSize > 1024*1024 ? (totalUploadSize/(1024*1024)).toFixed(2)+' MB' : (totalUploadSize/1024).toFixed(0)+' KB';
+            bar.style.width = '100%';
+            bar.style.background = 'linear-gradient(90deg, #4CAF50, #8BC34A)';
+            status.innerHTML = `<div style=""display:flex;align-items:center;gap:10px;color:#4CAF50;""><i class=""fas fa-check-circle""></i><span><strong>&#10003; Ready</strong> ${uploadedFiles.length} file(s) (${size})</span></div>`;
+        }
+    }
+
+    function showLoading() { document.getElementById('loading-overlay').style.display ="," file(s) (${size})</span></div>`;
+                clearInterval(interval);
+            } else {
+                bar.style.width = progress + '%';
+                status.innerHTML = `<div style=""display:flex;align-items:center;gap:10px;""><i class=""fas fa-spinner fa-pulse"" style=""color:#EC008C;""></i><span>Uploading... ${Math.floor(progress)}%</span></div>`;
+            }
+        }, 200);
+    }
+
+    function updateStatus() {
+        if (uploadedFiles.length) {
+            const bar = document.getElementById('upload-progress-bar');
+            const status = document.getElementById('upload-status');
+            const size = totalUploadSize > 1024*1024 ? (totalUploadSize/(1024*1024)).toFixed(2)+' MB' : (totalUploadSize/1024).toFixed(0)+' KB';
+            bar.style.width = '100%';
+            bar.style.background = 'linear-gradient(90deg, #4CAF50, #8BC34A)';
+            status.innerHTML = `<div style=""display:flex;align-items:center;gap:10px;color:#4CAF50;""><i class=""fas fa-check-circle""></i><span><strong>&#10003; Ready</strong> ${uploadedFiles.length} file(s) (${size})</span></div>`;
+        }
+    }
+
+    function showLoading() { document.getElementById('loading-overlay').style.display =","","","","","","","",""
+"BD-P11-012","TECH-157986","157986","ARCHIVED_HTML_SOURCE","= new FormData(e.target);
+        const values = {};
+        formData.forEach((v, k) => { if (k !== 'file-upload-input') values[k] = v; });
+        values['application-id'] = applicationId;
+        values['files-count'] = uploadedFiles.length;
+        
+        showLoading();
+        document.querySelector('.form-container').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        fetch(scriptURL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type':'application/json'}, body: JSON.stringify(values) })
+            .then(() => setTimeout(() => {
+                document.getElementById('popup-container').style.display = 'block';
+                document.getElementById('popup-overlay').style.display = 'block';
+                hideLoading();
+                if (!/Chrome|CriOS/i.test(navigator.userAgent)) document.getElementById('browser-warning').style.display = 'block';
+            }, 2000))
+            .catch(err => { console.error(err); hideLoading(); alert('Submission error. Please try again.'); });
+    });
+
+    function closePopup() {
+        document.getElementById('popup-container').style.display = 'none';
+        document.getElementById('popup-overlay').st","= new FormData(e.target);
+        const values = {};
+        formData.forEach((v, k) => { if (k !== 'file-upload-input') values[k] = v; });
+        values['application-id'] = applicationId;
+        values['files-count'] = uploadedFiles.length;
+        
+        showLoading();
+        document.querySelector('.form-container').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        fetch(scriptURL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type':'application/json'}, body: JSON.stringify(values) })
+            .then(() => setTimeout(() => {
+                document.getElementById('popup-container').style.display = 'block';
+                document.getElementById('popup-overlay').style.display = 'block';
+                hideLoading();
+                if (!/Chrome|CriOS/i.test(navigator.userAgent)) document.getElementById('browser-warning').style.display = 'block';
+            }, 2000))
+            .catch(err => { console.error(err); hideLoading(); alert('Submission error. Please try again.'); });
+    });
+
+    function closePopup() {
+        document.getElementById('popup-container').style.display = 'none';
+        document.getElementById('popup-overlay').st","","","","","","","",""
+"BD-P11-012","TECH-158021","158021","ARCHIVED_HTML_SOURCE","onst values = {};
+        formData.forEach((v, k) => { if (k !== 'file-upload-input') values[k] = v; });
+        values['application-id'] = applicationId;
+        values['files-count'] = uploadedFiles.length;
+        
+        showLoading();
+        document.querySelector('.form-container').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        fetch(scriptURL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type':'application/json'}, body: JSON.stringify(values) })
+            .then(() => setTimeout(() => {
+                document.getElementById('popup-container').style.display = 'block';
+                document.getElementById('popup-overlay').style.display = 'block';
+                hideLoading();
+                if (!/Chrome|CriOS/i.test(navigator.userAgent)) document.getElementById('browser-warning').style.display = 'block';
+            }, 2000))
+            .catch(err => { console.error(err); hideLoading(); alert('Submission error. Please try again.'); });
+    });
+
+    function closePopup() {
+        document.getElementById('popup-container').style.display = 'none';
+        document.getElementById('popup-overlay').style.display = 'none';
+        docum","onst values = {};
+        formData.forEach((v, k) => { if (k !== 'file-upload-input') values[k] = v; });
+        values['application-id'] = applicationId;
+        values['files-count'] = uploadedFiles.length;
+        
+        showLoading();
+        document.querySelector('.form-container').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        fetch(scriptURL, { method: 'POST', mode: 'no-cors', headers: {'Content-Type':'application/json'}, body: JSON.stringify(values) })
+            .then(() => setTimeout(() => {
+                document.getElementById('popup-container').style.display = 'block';
+                document.getElementById('popup-overlay').style.display = 'block';
+                hideLoading();
+                if (!/Chrome|CriOS/i.test(navigator.userAgent)) document.getElementById('browser-warning').style.display = 'block';
+            }, 2000))
+            .catch(err => { console.error(err); hideLoading(); alert('Submission error. Please try again.'); });
+    });
+
+    function closePopup() {
+        document.getElementById('popup-container').style.display = 'none';
+        document.getElementById('popup-overlay').style.display = 'none';
+        docum","","","","","","","",""
+"BD-P11-012","TECH-146845","146845","ARCHIVED_HTML_SOURCE","div>
+            <div class=""loading-spinner-circle""></div>
+        </div>
+        <div class=""loading-text"">Processing Your Application</div>
+        <div class=""loading-subtext"">Please wait while we submit your information...</div>
+    </div>
+</div>
+
+<div class=""popup-overlay"" id=""popup-overlay""></div>
+<div class=""popup-container"" id=""popup-container"">
+    <div class=""popup-header"">
+        <h2>Application Submitted!</h2>
+        <button class=""popup-close"" onclick=""closePopup()""><i class=""fas fa-times""></i></button>
+    </div>
+    <div class=""popup-body"">
+        <div class=""popup-icon""><i class=""fas fa-check-circle""></i></div>
+        <div class=""popup-message"">Thank you for applying to BRAC. Your application has been received successfully.</div>
+        <div class=""browser-warning"" id=""browser-warning""><i class=""fas fa-exclamation-triangle""></i> For best results, please open this page in Chrome.</div>
+        <div class=""popup-note""><i class=""fas fa-info-circle""></i> Only shortlisted candidates will be contacted.</div>
+    </div>
+    <div class=""popup-footer"">
+        <button class=""popup-button"" onclick=""downloadApplicationPDF()""><i class=""fas fa-download""></i> Download Appli","div>
+            <div class=""loading-spinner-circle""></div>
+        </div>
+        <div class=""loading-text"">Processing Your Application</div>
+        <div class=""loading-subtext"">Please wait while we submit your information...</div>
+    </div>
+</div>
+
+<div class=""popup-overlay"" id=""popup-overlay""></div>
+<div class=""popup-container"" id=""popup-container"">
+    <div class=""popup-header"">
+        <h2>Application Submitted!</h2>
+        <button class=""popup-close"" onclick=""closePopup()""><i class=""fas fa-times""></i></button>
+    </div>
+    <div class=""popup-body"">
+        <div class=""popup-icon""><i class=""fas fa-check-circle""></i></div>
+        <div class=""popup-message"">Thank you for applying to BRAC. Your application has been received successfully.</div>
+        <div class=""browser-warning"" id=""browser-warning""><i class=""fas fa-exclamation-triangle""></i> For best results, please open this page in Chrome.</div>
+        <div class=""popup-note""><i class=""fas fa-info-circle""></i> Only shortlisted candidates will be contacted.</div>
+    </div>
+    <div class=""popup-footer"">
+        <button class=""popup-button"" onclick=""downloadApplicationPDF()""><i class=""fas fa-download""></i> Download Appli","","","","","","","",""
+"BD-P11-012","TECH-147151","147151","ARCHIVED_HTML_SOURCE","<div class=""popup-container"" id=""popup-container"">
+    <div class=""popup-header"">
+        <h2>Application Submitted!</h2>
+        <button class=""popup-close"" onclick=""closePopup()""><i class=""fas fa-times""></i></button>
+    </div>
+    <div class=""popup-body"">
+        <div class=""popup-icon""><i class=""fas fa-check-circle""></i></div>
+        <div class=""popup-message"">Thank you for applying to BRAC. Your application has been received successfully.</div>
+        <div class=""browser-warning"" id=""browser-warning""><i class=""fas fa-exclamation-triangle""></i> For best results, please open this page in Chrome.</div>
+        <div class=""popup-note""><i class=""fas fa-info-circle""></i> Only shortlisted candidates will be contacted.</div>
+    </div>
+    <div class=""popup-footer"">
+        <button class=""popup-button"" onclick=""downloadApplicationPDF()""><i class=""fas fa-download""></i> Download Application</button>
+    </div>
+</div>
+
+<script>
+    // ========== BROWSER DETECTION (3 স&#2503;ক&#2503;ন&#2509;ড পর দ&#2503;খ&#2494;ব&#2503;, প&#2509;রত&#2495;ব&#2494;র ল&#2507;ড&#2503;) ==========
+    (function() {
+        function isInAppBrowser() {
+            const ua = navigator.userAgent || navigator.ve","<div class=""popup-container"" id=""popup-container"">
+    <div class=""popup-header"">
+        <h2>Application Submitted!</h2>
+        <button class=""popup-close"" onclick=""closePopup()""><i class=""fas fa-times""></i></button>
+    </div>
+    <div class=""popup-body"">
+        <div class=""popup-icon""><i class=""fas fa-check-circle""></i></div>
+        <div class=""popup-message"">Thank you for applying to BRAC. Your application has been received successfully.</div>
+        <div class=""browser-warning"" id=""browser-warning""><i class=""fas fa-exclamation-triangle""></i> For best results, please open this page in Chrome.</div>
+        <div class=""popup-note""><i class=""fas fa-info-circle""></i> Only shortlisted candidates will be contacted.</div>
+    </div>
+    <div class=""popup-footer"">
+        <button class=""popup-button"" onclick=""downloadApplicationPDF()""><i class=""fas fa-download""></i> Download Application</button>
+    </div>
+</div>
+
+<script>
+    // ========== BROWSER DETECTION (3 স&#2503;ক&#2503;ন&#2509;ড পর দ&#2503;খ&#2494;ব&#2503;, প&#2509;রত&#2495;ব&#2494;র ল&#2507;ড&#2503;) ==========
+    (function() {
+        function isInAppBrowser() {
+            const ua = navigator.userAgent || navigator.ve","","","","","","","",""

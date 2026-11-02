@@ -1,0 +1,55 @@
+﻿{
+    "phase":  "D8.2D.22.1",
+    "cases":  20,
+    "paragraphs":  282,
+    "unique_paragraph_ids":  282,
+    "targeted_records":  9,
+    "priority_records":  59,
+    "elevated_records":  93,
+    "standard_records":  121,
+    "corrected_schema_mappings":  9,
+    "unmapped_recommendations":  0,
+    "assessment_distribution":  [
+                                    {
+                                        "action":  "ESCALATE",
+                                        "count":  2
+                                    },
+                                    {
+                                        "action":  "GENERALIZE",
+                                        "count":  28
+                                    },
+                                    {
+                                        "action":  "REDACT",
+                                        "count":  7
+                                    },
+                                    {
+                                        "action":  "RETAIN",
+                                        "count":  77
+                                    },
+                                    {
+                                        "action":  "RETAIN_WITH_ATTRIBUTION",
+                                        "count":  159
+                                    },
+                                    {
+                                        "action":  "REVISE",
+                                        "count":  2
+                                    },
+                                    {
+                                        "action":  "REWRITE",
+                                        "count":  7
+                                    }
+                                ],
+    "records_requiring_technical_followup":  265,
+    "original_evidence_matching":  "PASS",
+    "independent_source_verification":  "PENDING",
+    "human_adjudication_completed":  0,
+    "copyright_reuse_clearance":  "PENDING",
+    "release_authorized":  false,
+    "assessment_limitations":  [
+                                   "Targeted recommendations are preliminary AI assessments.",
+                                   "Standard records include rule-based triage.",
+                                   "Source attribution and fidelity remain subject to independent verification.",
+                                   "All human privacy decisions remain pending.",
+                                   "No recommendation authorizes public release."
+                               ]
+}

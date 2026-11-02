@@ -1,0 +1,105 @@
+﻿INDEPENDENT REVIEWER INSTRUCTIONS
+=================================
+
+Research:
+Broken Trust, Blind Defenses: Measuring Financial
+Cybercrime and Security Failures Across South Asia
+
+Protocol: E.6-D.5
+Version: 1.0
+Dataset: Bangladesh Pilot
+Cases: 20
+Mechanisms: 13
+Decisions per reviewer: 260
+
+ANNOTATION VALUES
+-----------------
+
+1 = PRESENT
+The available evidence supports the positive criterion.
+
+0 = ABSENT
+The documented workflow is sufficiently informative
+to establish that the mechanism is not demonstrated.
+
+U = INSUFFICIENT EVIDENCE
+Available evidence is incomplete or ambiguous.
+
+Do not classify undocumented mechanisms as absent
+merely because they are not mentioned.
+
+CONFIDENCE
+----------
+
+HIGH
+Specific evidence clearly supports the decision.
+
+MEDIUM
+Evidence supports the decision but details are limited.
+
+LOW
+Evidence is ambiguous or indirect.
+
+EVIDENCE CITATIONS
+------------------
+
+For every positive decision, record at least one
+supporting paragraph ID.
+
+Separate multiple IDs with semicolons.
+
+Only cite evidence actually supplied in the
+authorized reviewer corpus.
+
+Publisher-reported behavior is not equivalent to
+independently reproduced technical behavior.
+
+REVIEWER INDEPENDENCE
+---------------------
+
+Work independently.
+
+Do not consult another reviewer's decisions.
+
+Do not consult AI preliminary annotation outputs.
+
+Do not infer a security vulnerability solely
+from a report describing fraudulent activity.
+
+Record uncertainty rather than guessing.
+
+SUBMISSION
+----------
+
+Complete all 260 annotation records.
+
+Submit the completed matrix separately.
+
+Do not overwrite the original blank matrix.
+
+CONFIDENTIALITY
+---------------
+
+This package is currently an INTERNAL DRAFT.
+
+Do not share or distribute it until formal privacy
+authorization and evidence release approval.
+
+Do not attempt to identify anonymized individuals.
+
+TECHNICAL EVIDENCE
+------------------
+
+The archived technical excerpts are not included
+in this package because their separate disclosure
+approval remains outstanding.
+
+Do not infer technical behavior solely from an
+unavailable artifact.
+
+REVIEW STATUS
+-------------
+
+INTERNAL_DRAFT_ONLY
+PRIVACY_APPROVAL_PENDING
+INDEPENDENT_ANNOTATION_NOT_STARTED

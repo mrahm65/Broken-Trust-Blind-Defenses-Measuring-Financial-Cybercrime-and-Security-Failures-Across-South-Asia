@@ -1,0 +1,13 @@
+﻿{
+    "phase":  "E.6-D.8.2B",
+    "reviewer_evidence_count":  282,
+    "sanitized_evidence_count":  282,
+    "annotation_units":  260,
+    "unique_sanitized_paragraphs":  282,
+    "paragraphs_missing_from_sanitized":  0,
+    "paragraphs_added_to_sanitized":  0,
+    "evidence_text_changes":  3,
+    "publisher_changes":  0,
+    "privacy_review_status":  "PENDING_FINAL_APPROVAL",
+    "reviewer_evidence_exported":  false
+}

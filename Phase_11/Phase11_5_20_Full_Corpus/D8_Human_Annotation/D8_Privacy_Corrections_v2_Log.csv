@@ -1,0 +1,3 @@
+﻿"phase","case_id","paragraph_id","correction_type","replacement_identifier","correction_applied","identity_mapping_verified_by_human","privacy_approval"
+"E.6-D.8.2D.6","BD-P11-002","BD-P11-002-P0015","PERSON_NAME_PSEUDONYMIZATION","VICTIM-BD-P11-002-A","YES","PENDING","PENDING"
+"E.6-D.8.2D.6","BD-P11-012","BD-P11-012-P0006","PERSON_NAME_PSEUDONYMIZATION","RELATIVE-BD-P11-012-A","YES","PENDING","PENDING"

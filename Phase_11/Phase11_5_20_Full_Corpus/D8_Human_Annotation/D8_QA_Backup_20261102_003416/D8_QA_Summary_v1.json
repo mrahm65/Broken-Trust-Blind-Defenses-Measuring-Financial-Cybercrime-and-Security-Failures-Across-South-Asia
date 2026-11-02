@@ -1,0 +1,56 @@
+﻿{
+    "phase":  "D8.2D.22",
+    "cases":  20,
+    "paragraphs":  282,
+    "unique_paragraph_ids":  282,
+    "batch_counts":  {
+                         "PRIORITY_SCREENING":  59,
+                         "TARGETED_REVIEW":  9,
+                         "STANDARD_SCREENING":  121,
+                         "ELEVATED_SCREENING":  93
+                     },
+    "assessment_distribution":  [
+                                    {
+                                        "action":  "UNMAPPED",
+                                        "count":  9
+                                    },
+                                    {
+                                        "action":  "GENERALIZE",
+                                        "count":  28
+                                    },
+                                    {
+                                        "action":  "RETAIN_WITH_ATTRIBUTION",
+                                        "count":  159
+                                    },
+                                    {
+                                        "action":  "RETAIN",
+                                        "count":  77
+                                    },
+                                    {
+                                        "action":  "REWRITE",
+                                        "count":  7
+                                    },
+                                    {
+                                        "action":  "ESCALATE",
+                                        "count":  2
+                                    }
+                                ],
+    "records_requiring_technical_followup":  265,
+    "unmapped_recommendation_ids":  [
+                                        "BD-P11-002-P0015",
+                                        "BD-P11-002-P0016",
+                                        "BD-P11-004-P0010",
+                                        "BD-P11-004-P0041",
+                                        "BD-P11-005-P0007",
+                                        "BD-P11-009-P0021",
+                                        "BD-P11-012-P0006",
+                                        "BD-P11-012-P0026",
+                                        "BD-P11-012-P0055"
+                                    ],
+    "original_evidence_matching":  "PASS",
+    "substantive_human_adjudication_completed":  0,
+    "independent_source_verification":  "PENDING",
+    "copyright_clearance":  "PENDING",
+    "release_authorized":  false,
+    "audit_note":  "Structural QA and issue triage only; not source verification or human approval."
+}

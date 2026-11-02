@@ -1,0 +1,24 @@
+﻿{
+    "phase":  "D8.2D.23.6",
+    "title":  "Apply Seven Semantic Corrections",
+    "original_corpus_paragraphs":  282,
+    "flagged_records":  46,
+    "consolidated_records_v2":  46,
+    "ai_corrections_applied":  7,
+    "unchanged_proposals":  39,
+    "original_evidence_modified":  false,
+    "human_approved_revisions":  0,
+    "independently_verified_revisions":  0,
+    "semantic_fidelity_verified":  0,
+    "outstanding_semantic_reviews":  46,
+    "release_authorized":  false,
+    "methodology_notes":  [
+                              "Corrections are AI-proposed wording changes.",
+                              "Original evidence remains unchanged.",
+                              "The previous consolidated matrix remains intact.",
+                              "Seven correction proposals were applied to a new version.",
+                              "Application of a correction does not establish semantic fidelity.",
+                              "Independent verification and human adjudication remain pending.",
+                              "All records remain restricted from public release."
+                          ]
+}

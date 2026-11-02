@@ -1,0 +1,5 @@
+﻿"artifact_id","description","source_url","capture_timestamp_utc","filename","sha256","status"
+"ART-007","Suspicious recruitment page","https://school.bracedu.net/p/careers.html","2026-10-30T04:55:01.6576773Z","","","FAILED: The remote name could not be resolved: 'school.bracedu.net'"
+"ART-009","Suspicious donation page","https://school.bracedu.net/p/donate.html","2026-10-30T04:55:01.7416557Z","","","FAILED: The remote name could not be resolved: 'school.bracedu.net'"
+"CTRL-003","Official BRAC recruitment control","https://careers.brac.net/jobs/associate-officer-front-desk-brac-learning-center-blc-3080","2026-10-30T04:55:01.7416557Z","CTRL-003.html","FB598575D4D15D29C082B69E67BD88F4A7282A349248AF0EA5DF65736C8D1166","DOWNLOADED"
+"PUB-012","Publisher investigation","https://rumorscanner.com/en/rs-iu-en/brac-school-fake-job-scam/219037","2026-10-30T04:55:02.6643290Z","PUB-012.html","3AE5B8D235783C5E8F45F92B1B2AEC4BA0E5B842130E7AE2C7E02DBE1FA38DC6","DOWNLOADED"

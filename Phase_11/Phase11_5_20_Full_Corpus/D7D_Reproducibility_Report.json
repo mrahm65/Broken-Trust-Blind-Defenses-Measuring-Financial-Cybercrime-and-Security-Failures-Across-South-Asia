@@ -1,0 +1,94 @@
+{
+  "project": "Broken Trust, Blind Defenses: Measuring Financial Cybercrime and Security Failures Across South Asia",
+  "phase": "E.6-D.7D",
+  "generated_at_utc": "2026-11-01T15:38:32.140026+00:00",
+  "validation": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+  },
+  "counts": {
+    "cases": 20,
+    "paragraphs": 282,
+    "mechanisms": 13,
+    "annotations": 260,
+    "positive": 51,
+    "negative": 0,
+    "uncertain": 209
+  },
+  "mechanism_summary": {
+    "APM": {
+      "positive": 4,
+      "negative": 0,
+      "uncertain": 16
+    },
+    "BPM": {
+      "positive": 3,
+      "negative": 0,
+      "uncertain": 17
+    },
+    "SFI": {
+      "positive": 1,
+      "negative": 0,
+      "uncertain": 19
+    },
+    "BRAND_IMPERSONATION": {
+      "positive": 11,
+      "negative": 0,
+      "uncertain": 9
+    },
+    "MERCHANT_IMPERSONATION": {
+      "positive": 1,
+      "negative": 0,
+      "uncertain": 19
+    },
+    "INSTITUTIONAL_IMPERSONATION": {
+      "positive": 3,
+      "negative": 0,
+      "uncertain": 17
+    },
+    "BROKERAGE_IMPERSONATION": {
+      "positive": 1,
+      "negative": 0,
+      "uncertain": 19
+    },
+    "ADVANCE_PAYMENT": {
+      "positive": 4,
+      "negative": 0,
+      "uncertain": 16
+    },
+    "INVESTMENT_SOLICITATION": {
+      "positive": 4,
+      "negative": 0,
+      "uncertain": 16
+    },
+    "OTP_CREDENTIAL_SOLICITATION": {
+      "positive": 6,
+      "negative": 0,
+      "uncertain": 14
+    },
+    "AI_IMPERSONATION": {
+      "positive": 3,
+      "negative": 0,
+      "uncertain": 17
+    },
+    "DECEPTIVE_REDIRECTION": {
+      "positive": 9,
+      "negative": 0,
+      "uncertain": 11
+    },
+    "SIMULATED_UPLOAD_FEEDBACK": {
+      "positive": 1,
+      "negative": 0,
+      "uncertain": 19
+    }
+  },
+  "input_sha256": {
+    "catalog": "3e2972f9955661f29db287a50d5d0350d8f4f2419dabf53a7e1033b1ab355d7e",
+    "evidence": "d679ef3e9080df2642c17b979daf1c7b3debd17d662f9549f39d14db178e1980",
+    "codebook": "c567486673b46597dc8aec1d09c7cb56ba6f2d3fba44e0bdc7c062d686bcaaad",
+    "annotations": "e3380a16bb505ff79fb4d22f86b7757039962ef4a6a38688356cffbed940d4a6"
+  },
+  "classification_status": "AI_PRELIMINARY",
+  "human_validation": "NOT_PERFORMED"
+}

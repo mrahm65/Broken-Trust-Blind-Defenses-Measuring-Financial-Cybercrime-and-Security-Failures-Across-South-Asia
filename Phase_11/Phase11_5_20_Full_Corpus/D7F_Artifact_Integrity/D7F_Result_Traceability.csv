@@ -1,0 +1,5 @@
+﻿"result_id","metric","value","classification_status","validation_status","human_validation","git_commit","input_manifest","validation_report"
+"BD-PILOT-CASES","investigated_cases","20","AI_PRELIMINARY","STRUCTURAL_VALIDATION_PASSED","NOT_PERFORMED","37d493737d3d0cb45b95b05728b65be86aaff15c","D7F_Input_Integrity_Manifest.csv","D7D_Reproducibility_Report.json"
+"BD-PILOT-EVIDENCE","evidence_paragraphs","282","AI_PRELIMINARY","STRUCTURAL_VALIDATION_PASSED","NOT_PERFORMED","37d493737d3d0cb45b95b05728b65be86aaff15c","D7F_Input_Integrity_Manifest.csv","D7D_Reproducibility_Report.json"
+"BD-PILOT-POSITIVE","AI_preliminary_positive","51","AI_PRELIMINARY","STRUCTURAL_VALIDATION_PASSED","NOT_PERFORMED","37d493737d3d0cb45b95b05728b65be86aaff15c","D7F_Input_Integrity_Manifest.csv","D7D_Reproducibility_Report.json"
+"BD-PILOT-UNCERTAIN","AI_preliminary_uncertain","209","AI_PRELIMINARY","STRUCTURAL_VALIDATION_PASSED","NOT_PERFORMED","37d493737d3d0cb45b95b05728b65be86aaff15c","D7F_Input_Integrity_Manifest.csv","D7D_Reproducibility_Report.json"

@@ -1,0 +1,9 @@
+﻿{
+    "phase":  "E.6-D.8.2C",
+    "paragraphs_compared":  282,
+    "modified_paragraphs":  3,
+    "corrections_match_expected":  true,
+    "structural_validation":  "PASS",
+    "privacy_approval":  "PENDING_MANUAL_REVIEW",
+    "reviewer_release_authorized":  false
+}

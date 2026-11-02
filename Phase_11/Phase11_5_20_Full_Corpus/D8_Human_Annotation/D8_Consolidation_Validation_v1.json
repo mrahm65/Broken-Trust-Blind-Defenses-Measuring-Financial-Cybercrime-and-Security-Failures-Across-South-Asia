@@ -1,0 +1,18 @@
+﻿{
+    "phase":  "D8.2D.19",
+    "artifact":  "Consolidated Preliminary Privacy Assessment",
+    "evidence_records":  282,
+    "bangladesh_cases":  20,
+    "fidelity_assessments":  3,
+    "escalation_assessments":  6,
+    "rule_based_screenings":  273,
+    "duplicate_paragraph_ids":  0,
+    "missing_paragraph_ids":  0,
+    "coverage_validation":  "PASS",
+    "original_evidence_matching":  "PASS",
+    "substantive_human_review":  "PENDING",
+    "independent_source_verification":  "PENDING",
+    "copyright_and_reuse_clearance":  "PENDING",
+    "release_authorized":  false,
+    "output_file":  "C:\\Users\\saidu\\Phase11_5_20_Full_Corpus\\D8_Human_Annotation\\D8_Consolidated_Privacy_Assessment_v1.csv"
+}

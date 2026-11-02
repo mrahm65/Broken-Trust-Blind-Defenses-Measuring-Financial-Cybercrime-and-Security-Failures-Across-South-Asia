@@ -1,0 +1,28 @@
+﻿{
+    "phase":  "D8.2D.24.1",
+    "title":  "Publisher-Source Verification Queue",
+    "original_corpus_paragraphs":  282,
+    "privacy_flagged_records":  46,
+    "verification_queue_records":  46,
+    "source_locators_pending":  46,
+    "high_semantic_correction_records":  7,
+    "high_sensitivity_escalations":  2,
+    "standard_priority_records":  37,
+    "independently_verified_sources":  0,
+    "publisher_content_matches_confirmed":  0,
+    "human_approved_revisions":  0,
+    "original_evidence_preserved":  true,
+    "corrected_proposals_preserved":  true,
+    "coverage_validation":  "PASS",
+    "release_authorized":  false,
+    "methodological_notes":  [
+                                 "This phase generates a verification queue only.",
+                                 "Original evidence and corrected proposals are preserved.",
+                                 "Publisher URL fields require source-based population.",
+                                 "A publisher content match does not independently corroborate the underlying claim.",
+                                 "Independent source verification requires examination of original publisher evidence.",
+                                 "Independent corroboration requires a separate source or independently collected evidence.",
+                                 "All human-review decisions remain pending.",
+                                 "No record is authorized for public release."
+                             ]
+}

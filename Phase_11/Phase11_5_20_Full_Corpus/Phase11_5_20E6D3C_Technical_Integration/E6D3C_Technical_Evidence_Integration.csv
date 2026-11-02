@@ -1,0 +1,3 @@
+﻿"case_id","mechanism","previous_decision","revised_decision","technical_evidence_ids","rationale","validation_status"
+"BD-P11-012","SFI","U","1","TECH-157986;TECH-146845","Client-side success feedback lacks application-level server acknowledgment validation.","AI_PRELIMINARY"
+"BD-P11-012","SIMULATED_UPLOAD_FEEDBACK","U","1","TECH-154657;TECH-156165","Upload progress is advanced using timer-driven random increments.","AI_PRELIMINARY"

@@ -1,0 +1,6 @@
+﻿"reviewer_id","calibration_id","mechanism","scenario","decision","confidence","rationale"
+"R2","CAL-A","APM","A page promises a one-time BDT 10 payment, but the authorization enables recurring merchant deductions.","","",""
+"R2","CAL-B","BPM","A fraudulent withdrawal form asks for an account balance and sets the outgoing payment amount to match it.","","",""
+"R2","CAL-C","SFI","A form displays Submitted Successfully, but no source code, response validation, or network trace is available.","","",""
+"R2","CAL-D","SIMULATED_UPLOAD_FEEDBACK","An upload bar advances using a timer and random values rather than demonstrated network-transfer progress.","","",""
+"R2","CAL-E","BRAND_IMPERSONATION","A legitimate warning article mentions a financial brand without falsely claiming to represent it.","","",""
