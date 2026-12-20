@@ -1,0 +1,419 @@
+{
+  "phase": "D8.2D.28.4A",
+  "classification": "RESTRICTED_INTERNAL_AGGREGATE",
+  "status": "PROVISIONAL_SOURCE_ROLE_HARMONIZATION_AUDIT_COMPLETE",
+  "source_count": 7,
+  "pair_count": 21,
+  "profiles_pairs_and_global_counts_reconciled": true,
+  "mapping_version": "28.4A-v1-provisional-source-claims",
+  "role_map": {
+    "BD_BTTC": {
+      "ham": "REPORTED_NONSPAM_OR_NORMAL",
+      "promo": "REPORTED_PROMOTION",
+      "spam": "REPORTED_GENERIC_SPAM"
+    },
+    "BD_FSD": {
+      "ham": "REPORTED_NONSPAM_OR_NORMAL",
+      "scam": "REPORTED_FRAUD_OR_SMISHING_CANDIDATE"
+    },
+    "IN01": {
+      "0": "REPORTED_NONSPAM_OR_NORMAL",
+      "1": "REPORTED_MIXED_SPAM_SCAM_CANDIDATE"
+    },
+    "IN02": {
+      "ham": "REPORTED_NONSPAM_OR_NORMAL",
+      "spam": "REPORTED_GENERIC_SPAM"
+    },
+    "IN03": {
+      "ham": "REPORTED_NONSPAM_OR_NORMAL",
+      "smishing": "REPORTED_FRAUD_OR_SMISHING_CANDIDATE",
+      "spam": "REPORTED_GENERIC_SPAM"
+    },
+    "IN04": {
+      "ham": "REPORTED_NONSPAM_OR_NORMAL",
+      "spam": "REPORTED_GENERIC_SPAM"
+    },
+    "PK01": {
+      "fraud": "REPORTED_FRAUD_OR_SMISHING_CANDIDATE",
+      "promotional": "REPORTED_PROMOTION",
+      "normal": "REPORTED_NONSPAM_OR_NORMAL"
+    }
+  },
+  "reported_role_row_counts_including_blank": {
+    "REPORTED_NONSPAM_OR_NORMAL": 17899,
+    "REPORTED_PROMOTION": 5194,
+    "REPORTED_GENERIC_SPAM": 4813,
+    "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 2067,
+    "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 747
+  },
+  "per_source": [
+    {
+      "source": "BD_BTTC",
+      "rows_including_blanks": 10283,
+      "blank_text_rows": 0,
+      "reported_role_row_counts": {
+        "REPORTED_NONSPAM_OR_NORMAL": 3904,
+        "REPORTED_PROMOTION": 3695,
+        "REPORTED_GENERIC_SPAM": 2684,
+        "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 0,
+        "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+      },
+      "exact_groups": 10262,
+      "exact_groups_with_multiple_reported_roles": 1
+    },
+    {
+      "source": "BD_FSD",
+      "rows_including_blanks": 523,
+      "blank_text_rows": 0,
+      "reported_role_row_counts": {
+        "REPORTED_NONSPAM_OR_NORMAL": 213,
+        "REPORTED_PROMOTION": 0,
+        "REPORTED_GENERIC_SPAM": 0,
+        "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 310,
+        "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+      },
+      "exact_groups": 519,
+      "exact_groups_with_multiple_reported_roles": 0
+    },
+    {
+      "source": "IN01",
+      "rows_including_blanks": 3787,
+      "blank_text_rows": 0,
+      "reported_role_row_counts": {
+        "REPORTED_NONSPAM_OR_NORMAL": 3040,
+        "REPORTED_PROMOTION": 0,
+        "REPORTED_GENERIC_SPAM": 0,
+        "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 0,
+        "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 747
+      },
+      "exact_groups": 3558,
+      "exact_groups_with_multiple_reported_roles": 0
+    },
+    {
+      "source": "IN02",
+      "rows_including_blanks": 2272,
+      "blank_text_rows": 1,
+      "reported_role_row_counts": {
+        "REPORTED_NONSPAM_OR_NORMAL": 1377,
+        "REPORTED_PROMOTION": 0,
+        "REPORTED_GENERIC_SPAM": 895,
+        "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 0,
+        "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+      },
+      "exact_groups": 2261,
+      "exact_groups_with_multiple_reported_roles": 0
+    },
+    {
+      "source": "IN03",
+      "rows_including_blanks": 5971,
+      "blank_text_rows": 0,
+      "reported_role_row_counts": {
+        "REPORTED_NONSPAM_OR_NORMAL": 4844,
+        "REPORTED_PROMOTION": 0,
+        "REPORTED_GENERIC_SPAM": 489,
+        "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 638,
+        "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+      },
+      "exact_groups": 5831,
+      "exact_groups_with_multiple_reported_roles": 34
+    },
+    {
+      "source": "IN04",
+      "rows_including_blanks": 2267,
+      "blank_text_rows": 0,
+      "reported_role_row_counts": {
+        "REPORTED_NONSPAM_OR_NORMAL": 1522,
+        "REPORTED_PROMOTION": 0,
+        "REPORTED_GENERIC_SPAM": 745,
+        "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 0,
+        "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+      },
+      "exact_groups": 2053,
+      "exact_groups_with_multiple_reported_roles": 0
+    },
+    {
+      "source": "PK01",
+      "rows_including_blanks": 5617,
+      "blank_text_rows": 0,
+      "reported_role_row_counts": {
+        "REPORTED_NONSPAM_OR_NORMAL": 2999,
+        "REPORTED_PROMOTION": 1499,
+        "REPORTED_GENERIC_SPAM": 0,
+        "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 1119,
+        "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+      },
+      "exact_groups": 4892,
+      "exact_groups_with_multiple_reported_roles": 2
+    }
+  ],
+  "pairwise_role_set_diagnostics": [
+    {
+      "source_a": "BD_BTTC",
+      "source_b": "BD_FSD",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "BD_BTTC",
+      "source_b": "IN01",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "BD_BTTC",
+      "source_b": "IN02",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "BD_BTTC",
+      "source_b": "IN03",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "BD_BTTC",
+      "source_b": "IN04",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "BD_BTTC",
+      "source_b": "PK01",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "BD_FSD",
+      "source_b": "IN01",
+      "shared_exact_groups": 2,
+      "literal_label_set_mismatch": 2,
+      "literal_mismatch_equal_role_sets": 2,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 2,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "BD_FSD",
+      "source_b": "IN02",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "BD_FSD",
+      "source_b": "IN03",
+      "shared_exact_groups": 2,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 2,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "BD_FSD",
+      "source_b": "IN04",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "BD_FSD",
+      "source_b": "PK01",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "IN01",
+      "source_b": "IN02",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "IN01",
+      "source_b": "IN03",
+      "shared_exact_groups": 3279,
+      "literal_label_set_mismatch": 3279,
+      "literal_mismatch_equal_role_sets": 2732,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 2732,
+      "disjoint_role_sets": 547,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "IN01",
+      "source_b": "IN04",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "IN01",
+      "source_b": "PK01",
+      "shared_exact_groups": 174,
+      "literal_label_set_mismatch": 174,
+      "literal_mismatch_equal_role_sets": 91,
+      "reported_normal_vs_explicit_candidate": 1,
+      "equal_role_sets": 91,
+      "disjoint_role_sets": 83,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "IN02",
+      "source_b": "IN03",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "IN02",
+      "source_b": "IN04",
+      "shared_exact_groups": 2052,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 2052,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "IN02",
+      "source_b": "PK01",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "IN03",
+      "source_b": "IN04",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    },
+    {
+      "source_a": "IN03",
+      "source_b": "PK01",
+      "shared_exact_groups": 287,
+      "literal_label_set_mismatch": 287,
+      "literal_mismatch_equal_role_sets": 186,
+      "reported_normal_vs_explicit_candidate": 3,
+      "equal_role_sets": 186,
+      "disjoint_role_sets": 99,
+      "intersecting_unequal_role_sets": 2
+    },
+    {
+      "source_a": "IN04",
+      "source_b": "PK01",
+      "shared_exact_groups": 0,
+      "literal_label_set_mismatch": 0,
+      "literal_mismatch_equal_role_sets": 0,
+      "reported_normal_vs_explicit_candidate": 0,
+      "equal_role_sets": 0,
+      "disjoint_role_sets": 0,
+      "intersecting_unequal_role_sets": 0
+    }
+  ],
+  "global_exact_role_summary": {
+    "exact_groups": 23752,
+    "single_role_group_counts": {
+      "REPORTED_NONSPAM_OR_NORMAL": 12810,
+      "REPORTED_PROMOTION": 4873,
+      "REPORTED_GENERIC_SPAM": 3706,
+      "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 1674,
+      "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 101
+    },
+    "multiple_reported_role_groups": 588,
+    "multiple_reported_role_groups_seen_in_multiple_sources": 585,
+    "multiple_reported_role_groups_with_within_source_multiplicity": 37,
+    "groups_containing_reported_normal_and_explicit_candidate": 3
+  },
+  "interpretation": "Provisional categories of source claims, not independent truth; mismatches are review flags, not adjudicated errors.",
+  "independent_gold_labels": 0,
+  "samples_drawn": false,
+  "model_training": false,
+  "metrics": 0,
+  "release_authorized": false,
+  "evidence": "Researcher-supplied console transcript; verified aggregate consistency, not a separate raw-record rerun.",
+  "input_sha256": {
+    "Pasted text(20261220-063516).txt": "24256dd1061021478ab71a2575a828c42212bc58b8871eb4189d3eece9a3ce54",
+    "Phase_28_3H_Actual_Console_Summary.json": "3e25ca108f5a003dfd68831c496888f481267b5c753d4323bb2f851504edb9b9",
+    "Phase_28_3I_Actual_Console_Summary.json": "a42b8ed859c881b1012525ad8fd02b70255adac7ea269d21cac16a425953e2e8"
+  },
+  "derived_pair_incidence_totals": {
+    "shared_exact_groups": 5796,
+    "literal_label_set_mismatch": 3742,
+    "literal_mismatch_equal_role_sets": 3011,
+    "reported_normal_vs_explicit_candidate": 4,
+    "equal_role_sets": 5065,
+    "disjoint_role_sets": 729,
+    "intersecting_unequal_role_sets": 2
+  },
+  "derived_literal_mismatch_equal_role_percent": 80.465,
+  "derived_single_reported_role_groups": 23164
+}

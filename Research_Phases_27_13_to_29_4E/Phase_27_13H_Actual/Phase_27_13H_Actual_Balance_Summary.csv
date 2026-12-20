@@ -1,0 +1,13 @@
+﻿strategy,tier,max_abs_error_pp,mean_abs_error_pp,empty_stratum_partitions,train_rows,validation_rows,test_rows,train_pct,validation_pct,test_pct
+baseline_hash,all,47.0645,7.2705,0,6074,3443,1289,56.209513,31.861929,11.928558
+baseline_hash,locked,35,8.1762,1,311,57,73,70.521542,12.92517,16.553288
+baseline_hash,expanded,35,8.2468,1,319,57,76,70.575221,12.610619,16.814159
+baseline_hash,expanded_only,18.3333,11.1111,2,8,0,3,72.727273,0.0,27.272727
+greedy,all,0.1613,0.0346,0,7565,1622,1619,70.007403,15.01018,14.982417
+greedy,locked,30,5.6275,2,319,62,60,72.335601,14.058957,13.605442
+greedy,expanded,30,5.6758,2,327,62,63,72.345133,13.716814,13.938053
+greedy,expanded_only,25,13.3333,2,8,0,3,72.727273,0.0,27.272727
+local_refinement,all,0.1613,0.0346,0,7565,1622,1619,70.007403,15.01018,14.982417
+local_refinement,locked,30,5.1543,2,310,66,65,70.294785,14.965986,14.739229
+local_refinement,expanded,30,5.2225,2,318,66,68,70.353982,14.60177,15.044248
+local_refinement,expanded_only,25,13.3333,2,8,0,3,72.727273,0.0,27.272727

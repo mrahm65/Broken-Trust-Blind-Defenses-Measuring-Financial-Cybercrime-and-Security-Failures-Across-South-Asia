@@ -1,0 +1,20 @@
+{
+  "phase": "D8.2D.27.13",
+  "title": "Broken Trust, Blind Defenses: Measuring Financial Cybercrime and Security Failures Across South Asia",
+  "date": "2026-12-19",
+  "classification": "RESTRICTED_INTERNAL",
+  "status": "STARTED_SOFTWARE_QA_COMPLETE_REAL_PILOT_BLOCKED",
+  "prior_zip_sha256": "21564f8f76ce28d25abe2e855fcda210d5c54045d09200020d33c13f2c64a6bc",
+  "prior_candidate_hostnames": 18,
+  "prior_provisional_domain_groups": 13,
+  "official_documentation_pages_reviewed": 4,
+  "synthetic_tests_passed": 15,
+  "actual_provider_bytes": 0,
+  "actual_provider_snapshots": 0,
+  "human_review_decisions": 0,
+  "independently_verified_matched_controls": 0,
+  "gold_labels": 0,
+  "experimental_metrics": 0,
+  "public_release_authorized": false,
+  "next_required_evidence": "First authorized real provider snapshot and actual completion timestamp; confirm provenance and reviewer permissions"
+}

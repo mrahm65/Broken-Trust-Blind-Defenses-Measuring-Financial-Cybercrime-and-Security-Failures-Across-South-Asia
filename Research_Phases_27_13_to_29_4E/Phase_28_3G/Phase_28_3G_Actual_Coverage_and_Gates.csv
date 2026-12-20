@@ -1,0 +1,10 @@
+﻿gate,status,evidence
+Seven local source hashes,PASS_RESEARCHER_REPORTED,7/7 local hashes matched
+Authorized aggregate profiles,PARTIAL,6 of 7 sources
+Pair coverage,PARTIAL,15/21 pairs tested; four nonzero pairs; six untested
+Six-source rights and institutional scope,RESEARCHER_ATTESTED_SUBSET,BD_BTTC BD_FSD IN01 IN02 IN03 IN04 only; not independently verified
+IN01-IN03 and IN02-IN04 source independence,NOT_SUPPORTED,3279 and 2052 shared exact groups respectively
+Global distinct-key counts,BOUNDED_NOT_EXACT,Only triple BD_FSD IN01 IN03; 0 to 2 triple keys; require aggregate triple computation for exact totals
+Remaining source,PENDING,PK01 not authorized/analyzed
+Independent labels and temporal controls,NOT_COMPLETE,35 within-source exact label conflict groups; cross-source literal mismatches are not adjudicated conflicts
+Sampling training performance and public release,NOT_AUTHORIZED_OR_PERFORMED,No actual draw gold labels detector metrics or public release reported

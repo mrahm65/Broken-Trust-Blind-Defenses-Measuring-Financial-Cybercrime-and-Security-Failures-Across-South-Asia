@@ -1,0 +1,11 @@
+claim_id,claim,source_phase,evidence_type,status,limit
+C01,Additional eight archives inspected and 145 members passed integrity,28.2,Local inventory aggregate,REPORTED_ACTUAL,Not geographic representativeness
+C02,Seven-source message corpus has 30720 rows and 23752 exact groups,28.3H and 28.3I,Local aggregate reconciliation,REPORTED_ACTUAL,No independent raw rerun
+C03,IN02 IN04 near complete key containment,28.3H,Pairwise exact intersection,REPORTED_ACTUAL,Not proof of copying direction
+C04,588 global exact keys carry multiple reported roles,28.4A,Provisional role reconciliation,REPORTED_ACTUAL,Not gold label conflict
+C05,22962 exact groups remain after exclusive attrition,28.4B,Local aggregate feasibility,REPORTED_ACTUAL,No actual split
+C06,11577 coarse groups in two common primary roles,28.4D,Local frame reconstruction aggregate,REPORTED_ACTUAL,No sample drawn
+C07,120-group quota and 240 ratings,28.4C and 28.4D,Feasibility plan,PROPOSED_NOT_APPROVED,Not a review result
+C08,Earlier Phase 27.14.2 synthetic only and template hash matched,28.4E,Reported inventory and summary,REPORTED_ACTUAL,Other prior selections unresolved
+C09,Detector performance and financial harm,Not measured,None,NOT_ESTABLISHED,Requires independent evidence
+C10,National prevalence and geographic origin,Not verified,None,NOT_ESTABLISHED,Archive designations only

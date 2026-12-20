@@ -1,0 +1,14 @@
+{
+  "phase": "D8.2D.27.13D",
+  "documentation_screening": "COMPLETED_WITH_LIMITATIONS",
+  "input_sha256": "fd22311d175006c134a3706e1bb1ed337a7f4463dacb6fde8759a5e38b8f59e9",
+  "input_bytes": 44991,
+  "documentation_entries": 6,
+  "unique_reported_document_hashes": 5,
+  "public_source_records": 10,
+  "local_public_byte_identity_verified": false,
+  "rights_clearance_verified": false,
+  "new_gold_labels": 0,
+  "experimental_metrics": 0,
+  "public_release_authorized": false
+}

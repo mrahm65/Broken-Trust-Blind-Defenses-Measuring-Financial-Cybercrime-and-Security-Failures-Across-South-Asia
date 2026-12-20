@@ -1,0 +1,28 @@
+test_ambiguous_header (test_audit_cross_country_lineage.Tests.test_ambiguous_header) ... ok
+test_authorization_required (test_audit_cross_country_lineage.Tests.test_authorization_required) ... ok
+test_duplicate_header (test_audit_cross_country_lineage.Tests.test_duplicate_header) ... ok
+test_hash_gate (test_audit_cross_country_lineage.Tests.test_hash_gate) ... ok
+test_header_alias (test_audit_cross_country_lineage.Tests.test_header_alias) ... ok
+test_incomplete_authorization (test_audit_cross_country_lineage.Tests.test_incomplete_authorization) ... ok
+test_json (test_audit_cross_country_lineage.Tests.test_json) ... ok
+test_json_duplicate_keys (test_audit_cross_country_lineage.Tests.test_json_duplicate_keys) ... ok
+test_label_count_gate (test_audit_cross_country_lineage.Tests.test_label_count_gate) ... ok
+test_literal_tokens_distinct (test_audit_cross_country_lineage.Tests.test_literal_tokens_distinct) ... ok
+test_malformed_row (test_audit_cross_country_lineage.Tests.test_malformed_row) ... ok
+test_normalization (test_audit_cross_country_lineage.Tests.test_normalization) ... ok
+test_output_protection (test_audit_cross_country_lineage.Tests.test_output_protection) ... ok
+test_override (test_audit_cross_country_lineage.Tests.test_override) ... ok
+test_pair_intersection (test_audit_cross_country_lineage.Tests.test_pair_intersection) ... ok
+test_pipeline_approved (test_audit_cross_country_lineage.Tests.test_pipeline_approved) ... ok
+test_pipeline_default_no_overlap (test_audit_cross_country_lineage.Tests.test_pipeline_default_no_overlap) ... ok
+test_prior_fingerprint_reject (test_audit_cross_country_lineage.Tests.test_prior_fingerprint_reject) ... ok
+test_profile_conflicts (test_audit_cross_country_lineage.Tests.test_profile_conflicts) ... ok
+test_reference_mismatch (test_audit_cross_country_lineage.Tests.test_reference_mismatch) ... ok
+test_template_digit_url_mask (test_audit_cross_country_lineage.Tests.test_template_digit_url_mask) ... ok
+test_unexpected_label_redacted (test_audit_cross_country_lineage.Tests.test_unexpected_label_redacted) ... ok
+test_unknown_header_not_echoed (test_audit_cross_country_lineage.Tests.test_unknown_header_not_echoed) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.016s
+
+OK

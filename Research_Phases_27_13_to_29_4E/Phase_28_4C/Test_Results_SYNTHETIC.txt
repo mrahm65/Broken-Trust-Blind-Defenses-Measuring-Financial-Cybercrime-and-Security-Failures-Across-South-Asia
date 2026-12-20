@@ -1,0 +1,17 @@
+test_bounds_mismatch (test_reconstruct_country_pilot_frame.Tests.test_bounds_mismatch) ... ok
+test_cross_before_role_exclusion (test_reconstruct_country_pilot_frame.Tests.test_cross_before_role_exclusion) ... ok
+test_digest_changes_with_frame_content (test_reconstruct_country_pilot_frame.Tests.test_digest_changes_with_frame_content) ... ok
+test_duplicated_membership (test_reconstruct_country_pilot_frame.Tests.test_duplicated_membership) ... ok
+test_excluded_multirole_member_not_retained (test_reconstruct_country_pilot_frame.Tests.test_excluded_multirole_member_not_retained) ... ok
+test_missing_membership (test_reconstruct_country_pilot_frame.Tests.test_missing_membership) ... ok
+test_no_raw_keys (test_reconstruct_country_pilot_frame.Tests.test_no_raw_keys) ... ok
+test_order_invariant (test_reconstruct_country_pilot_frame.Tests.test_order_invariant) ... ok
+test_retained_mixed_family_excluded (test_reconstruct_country_pilot_frame.Tests.test_retained_mixed_family_excluded) ... ok
+test_same_country_exact_deduplicated (test_reconstruct_country_pilot_frame.Tests.test_same_country_exact_deduplicated) ... ok
+test_six_strata (test_reconstruct_country_pilot_frame.Tests.test_six_strata) ... ok
+test_unknown_role (test_reconstruct_country_pilot_frame.Tests.test_unknown_role) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.041s
+
+OK

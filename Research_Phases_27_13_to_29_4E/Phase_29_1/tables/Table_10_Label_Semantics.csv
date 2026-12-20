@@ -1,0 +1,9 @@
+measure,count
+shared_exact_groups,5796
+literal_label_set_mismatch,3742
+literal_mismatch_equal_role_sets,3011
+reported_normal_vs_explicit_candidate,4
+equal_role_sets,5065
+disjoint_role_sets,729
+intersecting_unequal_role_sets,2
+global_multi_role_exact_groups,588

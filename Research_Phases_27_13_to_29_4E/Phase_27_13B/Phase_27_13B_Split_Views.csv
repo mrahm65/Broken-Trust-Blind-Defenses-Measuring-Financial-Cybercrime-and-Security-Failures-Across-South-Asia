@@ -1,0 +1,14 @@
+dataset,view,rows,unique_normalized_nonempty_messages,brand_keyword_rows,note
+BengaliSMS,validation,701,701,48,Views overlap; never sum split and master rows
+BengaliSMS,train,4903,4897,350,Views overlap; never sum split and master rows
+BengaliSMS,test,1401,1401,119,Views overlap; never sum split and master rows
+BengaliSMS,full_dataset,7005,6996,517,Views overlap; never sum split and master rows
+Bangalabarta,validation,120,120,9,Views overlap; never sum split and master rows
+Bangalabarta,train,844,844,54,Views overlap; never sum split and master rows
+Bangalabarta,test,241,241,14,Views overlap; never sum split and master rows
+Bangalabarta,clean,1205,1205,77,Views overlap; never sum split and master rows
+Bangalabarta,raw,2772,1205,127,Views overlap; never sum split and master rows
+BanglaPhish,validation,900,817,119,Views overlap; never sum split and master rows
+BanglaPhish,train,4200,3817,530,Views overlap; never sum split and master rows
+BanglaPhish,test,900,815,125,Views overlap; never sum split and master rows
+BanglaPhish,MASTER,6000,5416,774,Views overlap; never sum split and master rows

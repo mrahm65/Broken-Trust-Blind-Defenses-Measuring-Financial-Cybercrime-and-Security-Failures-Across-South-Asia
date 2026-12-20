@@ -1,0 +1,8 @@
+state,minimum_condition,eligible_predecision_presence
+PRESENT_VERIFIED_PREDECISION,Verified provenance integrity match review access historical time and strict pre-decision availability or verified exact precommit order,YES
+ABSENT_VERIFIED_WITH_COVERAGE,Verified negative scope covering episode start through latest endpoint and access over scope,NO
+PRESENT_ONLY_RETROSPECTIVELY,Verified first availability after latest decision endpoint,NO
+UNKNOWN_TIME,Missing or ambiguous historical availability or evidence order,NO
+UNKNOWN_ACCESS,Access basis or relevant window unresolved or denied,NO
+UNKNOWN_ARTIFACT,Missing untrusted conflicting evidence or incomplete absence coverage,NO
+NOT_APPLICABLE,Outside frozen mechanism-endpoint signal applicability,NO

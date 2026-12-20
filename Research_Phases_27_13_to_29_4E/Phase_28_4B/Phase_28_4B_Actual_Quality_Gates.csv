@@ -1,0 +1,12 @@
+﻿gate,status,evidence_or_limit
+prior_aggregate_reconciliation,PASS_REPORTED_AND_ARITHMETIC_CHECK,User console and earlier 28.4A/28.3I counts
+country_attrition_conservation,PASS,588+202+22962=23752
+cross_country_family_exclusion,PASS_REPORTED,"297 shared coarse groups, 324 exact groups; 122 already multi-role excluded"
+hypothetical_exact_coarse_crossings,PASS_REPORTED,Zero under specified normalized-key grouping by construction; not a saved split
+five_role_common_support,FAIL,Promotion absent in India; generic spam absent in Pakistan; mixed absent in Bangladesh/Pakistan
+two_role_common_support,PASS_REPORTED_PROVISIONAL,Normal/nonspam and explicit fraud candidate present in all three
+country_of_origin,NOT_VERIFIED,Archive-country designations only
+independent_gold_labels,PENDING,Zero; source claims not gold
+pilot_protocol,PROPOSED_ONLY,120-group design subject to approval and reviewer availability
+sampling_training_metrics,NOT_PERFORMED,"No sample, split exports, training, outcomes"
+release,NOT_AUTHORIZED,Restricted aggregate; no GitHub publishing

@@ -1,0 +1,10 @@
+﻿gate,status,evidence_or_required_action
+G01,PASS,Prior audit fingerprint and source frame resolution on actual uploaded summary exports
+G02,PASS_SYNTHETIC,23 unit tests passed; no real inputs parsed on assistant host
+G03,PENDING_LAPTOP,"Verify original source archive and canonical member SHA-256, schema aliases"
+G04,PENDING,Exact publisher revision and source rights evidence for each candidate; prior Bangladesh supplied-copy matches do not establish permission
+G05,PENDING,"Local source-specific rights, institutional scope and privacy controls before full overlap processing"
+G06,PENDING,Full-frame row and source-label count reconciliation; exact and typed coarse overlap across all authorized pairs
+G07,PENDING,"Investigate shared templates and upstream collections; verify time, geography, source/channel and synthetic status"
+G08,PENDING,Independent human adjudication and verified legitimate controls; source categories retained separately
+G09,BLOCKED,"No country classification, actual sample draw, train/test assignment, model metrics or public release"

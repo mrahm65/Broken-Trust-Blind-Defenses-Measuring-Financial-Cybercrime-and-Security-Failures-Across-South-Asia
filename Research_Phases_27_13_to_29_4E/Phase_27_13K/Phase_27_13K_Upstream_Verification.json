@@ -1,0 +1,9 @@
+{
+  "input_file": "Phase_27_13J_Input_Aggregate.json",
+  "sha256": "3d848d19c9845bbbf576347917eb06028c696b63b3b749ba1c8717a31f207394",
+  "status": "FULL_AGGREGATE_RECONCILED_TO_CONSOLE",
+  "rule_view_rows_verified": 18,
+  "dominant_rule_summaries_verified": 6,
+  "pair_and_partition_counts_consistent": true,
+  "independent_raw_rerun": false
+}

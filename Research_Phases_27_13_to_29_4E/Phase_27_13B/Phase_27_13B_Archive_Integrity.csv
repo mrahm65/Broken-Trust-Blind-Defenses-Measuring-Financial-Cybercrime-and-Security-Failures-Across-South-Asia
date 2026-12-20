@@ -1,0 +1,7 @@
+dataset,sha256_reported_by_user,matches_previously_retrieved_github_manifest,zip_crc_check_user_reported,access_limitation
+FSD,dbe43d04af4170c4c48ba5a0f998020db323da8f9caf3c1247ecdb5b78d9b4b8,YES,PASS,Raw zip not accessed by assistant; digest compared against earlier manifest
+BTTC,9b9a2d1413e039900f8586bf5f9076e1b1749f06e7cfa8fbe4bef72625ec13fa,YES,PASS,Raw zip not accessed by assistant; digest compared against earlier manifest
+BengaliSMS,5ee4ac4325536b5a11c4f5dad3f37c213445889cac4d01a67a0933e571437bda,YES,PASS,Raw zip not accessed by assistant; digest compared against earlier manifest
+Bangalabarta,2f50ee93af46d5d331825189ab34e253b5b4783f024bc945d22042a1ba10f37d,YES,PASS,Raw zip not accessed by assistant; digest compared against earlier manifest
+BanglaPhish,744c3c58171ecb663800dc22bbd29c8e1a9f1be92a068c23fe2d27c5f107e0a6,YES,PASS,Raw zip not accessed by assistant; digest compared against earlier manifest
+Dismislab,e06101a604d1a366ab70c40e1db7ade1dc4dfb00d268cf73a61fdf2d212c3fa0,YES,PASS,Raw zip not accessed by assistant; digest compared against earlier manifest

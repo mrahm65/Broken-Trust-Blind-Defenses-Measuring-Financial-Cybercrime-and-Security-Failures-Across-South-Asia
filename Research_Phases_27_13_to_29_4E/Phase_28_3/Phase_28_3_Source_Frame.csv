@@ -1,0 +1,8 @@
+﻿source_id,archive_country,expected_rows,source_label_counts,source_specific_caveat
+BD_BTTC,Bangladesh,10283,"{""ham"": 3904, ""promo"": 3695, ""spam"": 2684}",SMS/Telegram mix; source labels not independent
+BD_FSD,Bangladesh,523,"{""ham"": 213, ""scam"": 310}",Publisher copy byte match previously reported; source labels not independent
+IN01,India,3787,"{""0"": 3040, ""1"": 747}",Numeric coding and exact publisher revision unresolved
+IN02,India,2272,"{""ham"": 1377, ""spam"": 895}",Mixed real/synthetic; upstream overlap possible
+IN03,India,5971,"{""ham"": 4844, ""smishing"": 638, ""spam"": 489}",Duplicated file counted once; international upstream origins possible
+IN04,India,2267,"{""ham"": 1522, ""spam"": 745}",Msg alias expected; spam is not fraud
+PK01,Pakistan,5617,"{""fraud"": 1119, ""normal"": 2999, ""promotional"": 1499}",Publisher article counts match; dataset reuse terms and source bytes pending

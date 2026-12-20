@@ -1,0 +1,2 @@
+# Phase 28.3F actual five-source supplement
+Extract into Actual_Five_Source_Results_Supplement beneath the existing Phase 28.3 directory. Keep all original local audit folders unchanged. Contains transcribed aggregate observations, derived key-set overlap diagnostics, source/pair tables, gate register, report and SHA-256 manifest. No raw data or private authorizations; no public release permission.

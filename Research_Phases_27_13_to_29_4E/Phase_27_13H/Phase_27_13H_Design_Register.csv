@@ -1,0 +1,4 @@
+﻿strategy,objective_use,assignment_constraint,limitations
+Baseline coarse hash,Reference,Intact coarse keys,May be highly imbalanced
+Greedy,Minimize incremental normalized squared stratum deviation,Intact coarse keys,Heuristic; no optimality certificate
+Local refinement,"Improve better initial objective, maximum 8 passes",Whole-key moves only; no accepted worsening,Local optimum or pass cap; not global optimum

@@ -1,0 +1,36 @@
+level,field,type,meaning
+episode,episode_id,SYN_ID,Synthetic episode key
+episode,mechanism,enum,Message payment or in-person payment fixture
+episode,channel,enum,Mock channel matched to mechanism
+episode,language,enum,Artificial language category rather than inferred national origin
+episode,start_utc,UTC instant,Start of required negative observation scope
+episode,endpoints,map of UTC intervals,Payer authorization and/or recipient acceptance
+episode,provenance_group,SYN_ID,Conservative mock source family
+episode,template_group,SYN_ID,Mock template family
+episode,exact_group,SYN_ID,Mock exact group
+episode,partition,enum,Declared development or test for validation only
+episode,fixture_role,enum,Constructed case/control/unpaired design not gold
+episode,pair_id,SYN_ID or null,Matched fixture pair
+observation,episode_id,SYN_ID,Episode foreign key
+observation,endpoint,enum,Decision endpoint
+observation,actor,enum,Actor eligible for endpoint
+observation,signal,enum,One of four frozen mock signal types
+observation,artifact_id,SYN_ID,Opaque artificial artifact token
+observation,artifact_sha256,hex SHA256,SHA256 of synthetic token not authenticated real byte digest
+observation,artifact_type,enum,Mock original message/authorized record/scope record
+observation,observation,enum,Claimed present or absent
+observation,provenance_verified,bool,Simulated provenance evidence established
+observation,integrity_verified,bool,Simulated integrity verification
+observation,episode_match_verified,bool,Simulated artifact-episode match
+observation,review_status,enum,Simulated verified/unreviewed/conflict
+observation,access_basis,enum,Simulated authorized/unknown/denied
+observation,access_window,UTC interval or null,Window with verified legitimate accessibility
+observation,evidence_time,UTC interval or null,Event/observation interval
+observation,availability_time,UTC interval or null,Actor-specific evidence availability
+observation,capture_utc,UTC instant or null,Artifact capture time
+observation,acquired_utc,UTC instant or null,Researcher acquisition time
+observation,historical_availability_verified,bool,Independent historical availability is simulated as established
+observation,first_availability_verified,bool,Mock verified first availability of signal to actor required for later-only state
+observation,precommit_order_verified,bool,Mock documented ordering for exact same-time point
+observation,coverage_window,UTC interval or null,Scope of negative observation
+observation,coverage_verified,bool,Scope coverage proven in fixture

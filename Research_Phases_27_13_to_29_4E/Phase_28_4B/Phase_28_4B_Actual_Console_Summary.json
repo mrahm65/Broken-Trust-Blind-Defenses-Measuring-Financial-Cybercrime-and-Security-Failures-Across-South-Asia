@@ -1,0 +1,240 @@
+{
+  "phase": "D8.2D.28.4B",
+  "classification": "RESTRICTED_INTERNAL_AGGREGATE",
+  "status": "COUNTRY_HOLDOUT_SUPPORT_FEASIBILITY_COMPLETE",
+  "previous_aggregates_reconciled": true,
+  "all_exact_groups": 23752,
+  "all_coarse_groups": 19966,
+  "cross_country_coarse_groups": 297,
+  "all_exact_groups_in_cross_country_coarse_groups": 324,
+  "exclusive_attrition_exact_groups": {
+    "multiple_reported_roles": 588,
+    "single_role_cross_country_coarse_group": 202,
+    "single_role_country_exclusive_coarse_group": 22962
+  },
+  "country_exclusive_pool_by_archive_country": {
+    "Bangladesh": {
+      "eligible_exact_groups": 10778,
+      "eligible_coarse_groups": 7411,
+      "reported_role_exact_group_counts": {
+        "REPORTED_NONSPAM_OR_NORMAL": 4105,
+        "REPORTED_PROMOTION": 3692,
+        "REPORTED_GENERIC_SPAM": 2672,
+        "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 309,
+        "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+      },
+      "coarse_group_support_by_reported_role_nonexclusive": {
+        "REPORTED_NONSPAM_OR_NORMAL": 1684,
+        "REPORTED_PROMOTION": 2892,
+        "REPORTED_GENERIC_SPAM": 2543,
+        "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 309,
+        "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+      },
+      "mixed_reported_role_coarse_groups": 17
+    },
+    "India": {
+      "eligible_exact_groups": 7589,
+      "eligible_coarse_groups": 7440,
+      "reported_role_exact_group_counts": {
+        "REPORTED_NONSPAM_OR_NORMAL": 6199,
+        "REPORTED_PROMOTION": 0,
+        "REPORTED_GENERIC_SPAM": 1033,
+        "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 257,
+        "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 100
+      },
+      "coarse_group_support_by_reported_role_nonexclusive": {
+        "REPORTED_NONSPAM_OR_NORMAL": 6185,
+        "REPORTED_PROMOTION": 0,
+        "REPORTED_GENERIC_SPAM": 958,
+        "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 204,
+        "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 99
+      },
+      "mixed_reported_role_coarse_groups": 6
+    },
+    "Pakistan": {
+      "eligible_exact_groups": 4595,
+      "eligible_coarse_groups": 4387,
+      "reported_role_exact_group_counts": {
+        "REPORTED_NONSPAM_OR_NORMAL": 2335,
+        "REPORTED_PROMOTION": 1177,
+        "REPORTED_GENERIC_SPAM": 0,
+        "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 1083,
+        "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+      },
+      "coarse_group_support_by_reported_role_nonexclusive": {
+        "REPORTED_NONSPAM_OR_NORMAL": 2335,
+        "REPORTED_PROMOTION": 1176,
+        "REPORTED_GENERIC_SPAM": 0,
+        "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 876,
+        "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+      },
+      "mixed_reported_role_coarse_groups": 0
+    }
+  },
+  "hypothetical_country_holdouts": [
+    {
+      "held_out_archive_country": "Bangladesh",
+      "hypothetical_test": {
+        "eligible_exact_groups": 10778,
+        "eligible_coarse_groups": 7411,
+        "reported_role_exact_group_counts": {
+          "REPORTED_NONSPAM_OR_NORMAL": 4105,
+          "REPORTED_PROMOTION": 3692,
+          "REPORTED_GENERIC_SPAM": 2672,
+          "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 309,
+          "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+        },
+        "coarse_group_support_by_reported_role_nonexclusive": {
+          "REPORTED_NONSPAM_OR_NORMAL": 1684,
+          "REPORTED_PROMOTION": 2892,
+          "REPORTED_GENERIC_SPAM": 2543,
+          "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 309,
+          "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+        },
+        "mixed_reported_role_coarse_groups": 17
+      },
+      "hypothetical_development": {
+        "eligible_exact_groups": 12184,
+        "eligible_coarse_groups": 11827,
+        "reported_role_exact_group_counts": {
+          "REPORTED_NONSPAM_OR_NORMAL": 8534,
+          "REPORTED_PROMOTION": 1177,
+          "REPORTED_GENERIC_SPAM": 1033,
+          "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 1340,
+          "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 100
+        },
+        "coarse_group_support_by_reported_role_nonexclusive": {
+          "REPORTED_NONSPAM_OR_NORMAL": 8520,
+          "REPORTED_PROMOTION": 1176,
+          "REPORTED_GENERIC_SPAM": 958,
+          "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 1080,
+          "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 99
+        },
+        "mixed_reported_role_coarse_groups": 6
+      },
+      "exact_key_crossings": 0,
+      "coarse_key_crossings": 0
+    },
+    {
+      "held_out_archive_country": "India",
+      "hypothetical_test": {
+        "eligible_exact_groups": 7589,
+        "eligible_coarse_groups": 7440,
+        "reported_role_exact_group_counts": {
+          "REPORTED_NONSPAM_OR_NORMAL": 6199,
+          "REPORTED_PROMOTION": 0,
+          "REPORTED_GENERIC_SPAM": 1033,
+          "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 257,
+          "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 100
+        },
+        "coarse_group_support_by_reported_role_nonexclusive": {
+          "REPORTED_NONSPAM_OR_NORMAL": 6185,
+          "REPORTED_PROMOTION": 0,
+          "REPORTED_GENERIC_SPAM": 958,
+          "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 204,
+          "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 99
+        },
+        "mixed_reported_role_coarse_groups": 6
+      },
+      "hypothetical_development": {
+        "eligible_exact_groups": 15373,
+        "eligible_coarse_groups": 11798,
+        "reported_role_exact_group_counts": {
+          "REPORTED_NONSPAM_OR_NORMAL": 6440,
+          "REPORTED_PROMOTION": 4869,
+          "REPORTED_GENERIC_SPAM": 2672,
+          "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 1392,
+          "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+        },
+        "coarse_group_support_by_reported_role_nonexclusive": {
+          "REPORTED_NONSPAM_OR_NORMAL": 4019,
+          "REPORTED_PROMOTION": 4068,
+          "REPORTED_GENERIC_SPAM": 2543,
+          "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 1185,
+          "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+        },
+        "mixed_reported_role_coarse_groups": 17
+      },
+      "exact_key_crossings": 0,
+      "coarse_key_crossings": 0
+    },
+    {
+      "held_out_archive_country": "Pakistan",
+      "hypothetical_test": {
+        "eligible_exact_groups": 4595,
+        "eligible_coarse_groups": 4387,
+        "reported_role_exact_group_counts": {
+          "REPORTED_NONSPAM_OR_NORMAL": 2335,
+          "REPORTED_PROMOTION": 1177,
+          "REPORTED_GENERIC_SPAM": 0,
+          "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 1083,
+          "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+        },
+        "coarse_group_support_by_reported_role_nonexclusive": {
+          "REPORTED_NONSPAM_OR_NORMAL": 2335,
+          "REPORTED_PROMOTION": 1176,
+          "REPORTED_GENERIC_SPAM": 0,
+          "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 876,
+          "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 0
+        },
+        "mixed_reported_role_coarse_groups": 0
+      },
+      "hypothetical_development": {
+        "eligible_exact_groups": 18367,
+        "eligible_coarse_groups": 14851,
+        "reported_role_exact_group_counts": {
+          "REPORTED_NONSPAM_OR_NORMAL": 10304,
+          "REPORTED_PROMOTION": 3692,
+          "REPORTED_GENERIC_SPAM": 3705,
+          "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 566,
+          "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 100
+        },
+        "coarse_group_support_by_reported_role_nonexclusive": {
+          "REPORTED_NONSPAM_OR_NORMAL": 7869,
+          "REPORTED_PROMOTION": 2892,
+          "REPORTED_GENERIC_SPAM": 3501,
+          "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 513,
+          "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 99
+        },
+        "mixed_reported_role_coarse_groups": 23
+      },
+      "exact_key_crossings": 0,
+      "coarse_key_crossings": 0
+    }
+  ],
+  "note": "Single reported role is not gold. Coarse groups may contain multiple valid roles. Counts refer to archive-country designations, not verified origin.",
+  "independent_gold_labels": 0,
+  "samples_drawn": false,
+  "split_assignments_exported": false,
+  "model_training": false,
+  "metrics": 0,
+  "release_authorized": false,
+  "evidence": "Researcher-pasted local console output; aggregate values transcribed and reconciled, not an independent raw-data rerun.",
+  "prior_summary_sha256": {
+    "Phase_28_4A_Actual_Console_Summary.json": "d1937623cbbda26226f7925df636f5652d7c6ea122d8fbfa538956bde06bc225",
+    "Phase_28_3I_Actual_Console_Summary.json": "a42b8ed859c881b1012525ad8fd02b70255adac7ea269d21cac16a425953e2e8"
+  },
+  "derived_aggregate_checks": {
+    "retained_exact_groups": 22962,
+    "retained_coarse_groups": 19238,
+    "excluded_exact_groups": 790,
+    "retained_exact_group_percent": 96.674,
+    "multiple_role_exact_groups_in_cross_country_coarse_groups": 122,
+    "country_exclusive_coarse_groups_without_retained_exact_members": 431,
+    "retained_exact_counts_by_reported_role": {
+      "REPORTED_NONSPAM_OR_NORMAL": 12639,
+      "REPORTED_PROMOTION": 4869,
+      "REPORTED_GENERIC_SPAM": 3705,
+      "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 1649,
+      "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 100
+    },
+    "single_role_cross_country_excluded_exact_counts_by_reported_role": {
+      "REPORTED_NONSPAM_OR_NORMAL": 171,
+      "REPORTED_PROMOTION": 4,
+      "REPORTED_GENERIC_SPAM": 1,
+      "REPORTED_FRAUD_OR_SMISHING_CANDIDATE": 25,
+      "REPORTED_MIXED_SPAM_SCAM_CANDIDATE": 1
+    },
+    "retained_mixed_role_coarse_groups": 23
+  }
+}

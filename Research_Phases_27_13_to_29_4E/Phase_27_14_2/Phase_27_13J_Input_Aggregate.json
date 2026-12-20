@@ -1,0 +1,1715 @@
+{
+  "phase": "D8.2D.27.13J",
+  "classification": "RESTRICTED_INTERNAL",
+  "status": "AGGREGATE_TEMPLATE_SENSITIVITY_COMPLETE",
+  "input_checks": {
+    "FSD": {
+      "status": "LOCAL_PHASE_27_13C_COUNTS_MATCH",
+      "canonical_csv_sha256": "58ec802e4de8768643e3be0badbaedb3ae5017a273e8f3898e72f6a29cbc96ad",
+      "canonical_sha256_match": true
+    },
+    "BTTC": {
+      "status": "LOCAL_PHASE_27_13C_COUNTS_MATCH",
+      "canonical_csv_sha256": "87367f60706f3179ab49a10eb4904b53bcbd7ecf9695e5549862fe307a43ab79",
+      "canonical_sha256_match": true
+    }
+  },
+  "human_review_deferred": true,
+  "gold_labels": 0,
+  "model_training": false,
+  "detection_metrics": 0,
+  "release_authorized": false,
+  "prior_frame_counts_match": true,
+  "observed_frame_counts": [
+    10806,
+    10781,
+    7326,
+    441,
+    438,
+    361,
+    452,
+    449,
+    370
+  ],
+  "dominant_reference_gate": {
+    "target_dataset": "BTTC",
+    "target_source_label": "ham",
+    "target_stratum_rows": 3904,
+    "maximum_reference_key_stratum_rows": 2174,
+    "tied_maxima": 1,
+    "maximum_share_of_stratum_pct": 55.6865
+  },
+  "analysis": {
+    "rules": {
+      "reference": "Unchanged Phase H family key",
+      "typed_both": "Typed URL and digit tokens; keep literal spans and spacing",
+      "preserve_urls": "Typed digits outside URLs only; retain complete URL spans",
+      "preserve_numbers": "Typed URL tokens only; retain digit runs outside URLs",
+      "preserve_digit_lengths": "Typed URL tokens; typed digit runs with their length",
+      "exact": "Unchanged Phase E NFKC/casefold/whitespace exact key"
+    },
+    "views": [
+      "all",
+      "locked",
+      "expanded"
+    ],
+    "dominant_group": {
+      "rows": 2174,
+      "exact_keys": 2174,
+      "largest_exact_key_rows": 1,
+      "source_label_counts": [
+        {
+          "dataset": "BTTC",
+          "source_label": "ham",
+          "rows": 2174
+        }
+      ],
+      "safe_metadata_counts": [
+        {
+          "dataset": "BTTC",
+          "field": "annotation_process",
+          "counts": {
+            "annotator-reviewed": 2028,
+            "manual": 146
+          }
+        },
+        {
+          "dataset": "BTTC",
+          "field": "source",
+          "counts": {
+            "sms": 2174
+          }
+        }
+      ],
+      "locked_rows": 0,
+      "expanded_rows": 0,
+      "masking_token_presence": {
+        "rows_with_url": 0,
+        "rows_with_digits_outside_url": 2174,
+        "rows_with_both": 0,
+        "rows_with_neither": 0
+      },
+      "grouping_sensitivity": [
+        {
+          "rule": "reference",
+          "rows": 2174,
+          "groups": 1,
+          "distinct_exact_keys": 2174,
+          "largest_group_rows": 2174,
+          "largest_group_pct": 100.0,
+          "singleton_groups": 0,
+          "groups_with_multiple_exact_keys": 1,
+          "groups_shared_across_sources": 0,
+          "groups_with_within_source_label_mixing": 0,
+          "reference_groups_split_structurally": 0,
+          "reference_within_group_row_pairs": 2362051,
+          "variant_within_group_row_pairs": 2362051,
+          "exact_duplicate_row_pairs": 0,
+          "reference_pairs_separated": 0,
+          "reference_pairs_separated_pct": 0.0,
+          "variant_pairs_between_distinct_exact_keys": 2362051
+        },
+        {
+          "rule": "typed_both",
+          "rows": 2174,
+          "groups": 1,
+          "distinct_exact_keys": 2174,
+          "largest_group_rows": 2174,
+          "largest_group_pct": 100.0,
+          "singleton_groups": 0,
+          "groups_with_multiple_exact_keys": 1,
+          "groups_shared_across_sources": 0,
+          "groups_with_within_source_label_mixing": 0,
+          "reference_groups_split_structurally": 0,
+          "reference_within_group_row_pairs": 2362051,
+          "variant_within_group_row_pairs": 2362051,
+          "exact_duplicate_row_pairs": 0,
+          "reference_pairs_separated": 0,
+          "reference_pairs_separated_pct": 0.0,
+          "variant_pairs_between_distinct_exact_keys": 2362051
+        },
+        {
+          "rule": "preserve_urls",
+          "rows": 2174,
+          "groups": 1,
+          "distinct_exact_keys": 2174,
+          "largest_group_rows": 2174,
+          "largest_group_pct": 100.0,
+          "singleton_groups": 0,
+          "groups_with_multiple_exact_keys": 1,
+          "groups_shared_across_sources": 0,
+          "groups_with_within_source_label_mixing": 0,
+          "reference_groups_split_structurally": 0,
+          "reference_within_group_row_pairs": 2362051,
+          "variant_within_group_row_pairs": 2362051,
+          "exact_duplicate_row_pairs": 0,
+          "reference_pairs_separated": 0,
+          "reference_pairs_separated_pct": 0.0,
+          "variant_pairs_between_distinct_exact_keys": 2362051
+        },
+        {
+          "rule": "preserve_numbers",
+          "rows": 2174,
+          "groups": 2174,
+          "distinct_exact_keys": 2174,
+          "largest_group_rows": 1,
+          "largest_group_pct": 0.046,
+          "singleton_groups": 2174,
+          "groups_with_multiple_exact_keys": 0,
+          "groups_shared_across_sources": 0,
+          "groups_with_within_source_label_mixing": 0,
+          "reference_groups_split_structurally": 1,
+          "reference_within_group_row_pairs": 2362051,
+          "variant_within_group_row_pairs": 0,
+          "exact_duplicate_row_pairs": 0,
+          "reference_pairs_separated": 2362051,
+          "reference_pairs_separated_pct": 100.0,
+          "variant_pairs_between_distinct_exact_keys": 0
+        },
+        {
+          "rule": "preserve_digit_lengths",
+          "rows": 2174,
+          "groups": 10,
+          "distinct_exact_keys": 2174,
+          "largest_group_rows": 1130,
+          "largest_group_pct": 51.9779,
+          "singleton_groups": 2,
+          "groups_with_multiple_exact_keys": 8,
+          "groups_shared_across_sources": 0,
+          "groups_with_within_source_label_mixing": 0,
+          "reference_groups_split_structurally": 1,
+          "reference_within_group_row_pairs": 2362051,
+          "variant_within_group_row_pairs": 886994,
+          "exact_duplicate_row_pairs": 0,
+          "reference_pairs_separated": 1475057,
+          "reference_pairs_separated_pct": 62.4481,
+          "variant_pairs_between_distinct_exact_keys": 886994
+        },
+        {
+          "rule": "exact",
+          "rows": 2174,
+          "groups": 2174,
+          "distinct_exact_keys": 2174,
+          "largest_group_rows": 1,
+          "largest_group_pct": 0.046,
+          "singleton_groups": 2174,
+          "groups_with_multiple_exact_keys": 0,
+          "groups_shared_across_sources": 0,
+          "groups_with_within_source_label_mixing": 0,
+          "reference_groups_split_structurally": 1,
+          "reference_within_group_row_pairs": 2362051,
+          "variant_within_group_row_pairs": 0,
+          "exact_duplicate_row_pairs": 0,
+          "reference_pairs_separated": 2362051,
+          "reference_pairs_separated_pct": 100.0,
+          "variant_pairs_between_distinct_exact_keys": 0
+        }
+      ]
+    },
+    "dominant_target_stratum_sensitivity": [
+      {
+        "rule": "reference",
+        "rows": 2174,
+        "groups": 1,
+        "distinct_exact_keys": 2174,
+        "largest_group_rows": 2174,
+        "largest_group_pct": 100.0,
+        "singleton_groups": 0,
+        "groups_with_multiple_exact_keys": 1,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 0,
+        "reference_within_group_row_pairs": 2362051,
+        "variant_within_group_row_pairs": 2362051,
+        "exact_duplicate_row_pairs": 0,
+        "reference_pairs_separated": 0,
+        "reference_pairs_separated_pct": 0.0,
+        "variant_pairs_between_distinct_exact_keys": 2362051
+      },
+      {
+        "rule": "typed_both",
+        "rows": 2174,
+        "groups": 1,
+        "distinct_exact_keys": 2174,
+        "largest_group_rows": 2174,
+        "largest_group_pct": 100.0,
+        "singleton_groups": 0,
+        "groups_with_multiple_exact_keys": 1,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 0,
+        "reference_within_group_row_pairs": 2362051,
+        "variant_within_group_row_pairs": 2362051,
+        "exact_duplicate_row_pairs": 0,
+        "reference_pairs_separated": 0,
+        "reference_pairs_separated_pct": 0.0,
+        "variant_pairs_between_distinct_exact_keys": 2362051
+      },
+      {
+        "rule": "preserve_urls",
+        "rows": 2174,
+        "groups": 1,
+        "distinct_exact_keys": 2174,
+        "largest_group_rows": 2174,
+        "largest_group_pct": 100.0,
+        "singleton_groups": 0,
+        "groups_with_multiple_exact_keys": 1,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 0,
+        "reference_within_group_row_pairs": 2362051,
+        "variant_within_group_row_pairs": 2362051,
+        "exact_duplicate_row_pairs": 0,
+        "reference_pairs_separated": 0,
+        "reference_pairs_separated_pct": 0.0,
+        "variant_pairs_between_distinct_exact_keys": 2362051
+      },
+      {
+        "rule": "preserve_numbers",
+        "rows": 2174,
+        "groups": 2174,
+        "distinct_exact_keys": 2174,
+        "largest_group_rows": 1,
+        "largest_group_pct": 0.046,
+        "singleton_groups": 2174,
+        "groups_with_multiple_exact_keys": 0,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 1,
+        "reference_within_group_row_pairs": 2362051,
+        "variant_within_group_row_pairs": 0,
+        "exact_duplicate_row_pairs": 0,
+        "reference_pairs_separated": 2362051,
+        "reference_pairs_separated_pct": 100.0,
+        "variant_pairs_between_distinct_exact_keys": 0
+      },
+      {
+        "rule": "preserve_digit_lengths",
+        "rows": 2174,
+        "groups": 10,
+        "distinct_exact_keys": 2174,
+        "largest_group_rows": 1130,
+        "largest_group_pct": 51.9779,
+        "singleton_groups": 2,
+        "groups_with_multiple_exact_keys": 8,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 1,
+        "reference_within_group_row_pairs": 2362051,
+        "variant_within_group_row_pairs": 886994,
+        "exact_duplicate_row_pairs": 0,
+        "reference_pairs_separated": 1475057,
+        "reference_pairs_separated_pct": 62.4481,
+        "variant_pairs_between_distinct_exact_keys": 886994
+      },
+      {
+        "rule": "exact",
+        "rows": 2174,
+        "groups": 2174,
+        "distinct_exact_keys": 2174,
+        "largest_group_rows": 1,
+        "largest_group_pct": 0.046,
+        "singleton_groups": 2174,
+        "groups_with_multiple_exact_keys": 0,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 1,
+        "reference_within_group_row_pairs": 2362051,
+        "variant_within_group_row_pairs": 0,
+        "exact_duplicate_row_pairs": 0,
+        "reference_pairs_separated": 2362051,
+        "reference_pairs_separated_pct": 100.0,
+        "variant_pairs_between_distinct_exact_keys": 0
+      }
+    ],
+    "full_and_candidate_sensitivity": [
+      {
+        "rule": "reference",
+        "view": "all",
+        "rows": 10806,
+        "groups": 7326,
+        "distinct_exact_keys": 10781,
+        "largest_group_rows": 2174,
+        "largest_group_pct": 20.1185,
+        "singleton_groups": 6743,
+        "groups_with_multiple_exact_keys": 565,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 18,
+        "reference_groups_split_structurally": 0,
+        "reference_within_group_row_pairs": 2368203,
+        "variant_within_group_row_pairs": 2368203,
+        "exact_duplicate_row_pairs": 26,
+        "reference_pairs_separated": 0,
+        "reference_pairs_separated_pct": 0.0,
+        "variant_pairs_between_distinct_exact_keys": 2368177,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 6074,
+            "validation": 3443,
+            "test": 1289
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 0
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 3904,
+            "groups": 1478,
+            "largest_group_rows": 2174,
+            "largest_group_pct": 55.6865,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 3695,
+            "groups": 2808,
+            "largest_group_rows": 23,
+            "largest_group_pct": 0.6225,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 2684,
+            "groups": 2541,
+            "largest_group_rows": 13,
+            "largest_group_pct": 0.4844,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 213,
+            "groups": 208,
+            "largest_group_rows": 3,
+            "largest_group_pct": 1.4085,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 310,
+            "groups": 309,
+            "largest_group_rows": 2,
+            "largest_group_pct": 0.6452,
+            "three_nonempty_partitions_necessary_condition": true
+          }
+        ]
+      },
+      {
+        "rule": "reference",
+        "view": "locked",
+        "rows": 441,
+        "groups": 361,
+        "distinct_exact_keys": 438,
+        "largest_group_rows": 8,
+        "largest_group_pct": 1.8141,
+        "singleton_groups": 322,
+        "groups_with_multiple_exact_keys": 36,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 0,
+        "reference_within_group_row_pairs": 172,
+        "variant_within_group_row_pairs": 172,
+        "exact_duplicate_row_pairs": 3,
+        "reference_pairs_separated": 0,
+        "reference_pairs_separated_pct": 0.0,
+        "variant_pairs_between_distinct_exact_keys": 169,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 311,
+            "validation": 57,
+            "test": 73
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 0
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 17,
+            "groups": 17,
+            "largest_group_rows": 1,
+            "largest_group_pct": 5.8824,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 295,
+            "groups": 219,
+            "largest_group_rows": 8,
+            "largest_group_pct": 2.7119,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 119,
+            "groups": 115,
+            "largest_group_rows": 2,
+            "largest_group_pct": 1.6807,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 8,
+            "groups": 8,
+            "largest_group_rows": 1,
+            "largest_group_pct": 12.5,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 2,
+            "groups": 2,
+            "largest_group_rows": 1,
+            "largest_group_pct": 50.0,
+            "three_nonempty_partitions_necessary_condition": false
+          }
+        ]
+      },
+      {
+        "rule": "reference",
+        "view": "expanded",
+        "rows": 452,
+        "groups": 370,
+        "distinct_exact_keys": 449,
+        "largest_group_rows": 8,
+        "largest_group_pct": 1.7699,
+        "singleton_groups": 330,
+        "groups_with_multiple_exact_keys": 37,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 0,
+        "reference_within_group_row_pairs": 175,
+        "variant_within_group_row_pairs": 175,
+        "exact_duplicate_row_pairs": 3,
+        "reference_pairs_separated": 0,
+        "reference_pairs_separated_pct": 0.0,
+        "variant_pairs_between_distinct_exact_keys": 172,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 319,
+            "validation": 57,
+            "test": 76
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 0
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 17,
+            "groups": 17,
+            "largest_group_rows": 1,
+            "largest_group_pct": 5.8824,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 300,
+            "groups": 224,
+            "largest_group_rows": 8,
+            "largest_group_pct": 2.6667,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 125,
+            "groups": 119,
+            "largest_group_rows": 3,
+            "largest_group_pct": 2.4,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 8,
+            "groups": 8,
+            "largest_group_rows": 1,
+            "largest_group_pct": 12.5,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 2,
+            "groups": 2,
+            "largest_group_rows": 1,
+            "largest_group_pct": 50.0,
+            "three_nonempty_partitions_necessary_condition": false
+          }
+        ]
+      },
+      {
+        "rule": "typed_both",
+        "view": "all",
+        "rows": 10806,
+        "groups": 7414,
+        "distinct_exact_keys": 10781,
+        "largest_group_rows": 2174,
+        "largest_group_pct": 20.1185,
+        "singleton_groups": 6847,
+        "groups_with_multiple_exact_keys": 549,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 18,
+        "reference_groups_split_structurally": 72,
+        "reference_within_group_row_pairs": 2368203,
+        "variant_within_group_row_pairs": 2367673,
+        "exact_duplicate_row_pairs": 26,
+        "reference_pairs_separated": 530,
+        "reference_pairs_separated_pct": 0.0224,
+        "variant_pairs_between_distinct_exact_keys": 2367647,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 8241,
+            "validation": 1263,
+            "test": 1302
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 36
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 3904,
+            "groups": 1479,
+            "largest_group_rows": 2174,
+            "largest_group_pct": 55.6865,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 3695,
+            "groups": 2892,
+            "largest_group_rows": 23,
+            "largest_group_pct": 0.6225,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 2684,
+            "groups": 2544,
+            "largest_group_rows": 13,
+            "largest_group_pct": 0.4844,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 213,
+            "groups": 208,
+            "largest_group_rows": 3,
+            "largest_group_pct": 1.4085,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 310,
+            "groups": 309,
+            "largest_group_rows": 2,
+            "largest_group_pct": 0.6452,
+            "three_nonempty_partitions_necessary_condition": true
+          }
+        ]
+      },
+      {
+        "rule": "typed_both",
+        "view": "locked",
+        "rows": 441,
+        "groups": 361,
+        "distinct_exact_keys": 438,
+        "largest_group_rows": 8,
+        "largest_group_pct": 1.8141,
+        "singleton_groups": 322,
+        "groups_with_multiple_exact_keys": 36,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 0,
+        "reference_within_group_row_pairs": 172,
+        "variant_within_group_row_pairs": 172,
+        "exact_duplicate_row_pairs": 3,
+        "reference_pairs_separated": 0,
+        "reference_pairs_separated_pct": 0.0,
+        "variant_pairs_between_distinct_exact_keys": 169,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 317,
+            "validation": 59,
+            "test": 65
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 0
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 17,
+            "groups": 17,
+            "largest_group_rows": 1,
+            "largest_group_pct": 5.8824,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 295,
+            "groups": 219,
+            "largest_group_rows": 8,
+            "largest_group_pct": 2.7119,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 119,
+            "groups": 115,
+            "largest_group_rows": 2,
+            "largest_group_pct": 1.6807,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 8,
+            "groups": 8,
+            "largest_group_rows": 1,
+            "largest_group_pct": 12.5,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 2,
+            "groups": 2,
+            "largest_group_rows": 1,
+            "largest_group_pct": 50.0,
+            "three_nonempty_partitions_necessary_condition": false
+          }
+        ]
+      },
+      {
+        "rule": "typed_both",
+        "view": "expanded",
+        "rows": 452,
+        "groups": 372,
+        "distinct_exact_keys": 449,
+        "largest_group_rows": 8,
+        "largest_group_pct": 1.7699,
+        "singleton_groups": 333,
+        "groups_with_multiple_exact_keys": 36,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 1,
+        "reference_within_group_row_pairs": 175,
+        "variant_within_group_row_pairs": 172,
+        "exact_duplicate_row_pairs": 3,
+        "reference_pairs_separated": 3,
+        "reference_pairs_separated_pct": 1.7143,
+        "variant_pairs_between_distinct_exact_keys": 169,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 325,
+            "validation": 59,
+            "test": 68
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 1
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 17,
+            "groups": 17,
+            "largest_group_rows": 1,
+            "largest_group_pct": 5.8824,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 300,
+            "groups": 224,
+            "largest_group_rows": 8,
+            "largest_group_pct": 2.6667,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 125,
+            "groups": 121,
+            "largest_group_rows": 2,
+            "largest_group_pct": 1.6,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 8,
+            "groups": 8,
+            "largest_group_rows": 1,
+            "largest_group_pct": 12.5,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 2,
+            "groups": 2,
+            "largest_group_rows": 1,
+            "largest_group_pct": 50.0,
+            "three_nonempty_partitions_necessary_condition": false
+          }
+        ]
+      },
+      {
+        "rule": "preserve_urls",
+        "view": "all",
+        "rows": 10806,
+        "groups": 7429,
+        "distinct_exact_keys": 10781,
+        "largest_group_rows": 2174,
+        "largest_group_pct": 20.1185,
+        "singleton_groups": 6877,
+        "groups_with_multiple_exact_keys": 534,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 15,
+        "reference_groups_split_structurally": 87,
+        "reference_within_group_row_pairs": 2368203,
+        "variant_within_group_row_pairs": 2367658,
+        "exact_duplicate_row_pairs": 26,
+        "reference_pairs_separated": 545,
+        "reference_pairs_separated_pct": 0.023,
+        "variant_pairs_between_distinct_exact_keys": 2367632,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 8221,
+            "validation": 1305,
+            "test": 1280
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 40
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 3904,
+            "groups": 1481,
+            "largest_group_rows": 2174,
+            "largest_group_pct": 55.6865,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 3695,
+            "groups": 2895,
+            "largest_group_rows": 23,
+            "largest_group_pct": 0.6225,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 2684,
+            "groups": 2551,
+            "largest_group_rows": 13,
+            "largest_group_pct": 0.4844,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 213,
+            "groups": 208,
+            "largest_group_rows": 3,
+            "largest_group_pct": 1.4085,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 310,
+            "groups": 309,
+            "largest_group_rows": 2,
+            "largest_group_pct": 0.6452,
+            "three_nonempty_partitions_necessary_condition": true
+          }
+        ]
+      },
+      {
+        "rule": "preserve_urls",
+        "view": "locked",
+        "rows": 441,
+        "groups": 361,
+        "distinct_exact_keys": 438,
+        "largest_group_rows": 8,
+        "largest_group_pct": 1.8141,
+        "singleton_groups": 322,
+        "groups_with_multiple_exact_keys": 36,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 0,
+        "reference_within_group_row_pairs": 172,
+        "variant_within_group_row_pairs": 172,
+        "exact_duplicate_row_pairs": 3,
+        "reference_pairs_separated": 0,
+        "reference_pairs_separated_pct": 0.0,
+        "variant_pairs_between_distinct_exact_keys": 169,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 316,
+            "validation": 61,
+            "test": 64
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 0
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 17,
+            "groups": 17,
+            "largest_group_rows": 1,
+            "largest_group_pct": 5.8824,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 295,
+            "groups": 219,
+            "largest_group_rows": 8,
+            "largest_group_pct": 2.7119,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 119,
+            "groups": 115,
+            "largest_group_rows": 2,
+            "largest_group_pct": 1.6807,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 8,
+            "groups": 8,
+            "largest_group_rows": 1,
+            "largest_group_pct": 12.5,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 2,
+            "groups": 2,
+            "largest_group_rows": 1,
+            "largest_group_pct": 50.0,
+            "three_nonempty_partitions_necessary_condition": false
+          }
+        ]
+      },
+      {
+        "rule": "preserve_urls",
+        "view": "expanded",
+        "rows": 452,
+        "groups": 372,
+        "distinct_exact_keys": 449,
+        "largest_group_rows": 8,
+        "largest_group_pct": 1.7699,
+        "singleton_groups": 333,
+        "groups_with_multiple_exact_keys": 36,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 1,
+        "reference_within_group_row_pairs": 175,
+        "variant_within_group_row_pairs": 172,
+        "exact_duplicate_row_pairs": 3,
+        "reference_pairs_separated": 3,
+        "reference_pairs_separated_pct": 1.7143,
+        "variant_pairs_between_distinct_exact_keys": 169,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 324,
+            "validation": 61,
+            "test": 67
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 1
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 17,
+            "groups": 17,
+            "largest_group_rows": 1,
+            "largest_group_pct": 5.8824,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 300,
+            "groups": 224,
+            "largest_group_rows": 8,
+            "largest_group_pct": 2.6667,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 125,
+            "groups": 121,
+            "largest_group_rows": 2,
+            "largest_group_pct": 1.6,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 8,
+            "groups": 8,
+            "largest_group_rows": 1,
+            "largest_group_pct": 12.5,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 2,
+            "groups": 2,
+            "largest_group_rows": 1,
+            "largest_group_pct": 50.0,
+            "three_nonempty_partitions_necessary_condition": false
+          }
+        ]
+      },
+      {
+        "rule": "preserve_numbers",
+        "view": "all",
+        "rows": 10806,
+        "groups": 10770,
+        "distinct_exact_keys": 10781,
+        "largest_group_rows": 3,
+        "largest_group_pct": 0.0278,
+        "singleton_groups": 10735,
+        "groups_with_multiple_exact_keys": 11,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 4,
+        "reference_groups_split_structurally": 554,
+        "reference_within_group_row_pairs": 2368203,
+        "variant_within_group_row_pairs": 37,
+        "exact_duplicate_row_pairs": 26,
+        "reference_pairs_separated": 2368166,
+        "reference_pairs_separated_pct": 99.9984,
+        "variant_pairs_between_distinct_exact_keys": 11,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 7593,
+            "validation": 1569,
+            "test": 1644
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 314
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 3904,
+            "groups": 3896,
+            "largest_group_rows": 3,
+            "largest_group_pct": 0.0768,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 3695,
+            "groups": 3691,
+            "largest_group_rows": 2,
+            "largest_group_pct": 0.0541,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 2684,
+            "groups": 2668,
+            "largest_group_rows": 2,
+            "largest_group_pct": 0.0745,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 213,
+            "groups": 210,
+            "largest_group_rows": 2,
+            "largest_group_pct": 0.939,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 310,
+            "groups": 309,
+            "largest_group_rows": 2,
+            "largest_group_pct": 0.6452,
+            "three_nonempty_partitions_necessary_condition": true
+          }
+        ]
+      },
+      {
+        "rule": "preserve_numbers",
+        "view": "locked",
+        "rows": 441,
+        "groups": 438,
+        "distinct_exact_keys": 438,
+        "largest_group_rows": 2,
+        "largest_group_pct": 0.4535,
+        "singleton_groups": 435,
+        "groups_with_multiple_exact_keys": 0,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 36,
+        "reference_within_group_row_pairs": 172,
+        "variant_within_group_row_pairs": 3,
+        "exact_duplicate_row_pairs": 3,
+        "reference_pairs_separated": 169,
+        "reference_pairs_separated_pct": 98.2558,
+        "variant_pairs_between_distinct_exact_keys": 0,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 294,
+            "validation": 79,
+            "test": 68
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 23
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 17,
+            "groups": 17,
+            "largest_group_rows": 1,
+            "largest_group_pct": 5.8824,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 295,
+            "groups": 295,
+            "largest_group_rows": 1,
+            "largest_group_pct": 0.339,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 119,
+            "groups": 116,
+            "largest_group_rows": 2,
+            "largest_group_pct": 1.6807,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 8,
+            "groups": 8,
+            "largest_group_rows": 1,
+            "largest_group_pct": 12.5,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 2,
+            "groups": 2,
+            "largest_group_rows": 1,
+            "largest_group_pct": 50.0,
+            "three_nonempty_partitions_necessary_condition": false
+          }
+        ]
+      },
+      {
+        "rule": "preserve_numbers",
+        "view": "expanded",
+        "rows": 452,
+        "groups": 449,
+        "distinct_exact_keys": 449,
+        "largest_group_rows": 2,
+        "largest_group_pct": 0.4425,
+        "singleton_groups": 446,
+        "groups_with_multiple_exact_keys": 0,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 37,
+        "reference_within_group_row_pairs": 175,
+        "variant_within_group_row_pairs": 3,
+        "exact_duplicate_row_pairs": 3,
+        "reference_pairs_separated": 172,
+        "reference_pairs_separated_pct": 98.2857,
+        "variant_pairs_between_distinct_exact_keys": 0,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 299,
+            "validation": 83,
+            "test": 70
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 24
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 17,
+            "groups": 17,
+            "largest_group_rows": 1,
+            "largest_group_pct": 5.8824,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 300,
+            "groups": 300,
+            "largest_group_rows": 1,
+            "largest_group_pct": 0.3333,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 125,
+            "groups": 122,
+            "largest_group_rows": 2,
+            "largest_group_pct": 1.6,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 8,
+            "groups": 8,
+            "largest_group_rows": 1,
+            "largest_group_pct": 12.5,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 2,
+            "groups": 2,
+            "largest_group_rows": 1,
+            "largest_group_pct": 50.0,
+            "three_nonempty_partitions_necessary_condition": false
+          }
+        ]
+      },
+      {
+        "rule": "preserve_digit_lengths",
+        "view": "all",
+        "rows": 10806,
+        "groups": 7739,
+        "distinct_exact_keys": 10781,
+        "largest_group_rows": 1130,
+        "largest_group_pct": 10.4572,
+        "singleton_groups": 7228,
+        "groups_with_multiple_exact_keys": 491,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 16,
+        "reference_groups_split_structurally": 262,
+        "reference_within_group_row_pairs": 2368203,
+        "variant_within_group_row_pairs": 890275,
+        "exact_duplicate_row_pairs": 26,
+        "reference_pairs_separated": 1477928,
+        "reference_pairs_separated_pct": 62.4072,
+        "variant_pairs_between_distinct_exact_keys": 890249,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 8105,
+            "validation": 1367,
+            "test": 1334
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 141
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 3904,
+            "groups": 1539,
+            "largest_group_rows": 1130,
+            "largest_group_pct": 28.9447,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 3695,
+            "groups": 3141,
+            "largest_group_rows": 13,
+            "largest_group_pct": 0.3518,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 2684,
+            "groups": 2558,
+            "largest_group_rows": 10,
+            "largest_group_pct": 0.3726,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 213,
+            "groups": 208,
+            "largest_group_rows": 3,
+            "largest_group_pct": 1.4085,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 310,
+            "groups": 309,
+            "largest_group_rows": 2,
+            "largest_group_pct": 0.6452,
+            "three_nonempty_partitions_necessary_condition": true
+          }
+        ]
+      },
+      {
+        "rule": "preserve_digit_lengths",
+        "view": "locked",
+        "rows": 441,
+        "groups": 382,
+        "distinct_exact_keys": 438,
+        "largest_group_rows": 8,
+        "largest_group_pct": 1.8141,
+        "singleton_groups": 350,
+        "groups_with_multiple_exact_keys": 29,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 19,
+        "reference_within_group_row_pairs": 172,
+        "variant_within_group_row_pairs": 119,
+        "exact_duplicate_row_pairs": 3,
+        "reference_pairs_separated": 53,
+        "reference_pairs_separated_pct": 30.814,
+        "variant_pairs_between_distinct_exact_keys": 116,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 314,
+            "validation": 57,
+            "test": 70
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 8
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 17,
+            "groups": 17,
+            "largest_group_rows": 1,
+            "largest_group_pct": 5.8824,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 295,
+            "groups": 240,
+            "largest_group_rows": 8,
+            "largest_group_pct": 2.7119,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 119,
+            "groups": 115,
+            "largest_group_rows": 2,
+            "largest_group_pct": 1.6807,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 8,
+            "groups": 8,
+            "largest_group_rows": 1,
+            "largest_group_pct": 12.5,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 2,
+            "groups": 2,
+            "largest_group_rows": 1,
+            "largest_group_pct": 50.0,
+            "three_nonempty_partitions_necessary_condition": false
+          }
+        ]
+      },
+      {
+        "rule": "preserve_digit_lengths",
+        "view": "expanded",
+        "rows": 452,
+        "groups": 393,
+        "distinct_exact_keys": 449,
+        "largest_group_rows": 8,
+        "largest_group_pct": 1.7699,
+        "singleton_groups": 361,
+        "groups_with_multiple_exact_keys": 29,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 20,
+        "reference_within_group_row_pairs": 175,
+        "variant_within_group_row_pairs": 119,
+        "exact_duplicate_row_pairs": 3,
+        "reference_pairs_separated": 56,
+        "reference_pairs_separated_pct": 32.0,
+        "variant_pairs_between_distinct_exact_keys": 116,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 322,
+            "validation": 57,
+            "test": 73
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 8
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 17,
+            "groups": 17,
+            "largest_group_rows": 1,
+            "largest_group_pct": 5.8824,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 300,
+            "groups": 245,
+            "largest_group_rows": 8,
+            "largest_group_pct": 2.6667,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 125,
+            "groups": 121,
+            "largest_group_rows": 2,
+            "largest_group_pct": 1.6,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 8,
+            "groups": 8,
+            "largest_group_rows": 1,
+            "largest_group_pct": 12.5,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 2,
+            "groups": 2,
+            "largest_group_rows": 1,
+            "largest_group_pct": 50.0,
+            "three_nonempty_partitions_necessary_condition": false
+          }
+        ]
+      },
+      {
+        "rule": "exact",
+        "view": "all",
+        "rows": 10806,
+        "groups": 10781,
+        "distinct_exact_keys": 10781,
+        "largest_group_rows": 3,
+        "largest_group_pct": 0.0278,
+        "singleton_groups": 10757,
+        "groups_with_multiple_exact_keys": 0,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 1,
+        "reference_groups_split_structurally": 565,
+        "reference_within_group_row_pairs": 2368203,
+        "variant_within_group_row_pairs": 26,
+        "exact_duplicate_row_pairs": 26,
+        "reference_pairs_separated": 2368177,
+        "reference_pairs_separated_pct": 99.9989,
+        "variant_pairs_between_distinct_exact_keys": 0,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 7542,
+            "validation": 1645,
+            "test": 1619
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 331
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 3904,
+            "groups": 3898,
+            "largest_group_rows": 3,
+            "largest_group_pct": 0.0768,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 3695,
+            "groups": 3692,
+            "largest_group_rows": 2,
+            "largest_group_pct": 0.0541,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 2684,
+            "groups": 2673,
+            "largest_group_rows": 2,
+            "largest_group_pct": 0.0745,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 213,
+            "groups": 210,
+            "largest_group_rows": 2,
+            "largest_group_pct": 0.939,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 310,
+            "groups": 309,
+            "largest_group_rows": 2,
+            "largest_group_pct": 0.6452,
+            "three_nonempty_partitions_necessary_condition": true
+          }
+        ]
+      },
+      {
+        "rule": "exact",
+        "view": "locked",
+        "rows": 441,
+        "groups": 438,
+        "distinct_exact_keys": 438,
+        "largest_group_rows": 2,
+        "largest_group_pct": 0.4535,
+        "singleton_groups": 435,
+        "groups_with_multiple_exact_keys": 0,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 36,
+        "reference_within_group_row_pairs": 172,
+        "variant_within_group_row_pairs": 3,
+        "exact_duplicate_row_pairs": 3,
+        "reference_pairs_separated": 169,
+        "reference_pairs_separated_pct": 98.2558,
+        "variant_pairs_between_distinct_exact_keys": 0,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 310,
+            "validation": 66,
+            "test": 65
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 21
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 17,
+            "groups": 17,
+            "largest_group_rows": 1,
+            "largest_group_pct": 5.8824,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 295,
+            "groups": 295,
+            "largest_group_rows": 1,
+            "largest_group_pct": 0.339,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 119,
+            "groups": 116,
+            "largest_group_rows": 2,
+            "largest_group_pct": 1.6807,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 8,
+            "groups": 8,
+            "largest_group_rows": 1,
+            "largest_group_pct": 12.5,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 2,
+            "groups": 2,
+            "largest_group_rows": 1,
+            "largest_group_pct": 50.0,
+            "three_nonempty_partitions_necessary_condition": false
+          }
+        ]
+      },
+      {
+        "rule": "exact",
+        "view": "expanded",
+        "rows": 452,
+        "groups": 449,
+        "distinct_exact_keys": 449,
+        "largest_group_rows": 2,
+        "largest_group_pct": 0.4425,
+        "singleton_groups": 446,
+        "groups_with_multiple_exact_keys": 0,
+        "groups_shared_across_sources": 0,
+        "groups_with_within_source_label_mixing": 0,
+        "reference_groups_split_structurally": 37,
+        "reference_within_group_row_pairs": 175,
+        "variant_within_group_row_pairs": 3,
+        "exact_duplicate_row_pairs": 3,
+        "reference_pairs_separated": 172,
+        "reference_pairs_separated_pct": 98.2857,
+        "variant_pairs_between_distinct_exact_keys": 0,
+        "hash_partition_sensitivity": {
+          "partition_rows": {
+            "train": 318,
+            "validation": 68,
+            "test": 66
+          },
+          "exact_groups_crossing": 0,
+          "variant_groups_crossing": 0,
+          "reference_groups_crossing": 21
+        },
+        "source_label_support": [
+          {
+            "dataset": "BTTC",
+            "source_label": "ham",
+            "rows": 17,
+            "groups": 17,
+            "largest_group_rows": 1,
+            "largest_group_pct": 5.8824,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "promo",
+            "rows": 300,
+            "groups": 300,
+            "largest_group_rows": 1,
+            "largest_group_pct": 0.3333,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "BTTC",
+            "source_label": "spam",
+            "rows": 125,
+            "groups": 122,
+            "largest_group_rows": 2,
+            "largest_group_pct": 1.6,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "ham",
+            "rows": 8,
+            "groups": 8,
+            "largest_group_rows": 1,
+            "largest_group_pct": 12.5,
+            "three_nonempty_partitions_necessary_condition": true
+          },
+          {
+            "dataset": "FSD",
+            "source_label": "scam",
+            "rows": 2,
+            "groups": 2,
+            "largest_group_rows": 1,
+            "largest_group_pct": 50.0,
+            "three_nonempty_partitions_necessary_condition": false
+          }
+        ]
+      }
+    ],
+    "interpretation": "Alternative rules refine Phase H; separation is not evidence of semantic independence."
+  }
+}

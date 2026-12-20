@@ -1,0 +1,7 @@
+﻿gate,status
+All seven source profiles and 21 pairs reconcile,PASS_RESEARCHER_REPORTED
+Exact and coarse union bounds resolved,PASS_RESEARCHER_REPORTED
+Multiplicity and inclusion-exclusion arithmetic,PASS_ASSISTANT_ARITHMETIC_CHECK
+Independent semantic labels and time-matched controls,PENDING
+Actual sampling training performance public release,NOT_PERFORMED_OR_AUTHORIZED
+Provisional role crosswalk and aggregate audit code,TECHNICAL_IMPLEMENTATION_SYNTHETIC_TESTS_PASS_ACTUAL_RUN_PENDING

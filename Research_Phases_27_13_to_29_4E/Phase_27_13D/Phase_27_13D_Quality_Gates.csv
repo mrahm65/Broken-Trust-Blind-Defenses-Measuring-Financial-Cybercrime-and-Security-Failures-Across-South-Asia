@@ -1,0 +1,12 @@
+﻿gate_id,gate,status,evidence_or_blocker
+D01,Local extraction parsed,PASS,Six README records; five unique reported hashes; original extraction 44991 bytes
+D02,External source identification,PASS_WITH_LIMITATIONS,"Public records located for all six, but Dismislab only publisher level; not archive-byte identity"
+D03,Organic vs derivative classification,PASS_WITH_LIMITATIONS,Source-level claims established; item-level lineage not established
+D04,Local-public byte identity,PENDING,"Compare exact published release member bytes, commit/revision, and archive identity"
+D05,BengaliSMS/Bangalabarta rights lineage,BLOCKED,MIT declaration does not settle rights to upstream content; releases carry differing license declarations
+D06,MFS candidate semantics,PENDING,Keyword candidates independently reviewed for actual financial-service relevance and fraud status
+D07,Masking/privacy/ethics,PENDING,Source claims not independently checked; confirm applicable institutional approval and data-use conditions
+D08,Family and temporal grouping,PENDING,"Rebuild groups from exact and near-duplicate relations, translations, sources; unknown dates not manufactured"
+D09,Independent gold label evidence,BLOCKED,0 new independent labels or adjudications
+D10,H01 URL-domain trial,BLOCKED,Message sources do not supply verified historical URL observation timestamps or matched benign domains
+D11,Detection metrics or public release,BLOCKED,No accuracy/pre-harm claims; no publication authorization

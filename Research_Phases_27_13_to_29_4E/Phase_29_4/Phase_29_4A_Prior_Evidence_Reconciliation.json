@@ -1,0 +1,69 @@
+{
+  "phase": "D8.2D.29.4A",
+  "classification": "RESTRICTED_INTERNAL_AGGREGATE",
+  "status": "PRIOR_METADATA_RECONCILED_LOCAL_ORIGINALS_NOT_YET_RECHECKED",
+  "prior_27_12_package": {
+    "zip_sha256": "21564f8f76ce28d25abe2e855fcda210d5c54045d09200020d33c13f2c64a6bc",
+    "zip_matches_phase_27_13_record": true,
+    "crc_pass": true,
+    "manifest_entries_verified": 27,
+    "members": 28
+  },
+  "reported_27_12_documentary_checkpoint": {
+    "publisher_html_archives_previously_reported_hash_matched": 20,
+    "total_expected_publisher_html_bytes": 6306754,
+    "publisher_html_bytes_in_prior_zip": 0,
+    "paragraph_anchor_checks_reported_pass": 18,
+    "source_reported_host_candidates": 18,
+    "distinct_candidate_case_ids": 6,
+    "distinct_anchor_publisher_archives": 6,
+    "candidate_scope_counts": {
+      "BENIGN_CANDIDATE_PENDING_AUTH": 4,
+      "GROUP_ONLY": 2,
+      "IN_SCOPE_CANDIDATE": 3,
+      "OUT_OF_SCOPE": 1,
+      "OUT_OF_SCOPE_H01": 4,
+      "SCOPE_REVIEW": 4
+    },
+    "candidate_evidence_tier_counts": {
+      "OFFICIAL_BRAND_REFERENCE_NOT_HISTORICAL_GOLD": 4,
+      "PUBLISHER_REPORTED_ONLY": 11,
+      "REFERENCE_ONLY": 2,
+      "SECONDARY_INSTITUTIONAL_DENIAL_CORROBORATION": 1
+    },
+    "external_reference_pointers": 10,
+    "external_reference_bytes_archived_count": 0,
+    "historical_asof_candidate_snapshots": 0,
+    "provider_bytes_obtained": 0,
+    "candidate_provider_verified_records": 0,
+    "official_reference_control_candidates": 4,
+    "historical_control_snapshots_attached": 0,
+    "independently_verified_gold_benign_controls": 0,
+    "human_adjudications_completed": 0,
+    "independent_gold_labels": 0
+  },
+  "reported_27_13_prospective_checkpoint": {
+    "actual_provider_snapshots": 0,
+    "actual_provider_bytes": 0,
+    "independently_verified_matched_controls": 0
+  },
+  "reported_29_3_local_verification": {
+    "manifest_entries_match": 18,
+    "synthetic_tests_passed": 57,
+    "aggregate_equals_delivered": true
+  },
+  "phase_28_4e": {
+    "pilot_approved": false,
+    "independent_review_scope_confirmed": false,
+    "prior_calibration_overlap_resolved": false
+  },
+  "original_source_files_rehashed_this_turn": 0,
+  "original_scam_artifact_availability": "NOT_ESTABLISHED_IN_REVIEWED_RECORDS",
+  "actor_access_and_decision_timing": "NOT_ESTABLISHED_IN_REVIEWED_RECORDS",
+  "actual_episode_records_processed": 0,
+  "samples_drawn": false,
+  "new_gold_labels": 0,
+  "model_training": false,
+  "metrics": 0,
+  "release_authorized": false
+}

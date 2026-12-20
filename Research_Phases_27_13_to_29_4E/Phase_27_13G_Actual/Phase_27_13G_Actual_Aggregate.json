@@ -1,0 +1,674 @@
+{
+  "phase": "D8.2D.27.13G",
+  "classification": "RESTRICTED_INTERNAL",
+  "input_checks": {
+    "FSD": {
+      "status": "LOCAL_PHASE_27_13C_COUNTS_MATCH",
+      "canonical_csv_sha256": "58ec802e4de8768643e3be0badbaedb3ae5017a273e8f3898e72f6a29cbc96ad",
+      "total_rows": 523,
+      "nonblank_rows": 523
+    },
+    "BTTC": {
+      "status": "LOCAL_PHASE_27_13C_COUNTS_MATCH",
+      "canonical_csv_sha256": "87367f60706f3179ab49a10eb4904b53bcbd7ecf9695e5549862fe307a43ab79",
+      "total_rows": 10283,
+      "nonblank_rows": 10283
+    }
+  },
+  "seed": "D8.2D.27.13G-v1",
+  "status": "AGGREGATE_AUDIT_COMPLETE",
+  "human_review_deferred": true,
+  "gold_labels": 0,
+  "detection_metrics": 0,
+  "model_training": false,
+  "release_authorized": false,
+  "selection_sensitivity": {
+    "locked": {
+      "rows": 441,
+      "exact_groups": 438,
+      "coarse_groups": 361,
+      "cross_source_exact_groups": 0,
+      "within_source_conflicting_exact_groups": 0,
+      "coarse_groups_also_in_other_sources": 0
+    },
+    "expanded": {
+      "rows": 452,
+      "exact_groups": 449,
+      "coarse_groups": 370,
+      "cross_source_exact_groups": 0,
+      "within_source_conflicting_exact_groups": 0,
+      "coarse_groups_also_in_other_sources": 0
+    },
+    "expanded_only": {
+      "rows": 11,
+      "exact_groups": 11,
+      "coarse_groups": 9,
+      "cross_source_exact_groups": 0,
+      "within_source_conflicting_exact_groups": 0,
+      "coarse_groups_also_in_other_sources": 0
+    },
+    "coarse_groups_shared_locked_and_expanded_only": 0,
+    "expanded_only_exact_overlap_with_locked": 0
+  },
+  "selection_strata": [
+    {
+      "dimension": "annotation_process",
+      "stratum": "BTTC.annotator-reviewed",
+      "rows": 9287,
+      "locked_rows": 381,
+      "expanded_rows": 390,
+      "expanded_only_rows": 9,
+      "locked_rate_pct": 4.1025,
+      "expanded_rate_pct": 4.1994
+    },
+    {
+      "dimension": "annotation_process",
+      "stratum": "BTTC.manual",
+      "rows": 996,
+      "locked_rows": 50,
+      "expanded_rows": 52,
+      "expanded_only_rows": 2,
+      "locked_rate_pct": 5.0201,
+      "expanded_rate_pct": 5.2209
+    },
+    {
+      "dimension": "annotation_process",
+      "stratum": "FSD.ABSENT",
+      "rows": 523,
+      "locked_rows": 10,
+      "expanded_rows": 10,
+      "expanded_only_rows": 0,
+      "locked_rate_pct": 1.912,
+      "expanded_rate_pct": 1.912
+    },
+    {
+      "dimension": "channel",
+      "stratum": "BTTC.sms",
+      "rows": 7684,
+      "locked_rows": 320,
+      "expanded_rows": 325,
+      "expanded_only_rows": 5,
+      "locked_rate_pct": 4.1645,
+      "expanded_rate_pct": 4.2296
+    },
+    {
+      "dimension": "channel",
+      "stratum": "BTTC.telegram",
+      "rows": 2599,
+      "locked_rows": 111,
+      "expanded_rows": 117,
+      "expanded_only_rows": 6,
+      "locked_rate_pct": 4.2709,
+      "expanded_rate_pct": 4.5017
+    },
+    {
+      "dimension": "channel",
+      "stratum": "FSD.ABSENT",
+      "rows": 523,
+      "locked_rows": 10,
+      "expanded_rows": 10,
+      "expanded_only_rows": 0,
+      "locked_rate_pct": 1.912,
+      "expanded_rate_pct": 1.912
+    },
+    {
+      "dimension": "dataset",
+      "stratum": "BTTC",
+      "rows": 10283,
+      "locked_rows": 431,
+      "expanded_rows": 442,
+      "expanded_only_rows": 11,
+      "locked_rate_pct": 4.1914,
+      "expanded_rate_pct": 4.2984
+    },
+    {
+      "dimension": "dataset",
+      "stratum": "FSD",
+      "rows": 523,
+      "locked_rows": 10,
+      "expanded_rows": 10,
+      "expanded_only_rows": 0,
+      "locked_rate_pct": 1.912,
+      "expanded_rate_pct": 1.912
+    },
+    {
+      "dimension": "source_label",
+      "stratum": "BTTC.ham",
+      "rows": 3904,
+      "locked_rows": 17,
+      "expanded_rows": 17,
+      "expanded_only_rows": 0,
+      "locked_rate_pct": 0.4355,
+      "expanded_rate_pct": 0.4355
+    },
+    {
+      "dimension": "source_label",
+      "stratum": "BTTC.promo",
+      "rows": 3695,
+      "locked_rows": 295,
+      "expanded_rows": 300,
+      "expanded_only_rows": 5,
+      "locked_rate_pct": 7.9838,
+      "expanded_rate_pct": 8.1191
+    },
+    {
+      "dimension": "source_label",
+      "stratum": "BTTC.spam",
+      "rows": 2684,
+      "locked_rows": 119,
+      "expanded_rows": 125,
+      "expanded_only_rows": 6,
+      "locked_rate_pct": 4.4337,
+      "expanded_rate_pct": 4.6572
+    },
+    {
+      "dimension": "source_label",
+      "stratum": "FSD.ham",
+      "rows": 213,
+      "locked_rows": 8,
+      "expanded_rows": 8,
+      "expanded_only_rows": 0,
+      "locked_rate_pct": 3.7559,
+      "expanded_rate_pct": 3.7559
+    },
+    {
+      "dimension": "source_label",
+      "stratum": "FSD.scam",
+      "rows": 310,
+      "locked_rows": 2,
+      "expanded_rows": 2,
+      "expanded_only_rows": 0,
+      "locked_rate_pct": 0.6452,
+      "expanded_rate_pct": 0.6452
+    }
+  ],
+  "brand_incidences": [
+    {
+      "dataset": "BTTC",
+      "brand": "Nagad",
+      "locked_rows": 251,
+      "expanded_rows": 251,
+      "added_brand_incidence": 0
+    },
+    {
+      "dataset": "BTTC",
+      "brand": "Rocket",
+      "locked_rows": 27,
+      "expanded_rows": 27,
+      "added_brand_incidence": 0
+    },
+    {
+      "dataset": "BTTC",
+      "brand": "Upay",
+      "locked_rows": 0,
+      "expanded_rows": 20,
+      "added_brand_incidence": 20
+    },
+    {
+      "dataset": "BTTC",
+      "brand": "bKash",
+      "locked_rows": 386,
+      "expanded_rows": 386,
+      "added_brand_incidence": 0
+    },
+    {
+      "dataset": "FSD",
+      "brand": "Nagad",
+      "locked_rows": 3,
+      "expanded_rows": 3,
+      "added_brand_incidence": 0
+    },
+    {
+      "dataset": "FSD",
+      "brand": "Rocket",
+      "locked_rows": 2,
+      "expanded_rows": 2,
+      "added_brand_incidence": 0
+    },
+    {
+      "dataset": "FSD",
+      "brand": "bKash",
+      "locked_rows": 5,
+      "expanded_rows": 5,
+      "added_brand_incidence": 0
+    }
+  ],
+  "partition_simulations": [
+    {
+      "strategy": "row_random",
+      "target_ratio": "70/15/15 hash buckets; realized proportions vary",
+      "full_nonblank_rows": 10806,
+      "full_exact_groups": 10781,
+      "full_coarse_groups": 7326,
+      "full_exact_groups_crossing_partitions": 11,
+      "full_coarse_groups_crossing_partitions": 306,
+      "candidate_crossings": {
+        "locked": {
+          "exact_groups": 438,
+          "coarse_groups": 361,
+          "exact_crossing": 2,
+          "coarse_crossing": 25
+        },
+        "expanded": {
+          "exact_groups": 449,
+          "coarse_groups": 370,
+          "exact_crossing": 2,
+          "coarse_crossing": 26
+        }
+      },
+      "source_label_partition_counts": [
+        {
+          "dataset": "BTTC",
+          "source_label": "ham",
+          "partition": "test",
+          "rows": 550,
+          "locked_candidate_rows": 3,
+          "expanded_candidate_rows": 3
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "ham",
+          "partition": "train",
+          "rows": 2778,
+          "locked_candidate_rows": 10,
+          "expanded_candidate_rows": 10
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "ham",
+          "partition": "validation",
+          "rows": 576,
+          "locked_candidate_rows": 4,
+          "expanded_candidate_rows": 4
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "promo",
+          "partition": "test",
+          "rows": 536,
+          "locked_candidate_rows": 48,
+          "expanded_candidate_rows": 49
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "promo",
+          "partition": "train",
+          "rows": 2587,
+          "locked_candidate_rows": 206,
+          "expanded_candidate_rows": 210
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "promo",
+          "partition": "validation",
+          "rows": 572,
+          "locked_candidate_rows": 41,
+          "expanded_candidate_rows": 41
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "spam",
+          "partition": "test",
+          "rows": 405,
+          "locked_candidate_rows": 16,
+          "expanded_candidate_rows": 16
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "spam",
+          "partition": "train",
+          "rows": 1896,
+          "locked_candidate_rows": 77,
+          "expanded_candidate_rows": 82
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "spam",
+          "partition": "validation",
+          "rows": 383,
+          "locked_candidate_rows": 26,
+          "expanded_candidate_rows": 27
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "ham",
+          "partition": "test",
+          "rows": 27,
+          "locked_candidate_rows": 0,
+          "expanded_candidate_rows": 0
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "ham",
+          "partition": "train",
+          "rows": 146,
+          "locked_candidate_rows": 7,
+          "expanded_candidate_rows": 7
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "ham",
+          "partition": "validation",
+          "rows": 40,
+          "locked_candidate_rows": 1,
+          "expanded_candidate_rows": 1
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "scam",
+          "partition": "test",
+          "rows": 44,
+          "locked_candidate_rows": 1,
+          "expanded_candidate_rows": 1
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "scam",
+          "partition": "train",
+          "rows": 220,
+          "locked_candidate_rows": 1,
+          "expanded_candidate_rows": 1
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "scam",
+          "partition": "validation",
+          "rows": 46,
+          "locked_candidate_rows": 0,
+          "expanded_candidate_rows": 0
+        }
+      ]
+    },
+    {
+      "strategy": "exact_group",
+      "target_ratio": "70/15/15 hash buckets; realized proportions vary",
+      "full_nonblank_rows": 10806,
+      "full_exact_groups": 10781,
+      "full_coarse_groups": 7326,
+      "full_exact_groups_crossing_partitions": 0,
+      "full_coarse_groups_crossing_partitions": 336,
+      "candidate_crossings": {
+        "locked": {
+          "exact_groups": 438,
+          "coarse_groups": 361,
+          "exact_crossing": 0,
+          "coarse_crossing": 27
+        },
+        "expanded": {
+          "exact_groups": 449,
+          "coarse_groups": 370,
+          "exact_crossing": 0,
+          "coarse_crossing": 28
+        }
+      },
+      "source_label_partition_counts": [
+        {
+          "dataset": "BTTC",
+          "source_label": "ham",
+          "partition": "test",
+          "rows": 604,
+          "locked_candidate_rows": 2,
+          "expanded_candidate_rows": 2
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "ham",
+          "partition": "train",
+          "rows": 2703,
+          "locked_candidate_rows": 13,
+          "expanded_candidate_rows": 13
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "ham",
+          "partition": "validation",
+          "rows": 597,
+          "locked_candidate_rows": 2,
+          "expanded_candidate_rows": 2
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "promo",
+          "partition": "test",
+          "rows": 569,
+          "locked_candidate_rows": 44,
+          "expanded_candidate_rows": 44
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "promo",
+          "partition": "train",
+          "rows": 2565,
+          "locked_candidate_rows": 203,
+          "expanded_candidate_rows": 207
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "promo",
+          "partition": "validation",
+          "rows": 561,
+          "locked_candidate_rows": 48,
+          "expanded_candidate_rows": 49
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "spam",
+          "partition": "test",
+          "rows": 381,
+          "locked_candidate_rows": 17,
+          "expanded_candidate_rows": 17
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "spam",
+          "partition": "train",
+          "rows": 1876,
+          "locked_candidate_rows": 80,
+          "expanded_candidate_rows": 85
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "spam",
+          "partition": "validation",
+          "rows": 427,
+          "locked_candidate_rows": 22,
+          "expanded_candidate_rows": 23
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "ham",
+          "partition": "test",
+          "rows": 35,
+          "locked_candidate_rows": 2,
+          "expanded_candidate_rows": 2
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "ham",
+          "partition": "train",
+          "rows": 141,
+          "locked_candidate_rows": 5,
+          "expanded_candidate_rows": 5
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "ham",
+          "partition": "validation",
+          "rows": 37,
+          "locked_candidate_rows": 1,
+          "expanded_candidate_rows": 1
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "scam",
+          "partition": "test",
+          "rows": 57,
+          "locked_candidate_rows": 0,
+          "expanded_candidate_rows": 0
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "scam",
+          "partition": "train",
+          "rows": 207,
+          "locked_candidate_rows": 2,
+          "expanded_candidate_rows": 2
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "scam",
+          "partition": "validation",
+          "rows": 46,
+          "locked_candidate_rows": 0,
+          "expanded_candidate_rows": 0
+        }
+      ]
+    },
+    {
+      "strategy": "coarse_group",
+      "target_ratio": "70/15/15 hash buckets; realized proportions vary",
+      "full_nonblank_rows": 10806,
+      "full_exact_groups": 10781,
+      "full_coarse_groups": 7326,
+      "full_exact_groups_crossing_partitions": 0,
+      "full_coarse_groups_crossing_partitions": 0,
+      "candidate_crossings": {
+        "locked": {
+          "exact_groups": 438,
+          "coarse_groups": 361,
+          "exact_crossing": 0,
+          "coarse_crossing": 0
+        },
+        "expanded": {
+          "exact_groups": 449,
+          "coarse_groups": 370,
+          "exact_crossing": 0,
+          "coarse_crossing": 0
+        }
+      },
+      "source_label_partition_counts": [
+        {
+          "dataset": "BTTC",
+          "source_label": "ham",
+          "partition": "test",
+          "rows": 225,
+          "locked_candidate_rows": 1,
+          "expanded_candidate_rows": 1
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "ham",
+          "partition": "train",
+          "rows": 1256,
+          "locked_candidate_rows": 13,
+          "expanded_candidate_rows": 13
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "ham",
+          "partition": "validation",
+          "rows": 2423,
+          "locked_candidate_rows": 3,
+          "expanded_candidate_rows": 3
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "promo",
+          "partition": "test",
+          "rows": 563,
+          "locked_candidate_rows": 51,
+          "expanded_candidate_rows": 52
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "promo",
+          "partition": "train",
+          "rows": 2574,
+          "locked_candidate_rows": 204,
+          "expanded_candidate_rows": 208
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "promo",
+          "partition": "validation",
+          "rows": 558,
+          "locked_candidate_rows": 40,
+          "expanded_candidate_rows": 40
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "spam",
+          "partition": "test",
+          "rows": 406,
+          "locked_candidate_rows": 19,
+          "expanded_candidate_rows": 21
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "spam",
+          "partition": "train",
+          "rows": 1891,
+          "locked_candidate_rows": 88,
+          "expanded_candidate_rows": 92
+        },
+        {
+          "dataset": "BTTC",
+          "source_label": "spam",
+          "partition": "validation",
+          "rows": 387,
+          "locked_candidate_rows": 12,
+          "expanded_candidate_rows": 12
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "ham",
+          "partition": "test",
+          "rows": 40,
+          "locked_candidate_rows": 1,
+          "expanded_candidate_rows": 1
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "ham",
+          "partition": "train",
+          "rows": 141,
+          "locked_candidate_rows": 5,
+          "expanded_candidate_rows": 5
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "ham",
+          "partition": "validation",
+          "rows": 32,
+          "locked_candidate_rows": 2,
+          "expanded_candidate_rows": 2
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "scam",
+          "partition": "test",
+          "rows": 55,
+          "locked_candidate_rows": 1,
+          "expanded_candidate_rows": 1
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "scam",
+          "partition": "train",
+          "rows": 212,
+          "locked_candidate_rows": 1,
+          "expanded_candidate_rows": 1
+        },
+        {
+          "dataset": "FSD",
+          "source_label": "scam",
+          "partition": "validation",
+          "rows": 43,
+          "locked_candidate_rows": 0,
+          "expanded_candidate_rows": 0
+        }
+      ]
+    }
+  ],
+  "caveat": "Synthetic hash partitions of existing source data for leakage feasibility, not a frozen benchmark or temporal split. Keyword estimates are not truth labels."
+}

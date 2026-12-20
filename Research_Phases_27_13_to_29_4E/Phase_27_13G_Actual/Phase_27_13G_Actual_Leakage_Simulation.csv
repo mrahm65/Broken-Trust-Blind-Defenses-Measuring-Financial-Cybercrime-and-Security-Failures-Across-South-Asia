@@ -1,0 +1,4 @@
+﻿strategy,total_rows,full_exact_crossing,full_coarse_crossing,locked_exact_crossing,locked_coarse_crossing,expanded_exact_crossing,expanded_coarse_crossing
+row_random,10806,11,306,2,25,2,26
+exact_group,10806,0,336,0,27,0,28
+coarse_group,10806,0,0,0,0,0,0

@@ -1,0 +1,53 @@
+test_byte_budget (test_audit_south_asia_datasets.Tests.test_byte_budget) ... ok
+test_catalog (test_audit_south_asia_datasets.Tests.test_catalog) ... ok
+test_corrupt_member_crc (test_audit_south_asia_datasets.Tests.test_corrupt_member_crc) ... ok
+test_csv_message (test_audit_south_asia_datasets.Tests.test_csv_message) ... ok
+test_duplicate_header (test_audit_south_asia_datasets.Tests.test_duplicate_header) ... ok
+test_duplicate_json_key (test_audit_south_asia_datasets.Tests.test_duplicate_json_key) ... ok
+test_duplicate_member_name_case (test_audit_south_asia_datasets.Tests.test_duplicate_member_name_case) ... ok
+test_empty_zip (test_audit_south_asia_datasets.Tests.test_empty_zip) ... ok
+test_encoding_rejected (test_audit_south_asia_datasets.Tests.test_encoding_rejected) ... ok
+test_file_duplicate_counts (test_audit_south_asia_datasets.Tests.test_file_duplicate_counts) ... ok
+test_inconsistent_json (test_audit_south_asia_datasets.Tests.test_inconsistent_json) ... ok
+test_invalid_zip (test_audit_south_asia_datasets.Tests.test_invalid_zip) ... ok
+test_json_and_jsonl (test_audit_south_asia_datasets.Tests.test_json_and_jsonl) ... ok
+test_malformed_rows (test_audit_south_asia_datasets.Tests.test_malformed_rows) ... ok
+test_missing_archive (test_audit_south_asia_datasets.Tests.test_missing_archive) ... ok
+test_missing_partial_pipeline (test_audit_south_asia_datasets.Tests.test_missing_partial_pipeline) ... ok
+test_multiline_csv (test_audit_south_asia_datasets.Tests.test_multiline_csv) ... ok
+test_multiple_labels_ambiguous (test_audit_south_asia_datasets.Tests.test_multiple_labels_ambiguous) ... ok
+test_nested_depth_limit (test_audit_south_asia_datasets.Tests.test_nested_depth_limit) ... ok
+test_nested_zip (test_audit_south_asia_datasets.Tests.test_nested_zip) ... ok
+test_no_overwrite (test_audit_south_asia_datasets.Tests.test_no_overwrite) ... ok
+test_no_sensitive_public_content (test_audit_south_asia_datasets.Tests.test_no_sensitive_public_content) ... ok
+test_numeric_labels_not_mapped (test_audit_south_asia_datasets.Tests.test_numeric_labels_not_mapped) ... ok
+test_output_protected (test_audit_south_asia_datasets.Tests.test_output_protected) ... ok
+test_path_traversal (test_audit_south_asia_datasets.Tests.test_path_traversal) ... ok
+test_profile_limit (test_audit_south_asia_datasets.Tests.test_profile_limit) ... ok
+test_survey_not_scam (test_audit_south_asia_datasets.Tests.test_survey_not_scam) ... ok
+test_symlink (test_audit_south_asia_datasets.Tests.test_symlink) ... ok
+test_tsv_utf16 (test_audit_south_asia_datasets.Tests.test_tsv_utf16) ... ok
+test_unknown_label_not_echoed (test_audit_south_asia_datasets.Tests.test_unknown_label_not_echoed) ... ok
+test_unparsed_formats (test_audit_south_asia_datasets.Tests.test_unparsed_formats) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.041s
+
+OK
+STATUS: LOCAL_INVENTORY_COMPLETE
+India | ARCHIVE_INSPECTED | members: 2 | schemas: {"MESSAGE_WITH_LABEL_FIELD": 2} | documentation hints: 0
+Pakistan | ARCHIVE_INSPECTED | members: 1 | schemas: {"MESSAGE_WITH_LABEL_FIELD": 1} | documentation hints: 0
+Exact file overlap (nonzero pairs): [{"country_a": "India", "country_b": "Pakistan", "distinct_verified_members_a": 1, "distinct_verified_members_b": 1, "shared_exact_member_byte_digests": 1, "coverage": "COMPLETE_WITHIN_ARCHIVE_AUDIT_SCOPE", "comparison_scope": "READ_VERIFIED_NON_ARCHIVE_MEMBERS_ONLY"}]
+Experiment-ready countries: 0 (evidence/rights review still required)
+Share only the aggregate summary after reviewing it; private inventory stays local.
+STATUS: LOCAL_INVENTORY_WITH_BLOCKERS
+India | ARCHIVE_INSPECTED | members: 1 | schemas: {"MESSAGE_WITH_LABEL_FIELD": 1} | documentation hints: 0
+Nepal | ARCHIVE_MISSING | members: 0 | schemas: {} | documentation hints: 0
+Exact file overlap (nonzero pairs): []
+Experiment-ready countries: 0 (evidence/rights review still required)
+Share only the aggregate summary after reviewing it; private inventory stays local.
+STATUS: LOCAL_INVENTORY_COMPLETE
+India | ARCHIVE_INSPECTED | members: 1 | schemas: {"MESSAGE_WITH_LABEL_FIELD": 1} | documentation hints: 0
+Exact file overlap (nonzero pairs): []
+Experiment-ready countries: 0 (evidence/rights review still required)
+Share only the aggregate summary after reviewing it; private inventory stays local.

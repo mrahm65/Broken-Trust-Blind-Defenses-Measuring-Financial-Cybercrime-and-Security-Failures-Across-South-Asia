@@ -1,0 +1,4 @@
+﻿strategy,objective,exact_crossings,coarse_crossings,relative_objective_reduction_vs_baseline_pct
+baseline_hash,0.0596545282,0,0,0.0
+greedy,0.0141819099,0,0,76.2266
+local_refinement,0.0140551525,0,0,76.439085

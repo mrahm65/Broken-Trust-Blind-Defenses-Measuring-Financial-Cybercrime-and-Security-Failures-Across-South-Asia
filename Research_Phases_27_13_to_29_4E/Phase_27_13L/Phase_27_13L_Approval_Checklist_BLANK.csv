@@ -1,0 +1,9 @@
+gate,required_evidence,status,local_record_reference,approved_by_role,date_utc
+L1,"PI/researcher approves version-frozen 119 primary-group plus five diagnostic-item pilot budget and feasibility purpose",PENDING,,,
+L2,"Exact source versions and applicable data-use/attribution conditions verified for local annotation scope",PENDING,,,
+L3,"Institutional determination or approval applicable to this secondary-data and independent-review activity documented if required",PENDING,,,
+L4,"Privacy minimization, storage encryption/access, retention and deletion plan approved",PENDING,,,
+L5,"Two independent qualified reviewers and a separate adjudication role available with authorized access",PENDING,,,
+L6,"Labelbook and non-overlapping calibration plan approved before reviewing actual sample",PENDING,,,
+L7,"Sampling algorithm/version, seed-generation and custody/provenance plan authorized; no draw yet",PENDING,,,
+L8,"Investigator explicit authorization for controlled local sampling and private reviewer assignment after prerequisites",PENDING,,,

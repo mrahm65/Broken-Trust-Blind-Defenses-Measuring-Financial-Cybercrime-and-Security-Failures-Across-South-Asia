@@ -1,0 +1,34 @@
+test_aggregate_no_paths_ids_or_content (test_inventory_publisher_archives.Tests.test_aggregate_no_paths_ids_or_content) ... ok
+test_candidate_cap (test_inventory_publisher_archives.Tests.test_candidate_cap) ... ok
+test_case_insensitive_name (test_inventory_publisher_archives.Tests.test_case_insensitive_name) ... ok
+test_conflicting_copies (test_inventory_publisher_archives.Tests.test_conflicting_copies) ... ok
+test_corrupt_zip (test_inventory_publisher_archives.Tests.test_corrupt_zip) ... ok
+test_depth_cap (test_inventory_publisher_archives.Tests.test_depth_cap) ... ok
+test_duplicate_matching_copies_count_unique_docs (test_inventory_publisher_archives.Tests.test_duplicate_matching_copies_count_unique_docs) ... ok
+test_duplicate_zip_member_paths (test_inventory_publisher_archives.Tests.test_duplicate_zip_member_paths) ... ok
+test_empty_scope_rejected (test_inventory_publisher_archives.Tests.test_empty_scope_rejected) ... ok
+test_entry_cap (test_inventory_publisher_archives.Tests.test_entry_cap) ... ok
+test_exact (test_inventory_publisher_archives.Tests.test_exact) ... ok
+test_frozen_reference (test_inventory_publisher_archives.Tests.test_frozen_reference) ... ok
+test_git_output_blocked (test_inventory_publisher_archives.Tests.test_git_output_blocked) ... ok
+test_git_skipped (test_inventory_publisher_archives.Tests.test_git_skipped) ... ok
+test_missing_root (test_inventory_publisher_archives.Tests.test_missing_root) ... ok
+test_nested_zip_not_read (test_inventory_publisher_archives.Tests.test_nested_zip_not_read) ... ok
+test_new_output (test_inventory_publisher_archives.Tests.test_new_output) ... ok
+test_non_overwrite (test_inventory_publisher_archives.Tests.test_non_overwrite) ... ok
+test_overlapping_roots (test_inventory_publisher_archives.Tests.test_overlapping_roots) ... ok
+test_reference_reject_duplicate (test_inventory_publisher_archives.Tests.test_reference_reject_duplicate) ... ok
+test_reference_reject_hash (test_inventory_publisher_archives.Tests.test_reference_reject_hash) ... ok
+test_root_git_blocked (test_inventory_publisher_archives.Tests.test_root_git_blocked) ... ok
+test_same_length_mismatch (test_inventory_publisher_archives.Tests.test_same_length_mismatch) ... ok
+test_size_mismatch (test_inventory_publisher_archives.Tests.test_size_mismatch) ... ok
+test_symlink_candidate_blocked (test_inventory_publisher_archives.Tests.test_symlink_candidate_blocked) ... ok
+test_wrong_basename_not_opened (test_inventory_publisher_archives.Tests.test_wrong_basename_not_opened) ... ok
+test_zip_deduplicated (test_inventory_publisher_archives.Tests.test_zip_deduplicated) ... ok
+test_zip_only (test_inventory_publisher_archives.Tests.test_zip_only) ... ok
+test_zip_traversal_member_blocked (test_inventory_publisher_archives.Tests.test_zip_traversal_member_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.015s
+
+OK

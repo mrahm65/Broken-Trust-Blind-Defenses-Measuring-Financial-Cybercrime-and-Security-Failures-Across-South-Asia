@@ -1,0 +1,9 @@
+﻿gate,status,evidence
+Hash matched,PASS_REPORTED,7/7
+Schema screen,PASS_REPORTED,7/7 candidate mappings
+Bangladesh row profiles,PASS_REPORTED,2/2 sources; 10806 rows
+Authorized corpus pairs,COMPLETE_SUBSET,1/21 pair; within Bangladesh only
+Exact and typed coarse cross-source overlap,ZERO_FOR_OBSERVED_PAIR,Empty nonzero list from delivered auditor; no other pair analyzed
+India/Pakistan,NOT_RUN,Five sources not authorized in this run
+Independent labels,PENDING,Source labels only
+Public release,NOT_AUTHORIZED,No raw or structured individual evidence in supplement

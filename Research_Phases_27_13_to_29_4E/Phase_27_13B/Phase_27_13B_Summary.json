@@ -1,0 +1,12 @@
+{
+  "phase": "D8.2D.27.13B",
+  "evidence_basis": "Actual user-executed local command aggregate output; assistant analysis of reported results",
+  "archives_integrity_pass_reported": 6,
+  "archive_hashes_matching_previous_catalog": 6,
+  "message_corpora_audited": 5,
+  "dismislab_message_overlap_evaluated": false,
+  "bangalabarta_fingerprint_union_overlap_with_bengalism": 1205,
+  "gold_labels_new": 0,
+  "detection_metrics_new": 0,
+  "public_release_authorized": false
+}

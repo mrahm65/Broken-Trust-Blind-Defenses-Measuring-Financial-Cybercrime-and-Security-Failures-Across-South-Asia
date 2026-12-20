@@ -1,0 +1,13 @@
+gate,desired_evidence,successful_state_if_documented,current_state
+E01,Publisher article bytes match frozen prior register,EXACT_COPY_PRESERVED_ONLY,LOCAL_SCAN_PENDING
+E02,Original payment or scam artifact independently established,ORIGINAL_ARTIFACT_VERIFIED,NOT_ESTABLISHED_IN_PRIOR_RECORDS
+E03,Original artifact linked to episode with provenance and integrity,ARTIFACT_EPISODE_MATCH_VERIFIED,NOT_ESTABLISHED
+E04,Endpoint and event-time interval documented,ENDPOINT_TIMING_VERIFIED,NOT_ESTABLISHED
+E05,First or predecision availability independently documented,HISTORICAL_AVAILABILITY_VERIFIED,NOT_ESTABLISHED
+E06,Actor and legitimate time-specific access documented,ACTOR_ACCESS_VERIFIED,NOT_ESTABLISHED
+E07,Negative observation scope explicitly covered,SCOPED_ABSENCE_VERIFIED,NOT_ESTABLISHED
+E08,Independent reference outcome verified,OUTCOME_VERIFIED,NOT_ESTABLISHED
+E09,Legitimate matched workflow verified,MATCHED_CONTROL_VERIFIED,NOT_ESTABLISHED
+E10,Actual annotation scope and reviewer capacity confirmed,OPERATIONAL_REVIEW_AUTHORIZED,PENDING
+E11,Prior calibration overlap and sample budget resolved,PILOT_APPROVED,PENDING
+E12,Public release authorization for specific output,RELEASE_AUTHORIZED,NOT_AUTHORIZED

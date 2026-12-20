@@ -1,0 +1,8 @@
+source,rows,blank_text_rows,nonempty_rows,exact_normalized_groups,exact_duplicate_excess_rows,typed_coarse_groups,largest_typed_coarse_group_rows,exact_groups_with_multiple_source_labels
+BD_BTTC,10283,0,10283,10262,21,6897,2174,1
+BD_FSD,523,0,523,519,4,517,3,0
+IN01,3787,0,3787,3558,229,3536,14,0
+IN02,2272,1,2271,2261,10,2173,12,0
+IN03,5971,0,5971,5831,140,5723,8,34
+IN04,2267,0,2267,2053,214,1987,27,0
+PK01,5617,0,5617,4892,725,4683,25,2

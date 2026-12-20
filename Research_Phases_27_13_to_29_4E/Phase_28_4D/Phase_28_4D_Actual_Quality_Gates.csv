@@ -1,0 +1,12 @@
+﻿gate,status,evidence_or_limit
+actual_frame_reconstruction,PASS_REPORTED,12 synthetic tests and local aggregate reconstruction reported
+prior_aggregate_reconciliation,PASS_REPORTED_AND_ARITHMETIC_CHECK,"Global counts, country attrition and strata reconcile"
+primary_strata,PASS_REPORTED,"Six exact strata, 11577 coarse groups, 14253 retained exact members"
+frame_commitment,COMPUTED_LOCALLY_REPORTED,One aggregate fingerprint recorded; not independently recomputed here
+quota_support,PASS,20 per stratum; min N=200
+prior_pilot_overlap,PENDING,prior_pilot_overlap_verified=false; reconcile actual earlier-pilot and calibration scope
+pilot_approval,PENDING,pilot_approved=false; approval for independent review and authorized selection not recorded by run
+reviewer_resources,PENDING,No independent reviewer availability or completed ratings established in supplied run
+sample_draw,NOT_PERFORMED,"No samples, assignments, reviewer packets"
+gold_labels_training_metrics,NOT_PERFORMED,Zero independent gold labels and metrics; no training
+release,NOT_AUTHORIZED,Restricted internal aggregate; no public release

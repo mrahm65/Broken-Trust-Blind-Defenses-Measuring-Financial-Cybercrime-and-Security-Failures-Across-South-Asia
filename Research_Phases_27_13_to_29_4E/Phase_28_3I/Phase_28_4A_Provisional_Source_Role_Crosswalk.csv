@@ -1,0 +1,18 @@
+﻿source,native_label,reported_rows_including_blank,provisional_role,common_gold_label,status,caveat
+BD_BTTC,ham,3904,REPORTED_NONSPAM_OR_NORMAL,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+BD_BTTC,promo,3695,REPORTED_PROMOTION,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+BD_BTTC,spam,2684,REPORTED_GENERIC_SPAM,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+BD_FSD,ham,213,REPORTED_NONSPAM_OR_NORMAL,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+BD_FSD,scam,310,REPORTED_FRAUD_OR_SMISHING_CANDIDATE,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+IN01,0,3040,REPORTED_NONSPAM_OR_NORMAL,,PROVISIONAL_SOURCE_CLAIM_ONLY,Publisher describes benign code; not independent benign or temporally verified.
+IN01,1,747,REPORTED_MIXED_SPAM_SCAM_CANDIDATE,,PROVISIONAL_SOURCE_CLAIM_ONLY,Publisher describes scam/fraud code but class mixes generic upstream spam and curated examples; do not upgrade to explicit fraud.
+IN02,ham,1377,REPORTED_NONSPAM_OR_NORMAL,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+IN02,spam,895,REPORTED_GENERIC_SPAM,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+IN03,ham,4844,REPORTED_NONSPAM_OR_NORMAL,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+IN03,smishing,638,REPORTED_FRAUD_OR_SMISHING_CANDIDATE,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+IN03,spam,489,REPORTED_GENERIC_SPAM,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+IN04,ham,1522,REPORTED_NONSPAM_OR_NORMAL,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+IN04,spam,745,REPORTED_GENERIC_SPAM,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+PK01,fraud,1119,REPORTED_FRAUD_OR_SMISHING_CANDIDATE,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+PK01,normal,2999,REPORTED_NONSPAM_OR_NORMAL,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."
+PK01,promotional,1499,REPORTED_PROMOTION,,PROVISIONAL_SOURCE_CLAIM_ONLY,"Source claim only; not gold, MFS relevance or time-matched control."

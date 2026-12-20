@@ -1,0 +1,14 @@
+measure,value,basis
+fsd_scam_candidate_groups,2,console
+groups_with_mixed_source_labels,18,console
+groups_with_mixed_channels,0,console
+expanded_only_rows_in_locked_groups,0,console
+groups_with_locked_and_expanded_only,0,console
+nonkeyword_rows_in_candidate_groups,0,console
+candidate_groups_containing_nonkeyword_rows,0,console
+groups,1,console
+rows,2174,console
+exact_keys,2174,console
+planned_exact_keys,5,console
+excluded_from_probability_pilot,True,console
+purpose,"Within-group heterogeneity diagnostic, not independent groups or gold negatives",console

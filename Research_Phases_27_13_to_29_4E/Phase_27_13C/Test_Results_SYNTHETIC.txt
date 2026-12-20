@@ -1,0 +1,16 @@
+test_bad_hash_refused (test_audit_mfs_provenance.Tests.test_bad_hash_refused) ... ok
+test_brand_union (test_audit_mfs_provenance.Tests.test_brand_union) ... ok
+test_conflicts_and_blank (test_audit_mfs_provenance.Tests.test_conflicts_and_blank) ... ok
+test_existing_out_refused (test_audit_mfs_provenance.Tests.test_existing_out_refused) ... ok
+test_git_out_refused (test_audit_mfs_provenance.Tests.test_git_out_refused) ... ok
+test_integrity_and_provenance (test_audit_mfs_provenance.Tests.test_integrity_and_provenance) ... ok
+test_no_raw_text (test_audit_mfs_provenance.Tests.test_no_raw_text) ... ok
+test_norm (test_audit_mfs_provenance.Tests.test_norm) ... ok
+test_sample_no_family_overlap_or_exact_conflict (test_audit_mfs_provenance.Tests.test_sample_no_family_overlap_or_exact_conflict) ... ok
+test_split_overlap (test_audit_mfs_provenance.Tests.test_split_overlap) ... ok
+test_template (test_audit_mfs_provenance.Tests.test_template) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.010s
+
+OK

@@ -1,0 +1,9 @@
+﻿gate,status,evidence
+Publisher-copy byte consistency,INHERITED_RESEARCHER_REPORTED_PASS,2/2 canonical CSVs
+Locked candidate baseline,PRIOR_REPORTED,441 rows / 438 exact groups / 361 coarse groups
+Software synthetic tests,PASS,13 fixtures
+Actual alias and metadata sensitivity,PENDING,Local real execution required
+Actual group split simulation,PENDING,Local real execution required
+Human review,DEFERRED,Independent adjudication not performed
+Gold labels and detector metrics,ZERO,No model is trained
+Public release,NOT_AUTHORIZED,Keep all restricted outputs private

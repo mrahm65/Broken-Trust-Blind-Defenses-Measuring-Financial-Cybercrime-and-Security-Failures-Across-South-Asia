@@ -1,0 +1,50 @@
+test_adapter_missing_root (test_controlled_sampling.Tests.test_adapter_missing_root) ... ok
+test_adjudication_queue (test_controlled_sampling.Tests.test_adjudication_queue) ... ok
+test_blinding (test_controlled_sampling.Tests.test_blinding) ... ok
+test_certainty (test_controlled_sampling.Tests.test_certainty) ... ok
+test_cross_group_exact_gate (test_controlled_sampling.Tests.test_cross_group_exact_gate) ... ok
+test_diagnostic_separate (test_controlled_sampling.Tests.test_diagnostic_separate) ... ok
+test_distinct_seed (test_controlled_sampling.Tests.test_distinct_seed) ... ok
+test_duplicate_locator_gate (test_controlled_sampling.Tests.test_duplicate_locator_gate) ... ok
+test_duplicate_review (test_controlled_sampling.Tests.test_duplicate_review) ... ok
+test_fixture (test_controlled_sampling.Tests.test_fixture) ... ok
+test_frozen_plan (test_controlled_sampling.Tests.test_frozen_plan) ... ok
+test_invalid_insufficiency (test_controlled_sampling.Tests.test_invalid_insufficiency) ... ok
+test_missing_review (test_controlled_sampling.Tests.test_missing_review) ... ok
+test_no_real_files (test_controlled_sampling.Tests.test_no_real_files) ... ok
+test_order_invariant (test_controlled_sampling.Tests.test_order_invariant) ... ok
+test_output_protection (test_controlled_sampling.Tests.test_output_protection) ... ok
+test_pool_counts (test_controlled_sampling.Tests.test_pool_counts) ... ok
+test_prior_count_gate (test_controlled_sampling.Tests.test_prior_count_gate) ... ok
+test_quota (test_controlled_sampling.Tests.test_quota) ... ok
+test_rare_census (test_controlled_sampling.Tests.test_rare_census) ... ok
+test_reject_duplicate_universe (test_controlled_sampling.Tests.test_reject_duplicate_universe) ... ok
+test_reject_invalid_n (test_controlled_sampling.Tests.test_reject_invalid_n) ... ok
+test_rejection_sampler_bounds (test_controlled_sampling.Tests.test_rejection_sampler_bounds) ... ok
+test_reproducible (test_controlled_sampling.Tests.test_reproducible) ... ok
+test_same_review_object (test_controlled_sampling.Tests.test_same_review_object) ... ok
+test_separate_id_key (test_controlled_sampling.Tests.test_separate_id_key) ... ok
+test_synthetic_summary_no_locators (test_controlled_sampling.Tests.test_synthetic_summary_no_locators) ... ok
+test_unique_keys (test_controlled_sampling.Tests.test_unique_keys) ... ok
+test_unknown_review (test_controlled_sampling.Tests.test_unknown_review) ... ok
+test_weights (test_controlled_sampling.Tests.test_weights) ... ok
+test_wrong_stratum_gate (test_controlled_sampling.Tests.test_wrong_stratum_gate) ... ok
+test_actual_aggregate_and_table (test_verify_frozen_plan.FreezeTests.test_actual_aggregate_and_table) ... ok
+test_category_mixing (test_verify_frozen_plan.FreezeTests.test_category_mixing) ... ok
+test_diagnostic_rejected (test_verify_frozen_plan.FreezeTests.test_diagnostic_rejected) ... ok
+test_duplicate_stratum (test_verify_frozen_plan.FreezeTests.test_duplicate_stratum) ... ok
+test_group_budget_redistribution (test_verify_frozen_plan.FreezeTests.test_group_budget_redistribution) ... ok
+test_hash_tamper (test_verify_frozen_plan.FreezeTests.test_hash_tamper) ... ok
+test_inclusion_tamper (test_verify_frozen_plan.FreezeTests.test_inclusion_tamper) ... ok
+test_pool_summary_tamper (test_verify_frozen_plan.FreezeTests.test_pool_summary_tamper) ... ok
+test_rare_census (test_verify_frozen_plan.FreezeTests.test_rare_census) ... ok
+test_release_rejected (test_verify_frozen_plan.FreezeTests.test_release_rejected) ... ok
+test_sample_draw_rejected (test_verify_frozen_plan.FreezeTests.test_sample_draw_rejected) ... ok
+test_singleton_warning_and_workload (test_verify_frozen_plan.FreezeTests.test_singleton_warning_and_workload) ... ok
+test_table_tamper (test_verify_frozen_plan.FreezeTests.test_table_tamper) ... ok
+test_weight_tamper (test_verify_frozen_plan.FreezeTests.test_weight_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 2.131s
+
+OK

@@ -1,0 +1,10 @@
+﻿gate,required_evidence,status,basis,local_evidence_reference
+D1,Actual primary frame aggregate reconstructed,PASS_REPORTED,28.4D console output; prior overlap verification still pending,
+D2,120-group quota approved by investigator,NOT_APPROVED,Investigator indicated not yet,
+D3,Applicable independent-review scope/approval confirmed,NEEDS_CONFIRMATION,Investigator indicated scope/approval needs confirmation,
+D4,Two qualified independent reviewers and separate adjudicator confirmed,PENDING,Not established in current output,
+D5,Earlier real pilot/calibration membership or documented absence resolved,UNKNOWN,Investigator not sure; local records need check,
+D6,"Operational frame, prior overlaps, calibration non-overlap and final quotas frozen",PENDING,Technical frame hash computed; operational exclusions unresolved,
+D7,Review labelbook/minimization and seed/method/nonresponse/identifiers locked,PENDING,Proposed protocol only,
+D8,Explicit actual draw and assignment authorization,NOT_AUTHORIZED,No actual selection; user has not approved budget,
+D9,Public release permission,NOT_AUTHORIZED,Existing output release_authorized=false,

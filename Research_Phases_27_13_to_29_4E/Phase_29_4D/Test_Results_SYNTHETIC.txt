@@ -1,0 +1,17 @@
+test_aggregate_no_locators (test_triage_unlinked_web.Tests.test_aggregate_no_locators) ... ok
+test_bad_decisions (test_triage_unlinked_web.Tests.test_bad_decisions) ... ok
+test_case_linked_web_block (test_triage_unlinked_web.Tests.test_case_linked_web_block) ... ok
+test_changed_count (test_triage_unlinked_web.Tests.test_changed_count) ... ok
+test_duplicate (test_triage_unlinked_web.Tests.test_duplicate) ... ok
+test_frozen_inputs (test_triage_unlinked_web.Tests.test_frozen_inputs) ... ok
+test_gate (test_triage_unlinked_web.Tests.test_gate) ... ok
+test_no_content_parsing (test_triage_unlinked_web.Tests.test_no_content_parsing) ... ok
+test_output_no_overwrite (test_triage_unlinked_web.Tests.test_output_no_overwrite) ... ok
+test_partial (test_triage_unlinked_web.Tests.test_partial) ... ok
+test_scope_change (test_triage_unlinked_web.Tests.test_scope_change) ... ok
+test_target_only (test_triage_unlinked_web.Tests.test_target_only) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.037s
+
+OK

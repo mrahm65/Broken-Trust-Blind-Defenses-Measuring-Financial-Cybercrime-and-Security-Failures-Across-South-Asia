@@ -1,0 +1,86 @@
+{
+  "phase": "D8.2D.28.4C",
+  "classification": "RESTRICTED_INTERNAL_AGGREGATE",
+  "status": "PROPOSED_PILOT_CAPACITY_CHECK_COMPLETE",
+  "common_reported_roles": [
+    "REPORTED_NONSPAM_OR_NORMAL",
+    "REPORTED_FRAUD_OR_SMISHING_CANDIDATE"
+  ],
+  "pilot_strata": [
+    {
+      "archive_country": "Bangladesh",
+      "reported_role": "REPORTED_NONSPAM_OR_NORMAL",
+      "eligible_exact_groups": 4105,
+      "nonexclusive_coarse_support": 1684,
+      "pure_retained_coarse_support_lower_bound": 1667,
+      "pure_retained_coarse_support_upper_bound": 1684,
+      "proposed_group_quota": 20,
+      "quota_supported_by_lower_bound": true
+    },
+    {
+      "archive_country": "Bangladesh",
+      "reported_role": "REPORTED_FRAUD_OR_SMISHING_CANDIDATE",
+      "eligible_exact_groups": 309,
+      "nonexclusive_coarse_support": 309,
+      "pure_retained_coarse_support_lower_bound": 292,
+      "pure_retained_coarse_support_upper_bound": 309,
+      "proposed_group_quota": 20,
+      "quota_supported_by_lower_bound": true
+    },
+    {
+      "archive_country": "India",
+      "reported_role": "REPORTED_NONSPAM_OR_NORMAL",
+      "eligible_exact_groups": 6199,
+      "nonexclusive_coarse_support": 6185,
+      "pure_retained_coarse_support_lower_bound": 6179,
+      "pure_retained_coarse_support_upper_bound": 6185,
+      "proposed_group_quota": 20,
+      "quota_supported_by_lower_bound": true
+    },
+    {
+      "archive_country": "India",
+      "reported_role": "REPORTED_FRAUD_OR_SMISHING_CANDIDATE",
+      "eligible_exact_groups": 257,
+      "nonexclusive_coarse_support": 204,
+      "pure_retained_coarse_support_lower_bound": 198,
+      "pure_retained_coarse_support_upper_bound": 204,
+      "proposed_group_quota": 20,
+      "quota_supported_by_lower_bound": true
+    },
+    {
+      "archive_country": "Pakistan",
+      "reported_role": "REPORTED_NONSPAM_OR_NORMAL",
+      "eligible_exact_groups": 2335,
+      "nonexclusive_coarse_support": 2335,
+      "pure_retained_coarse_support_lower_bound": 2335,
+      "pure_retained_coarse_support_upper_bound": 2335,
+      "proposed_group_quota": 20,
+      "quota_supported_by_lower_bound": true
+    },
+    {
+      "archive_country": "Pakistan",
+      "reported_role": "REPORTED_FRAUD_OR_SMISHING_CANDIDATE",
+      "eligible_exact_groups": 1083,
+      "nonexclusive_coarse_support": 876,
+      "pure_retained_coarse_support_lower_bound": 876,
+      "pure_retained_coarse_support_upper_bound": 876,
+      "proposed_group_quota": 20,
+      "quota_supported_by_lower_bound": true
+    }
+  ],
+  "proposed_primary_group_budget": 120,
+  "proposed_independent_rating_workload": 240,
+  "all_quotas_supported_by_lower_bounds": true,
+  "interpretation": "Pure only among retained single-role exact members; original excluded members may have other roles. Bounds are not a sample or an exact pool enumeration.",
+  "independent_gold_labels": 0,
+  "samples_drawn": false,
+  "split_assignments_exported": false,
+  "reviewer_packets_created": false,
+  "model_training": false,
+  "metrics": 0,
+  "release_authorized": false,
+  "pilot_approved": false,
+  "local_28_4B_input_sha256": "722b2d86e095a73462775b8cf2120a84cfca7f4f925d408a059d6a93a6c71d62",
+  "evidence": "Researcher-supplied actual local console output, transcribed and reconciled against previously prepared capacity projection. No independent rerun of raw data.",
+  "prior_capacity_projection_sha256": "56c9916684f6135d81fbf9ecbded5a5bea776cd8d634fff9640687f444b57df5"
+}

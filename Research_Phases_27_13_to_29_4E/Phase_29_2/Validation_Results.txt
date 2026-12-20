@@ -1,0 +1,8 @@
+Phase 29.2 validation (internal package checks only)
+PASS: prior Phase 29.1 summary digest and selected measured counts match
+PASS: 25 unique reference IDs and links; nonempty evidence fields
+PASS: publication status counts reconcile
+PASS: literature ID cross-references valid
+PASS: 10 novelty gates, 2 candidate claims explicitly unproven
+PASS: no actual sample, metrics, training or release claimed
+These checks do not independently verify literature accuracy, prove novelty, or rerun the raw corpus.

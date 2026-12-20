@@ -1,0 +1,11 @@
+metric,value,evidence_scope
+registered_documents,20,Investigator-reported local publisher archive inventory; reconciled
+local_exact_matches,20,Investigator-reported local publisher archive inventory; reconciled
+match_percent,100,Investigator-reported local publisher archive inventory; reconciled
+registered_bytes,6306754,Investigator-reported local publisher archive inventory; reconciled
+matching_bytes,6306754,Investigator-reported local publisher archive inventory; reconciled
+nonmatching_copies,0,Investigator-reported local publisher archive inventory; reconciled
+unreadable_copies,0,Investigator-reported local publisher archive inventory; reconciled
+directories_examined,149,Investigator-reported local publisher archive inventory; reconciled
+entries_examined,933,Investigator-reported local publisher archive inventory; reconciled
+zip_files_opened,1,Investigator-reported local publisher archive inventory; reconciled

@@ -1,0 +1,16 @@
+{
+  "phase": "D8.2D.28.1",
+  "status": "IMPLEMENTATION_AND_SYNTHETIC_VALIDATION_COMPLETE_ACTUAL_AUDIT_PENDING",
+  "classification": "RESTRICTED_INTERNAL",
+  "comparison_archives_planned": 8,
+  "south_asia_comparison_archives": 7,
+  "optional_myanmar_comparison": 1,
+  "bangladesh_pilot_separate": true,
+  "unit_tests_passed": 31,
+  "actual_laptop_archives_read": 0,
+  "actual_country_eligibility_verified": 0,
+  "actual_sample_drawn": false,
+  "human_gold_labels": 0,
+  "detection_metrics": 0,
+  "public_release_authorized": false
+}

@@ -1,0 +1,13 @@
+test_country_exclusive_coarse_mixed_roles (test_audit_country_holdout_feasibility.Tests.test_country_exclusive_coarse_mixed_roles) ... ok
+test_cross_country_coarse_exclusion (test_audit_country_holdout_feasibility.Tests.test_cross_country_coarse_exclusion) ... ok
+test_cross_country_exact_dedup (test_audit_country_holdout_feasibility.Tests.test_cross_country_exact_dedup) ... ok
+test_inconsistent_coarse_fails (test_audit_country_holdout_feasibility.Tests.test_inconsistent_coarse_fails) ... ok
+test_missing_coarse_fails (test_audit_country_holdout_feasibility.Tests.test_missing_coarse_fails) ... ok
+test_mixed_exclusion_precedes_cross_country (test_audit_country_holdout_feasibility.Tests.test_mixed_exclusion_precedes_cross_country) ... ok
+test_no_raw_key_export (test_audit_country_holdout_feasibility.Tests.test_no_raw_key_export) ... ok
+test_same_country_exact_dedup (test_audit_country_holdout_feasibility.Tests.test_same_country_exact_dedup) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

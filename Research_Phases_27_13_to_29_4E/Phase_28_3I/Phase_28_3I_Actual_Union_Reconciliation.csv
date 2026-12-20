@@ -1,0 +1,3 @@
+﻿key_type,sum_per_source,pairwise_intersection_sum,triple_intersection_sum,higher_intersection_sum,distinct_union,prior_bound_low,prior_bound_high
+exact,29376,5796,172,0,23752,23580,23756
+typed_coarse,25516,5728,178,0,19966,19788,19969

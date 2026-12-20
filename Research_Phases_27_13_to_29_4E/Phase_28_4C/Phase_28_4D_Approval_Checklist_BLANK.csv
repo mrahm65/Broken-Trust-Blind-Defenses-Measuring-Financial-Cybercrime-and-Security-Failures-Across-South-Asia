@@ -1,0 +1,8 @@
+﻿gate,required_evidence,status,local_record_reference
+C1,Investigator approves six-stratum 120 coarse-group proposal; distinct from prior Bangladesh-only pilot,PENDING,
+C2,Scope covers independent review of all seven sources; rights and local data handling confirmed for annotation rather than overlap only,PENDING,
+C3,"Reviewer access authorization, language competence, independent dual review and adjudicator confirmed",PENDING,
+C4,"Labelbook, evidence sufficiency and safe minimization approved; calibration set outside actual sample",PENDING,
+C5,"Full eligible pure retained group frame reconstructed; exact group membership and links privately validated, no duplication with prior pilot",PENDING,
+C6,"Sampling seed, method, design weights (if needed), privacy-preserving identifiers and nonresponse protocol locked before draw",PENDING,
+C7,Investigator explicitly authorizes actual controlled selection and private assignment after above conditions,PENDING,

@@ -1,0 +1,26 @@
+{
+  "phase": "D8.2D.29.2",
+  "status": "TARGETED_LITERATURE_SCREEN_COMPLETE_NOVELTY_NOT_PROVEN",
+  "date": "2026-12-20",
+  "references": 25,
+  "peer_reviewed": 20,
+  "preprint_status": 2,
+  "institutional_non_peer_reviewed": 3,
+  "systematic_review": false,
+  "phase_29_1_input_sha256": "39646d2fb65e5c949ae5582f34ce57bc4dc31e1d90a27d61b6111cd46dcf63fb",
+  "prior_counts": {
+    "source_rows": 30720,
+    "exact_groups": 23752,
+    "duplicate_excess": 6967,
+    "multi_role_exact_groups": 588,
+    "primary_coarse_groups": 11577
+  },
+  "actual_samples_drawn": false,
+  "pilot_approved": false,
+  "independent_review_scope_confirmed": false,
+  "independent_gold_labels": 0,
+  "model_training": false,
+  "detection_metrics": 0,
+  "release_authorized": false,
+  "new_empirical_findings": false
+}

@@ -1,0 +1,15 @@
+{
+  "phase": "D8.2D.27.13J",
+  "status": "IMPLEMENTED_SYNTHETIC_TESTS_PASS_REAL_AUDIT_PENDING",
+  "synthetic_tests_passed": 17,
+  "prior_reference_stratum_rows": 2174,
+  "prior_reference_total_rows": 10806,
+  "grouping_rules": 6,
+  "analysis_views": 3,
+  "actual_results_available": false,
+  "human_review_deferred": true,
+  "independent_gold_labels": 0,
+  "model_training": false,
+  "detection_metrics": 0,
+  "release_authorized": false
+}

@@ -1,0 +1,14 @@
+corpus,source_label,label_rows,any_brand_keyword_rows,any_brand_within_label_pct,caution
+FSD,ham,213,8,3.7559,Keyword and original source label are not independently verified fraud verdicts
+FSD,scam,310,2,0.6452,Keyword and original source label are not independently verified fraud verdicts
+BTTC,ham,3904,17,0.4355,Keyword and original source label are not independently verified fraud verdicts
+BTTC,promo,3695,295,7.9838,Keyword and original source label are not independently verified fraud verdicts
+BTTC,spam,2684,119,4.4337,Keyword and original source label are not independently verified fraud verdicts
+BengaliSMS,normal,2488,100,4.0193,Keyword and original source label are not independently verified fraud verdicts
+BengaliSMS,promo,1708,83,4.8595,Keyword and original source label are not independently verified fraud verdicts
+BengaliSMS,smish,2809,334,11.8904,Keyword and original source label are not independently verified fraud verdicts
+Bangalabarta,normal,439,26,5.9226,Keyword and original source label are not independently verified fraud verdicts
+Bangalabarta,promo,246,10,4.065,Keyword and original source label are not independently verified fraud verdicts
+Bangalabarta,smish,520,41,7.8846,Keyword and original source label are not independently verified fraud verdicts
+BanglaPhish,legitimate,3000,175,5.8333,Keyword and original source label are not independently verified fraud verdicts
+BanglaPhish,scam,3000,599,19.9667,Keyword and original source label are not independently verified fraud verdicts

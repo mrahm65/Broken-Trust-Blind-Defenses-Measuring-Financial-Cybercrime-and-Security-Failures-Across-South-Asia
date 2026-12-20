@@ -1,0 +1,11 @@
+Actual aggregate synthesis validation
+PASS: seven unique source IDs; all 21 unordered source pairs.
+PASS: source label counts, row balance and within-source duplicate excess.
+PASS: exact and typed union membership/multiplicity/pair-incidence identities.
+PASS: prior exact and coarse union values across the role and holdout audits.
+PASS: exclusive attrition and per-country role totals.
+PASS: six primary strata; quota lies within reconstructed capacity bounds.
+PASS: primary and mixed retained group arithmetic; no approved draw or release.
+PASS: regenerated numerical tables and summary match packaged copies.
+Figures generated from the reconciled counts (no raw text, group keys or records).
+This is an aggregate consistency check, not independent validation of raw corpora.

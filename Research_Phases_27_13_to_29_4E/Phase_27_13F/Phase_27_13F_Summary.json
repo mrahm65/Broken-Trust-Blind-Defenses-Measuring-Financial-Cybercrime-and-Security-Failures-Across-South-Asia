@@ -1,0 +1,15 @@
+{
+  "phase": "D8.2D.27.13F",
+  "publisher_copy_matches_researcher_reported": 2,
+  "publisher_copy_comparisons": 2,
+  "independent_download_observed": false,
+  "prior_provisional_exact_groups": 438,
+  "prior_coarse_sensitivity_groups": 361,
+  "rights_clearance_verified": false,
+  "private_locators_created": false,
+  "human_reviews": 0,
+  "gold_labels": 0,
+  "detection_metrics": 0,
+  "public_release_authorized": false,
+  "qa_synthetic_tests_passed": 10
+}

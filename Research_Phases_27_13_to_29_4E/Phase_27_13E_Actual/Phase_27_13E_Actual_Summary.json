@@ -1,0 +1,31 @@
+{
+  "phase": "D8.2D.27.13E",
+  "evidence": "Researcher-pasted local console output (transcribed; not independent rerun)",
+  "synthetic_tests_passed": 13,
+  "local_archive_count": 2,
+  "local_prior_hash_counts_match": true,
+  "all_source_rows": 10806,
+  "source_normalized_groups": {
+    "FSD": 519,
+    "BTTC": 10262
+  },
+  "candidate_rows": 441,
+  "candidate_exact_groups": 438,
+  "candidate_coarse_groups": 361,
+  "candidate_exact_group_dispositions": {
+    "PROVISIONAL_NOT_GOLD": 438
+  },
+  "full_corpus_cross_source_exact_groups": 0,
+  "full_corpus_cross_source_coarse_groups": 0,
+  "full_corpus_coarse_groups_with_multiple_exact_groups": 565,
+  "full_corpus_exact_label_conflicts": {
+    "FSD": 0,
+    "BTTC": 1
+  },
+  "publisher_identity_verified": false,
+  "rights_clearance_independently_verified": false,
+  "private_staging": "NOT_REQUESTED",
+  "gold_labels": 0,
+  "metrics": 0,
+  "public_release_authorized": false
+}

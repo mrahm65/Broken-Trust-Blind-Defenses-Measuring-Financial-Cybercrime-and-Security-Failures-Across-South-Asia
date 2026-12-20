@@ -1,0 +1,12 @@
+test_disjoint (test_reconcile_global_overlap.Tests.test_disjoint) ... ok
+test_empty (test_reconcile_global_overlap.Tests.test_empty) ... ok
+test_matching_profile (test_reconcile_global_overlap.Tests.test_matching_profile) ... ok
+test_pair (test_reconcile_global_overlap.Tests.test_pair) ... ok
+test_pair_gate (test_reconcile_global_overlap.Tests.test_pair_gate) ... ok
+test_profile_gate (test_reconcile_global_overlap.Tests.test_profile_gate) ... ok
+test_triple (test_reconcile_global_overlap.Tests.test_triple) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK

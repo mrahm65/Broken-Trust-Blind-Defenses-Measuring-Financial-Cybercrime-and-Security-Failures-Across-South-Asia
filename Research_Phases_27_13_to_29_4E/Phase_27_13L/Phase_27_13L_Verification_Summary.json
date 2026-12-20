@@ -1,0 +1,57 @@
+{
+  "status": "TECHNICAL_PLAN_VERIFIED_NOT_AUTHORIZED_TO_DRAW",
+  "strata": 19,
+  "pool_weight_diagnostics": {
+    "locked": {
+      "planned_groups": 50,
+      "sum_planned_group_weights": 361.0,
+      "minimum_weight": 1.0,
+      "maximum_weight": 10.95,
+      "kish_weight_only_effective_size": 39.72131488979086,
+      "certainty_strata": 2,
+      "certainty_groups": 4,
+      "singleton_noncertainty_strata": 0
+    },
+    "expanded_only": {
+      "planned_groups": 9,
+      "sum_planned_group_weights": 9.0,
+      "minimum_weight": 1.0,
+      "maximum_weight": 1.0,
+      "kish_weight_only_effective_size": 9.0,
+      "certainty_strata": 2,
+      "certainty_groups": 9,
+      "singleton_noncertainty_strata": 0
+    },
+    "nonkeyword": {
+      "planned_groups": 60,
+      "sum_planned_group_weights": 6955.0,
+      "minimum_weight": 1.0,
+      "maximum_weight": 170.46666666666667,
+      "kish_weight_only_effective_size": 49.90094214829778,
+      "certainty_strata": 1,
+      "certainty_groups": 1,
+      "singleton_noncertainty_strata": 2
+    }
+  },
+  "overall_weight_diagnostics": {
+    "planned_groups": 119,
+    "sum_planned_group_weights": 7325.0,
+    "minimum_weight": 1.0,
+    "maximum_weight": 170.46666666666667,
+    "kish_weight_only_effective_size": 55.16432291519184,
+    "certainty_strata": 5,
+    "certainty_groups": 14,
+    "singleton_noncertainty_strata": 2
+  },
+  "primary_planned_groups": 119,
+  "diagnostic_planned_exact_keys": 5,
+  "planned_annotation_items": 124,
+  "planned_initial_reviews_at_two_reviewers": 248,
+  "sampling_authorized": false,
+  "sample_drawn": false,
+  "review_packets_created": false,
+  "human_gold_labels": 0,
+  "model_training": false,
+  "detection_metrics": 0,
+  "public_release_authorized": false
+}

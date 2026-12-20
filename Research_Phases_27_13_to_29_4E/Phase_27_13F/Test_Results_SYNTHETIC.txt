@@ -1,0 +1,15 @@
+test_bad_category (test_check_independent_review.Test.test_bad_category) ... ok
+test_disagree (test_check_independent_review.Test.test_disagree) ... ok
+test_duplicate (test_check_independent_review.Test.test_duplicate) ... ok
+test_empty_ids (test_check_independent_review.Test.test_empty_ids) ... ok
+test_identical_decisions (test_check_independent_review.Test.test_identical_decisions) ... ok
+test_incomplete (test_check_independent_review.Test.test_incomplete) ... ok
+test_inconsistent (test_check_independent_review.Test.test_inconsistent) ... ok
+test_same_file (test_check_independent_review.Test.test_same_file) ... ok
+test_undefined_kappa (test_check_independent_review.Test.test_undefined_kappa) ... ok
+test_unexpected_column (test_check_independent_review.Test.test_unexpected_column) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.005s
+
+OK

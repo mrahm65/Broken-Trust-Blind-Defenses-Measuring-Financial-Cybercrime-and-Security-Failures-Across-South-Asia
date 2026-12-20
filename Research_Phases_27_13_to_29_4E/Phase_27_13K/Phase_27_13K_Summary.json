@@ -1,0 +1,18 @@
+{
+  "phase": "D8.2D.27.13K",
+  "phase_J_full_aggregate_reconciled": true,
+  "status": "IMPLEMENTED_SYNTHETIC_TESTS_PASS_LOCAL_ALLOCATION_PENDING",
+  "synthetic_tests_passed": 17,
+  "known_reference_groups": 7326,
+  "known_primary_pilot_groups": 7325,
+  "primary_group_budget": 120,
+  "primary_group_capacity_upper_bound": 119,
+  "diagnostic_exact_key_budget": 5,
+  "rights_clearance_verified": false,
+  "sample_drawn": false,
+  "human_review_deferred": true,
+  "gold_labels": 0,
+  "model_training": false,
+  "detection_metrics": 0,
+  "release_authorized": false
+}

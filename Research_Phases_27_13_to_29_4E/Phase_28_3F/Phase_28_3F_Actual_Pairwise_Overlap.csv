@@ -1,0 +1,11 @@
+﻿source_a,source_b,shared_exact_normalized_groups,shared_typed_coarse_groups,shared_typed_coarse_groups_without_shared_exact_key,shared_exact_groups_with_different_source_label_sets
+BD_BTTC,BD_FSD,0,0,0,0
+BD_BTTC,IN02,0,0,0,0
+BD_BTTC,IN03,0,0,0,0
+BD_BTTC,IN04,0,0,0,0
+BD_FSD,IN02,0,0,0,0
+BD_FSD,IN03,2,2,0,0
+BD_FSD,IN04,0,0,0,0
+IN02,IN03,0,0,0,0
+IN02,IN04,2052,1986,0,0
+IN03,IN04,0,0,0,0

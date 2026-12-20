@@ -1,0 +1,10 @@
+dataset,split_a,split_b,shared_exact_normalized_groups,shared_coarse_template_groups,caution
+BengaliSMS,train,validation,3,40,"Pairwise set intersections, not row or unique campaign counts"
+BengaliSMS,train,test,0,66,"Pairwise set intersections, not row or unique campaign counts"
+BengaliSMS,validation,test,0,17,"Pairwise set intersections, not row or unique campaign counts"
+Bangalabarta,train,validation,0,1,"Pairwise set intersections, not row or unique campaign counts"
+Bangalabarta,train,test,0,2,"Pairwise set intersections, not row or unique campaign counts"
+Bangalabarta,validation,test,0,1,"Pairwise set intersections, not row or unique campaign counts"
+BanglaPhish,train,validation,3,3,"Pairwise set intersections, not row or unique campaign counts"
+BanglaPhish,train,test,2,2,"Pairwise set intersections, not row or unique campaign counts"
+BanglaPhish,validation,test,28,28,"Pairwise set intersections, not row or unique campaign counts"

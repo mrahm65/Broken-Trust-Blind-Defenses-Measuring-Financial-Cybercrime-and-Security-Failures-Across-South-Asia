@@ -1,0 +1,2 @@
+﻿pair,shared_exact,IN02_exact_coverage_pct,IN04_exact_coverage_pct,exact_jaccard_pct,union_exact_groups,IN02_only_exact_groups,IN04_only_exact_groups,shared_typed_coarse,IN02_typed_coverage_pct,IN04_typed_coverage_pct,union_typed_coarse_groups
+IN02/IN04,2052,90.756303,99.951291,90.71618,2262,209,1,1986,91.394386,99.949673,2174

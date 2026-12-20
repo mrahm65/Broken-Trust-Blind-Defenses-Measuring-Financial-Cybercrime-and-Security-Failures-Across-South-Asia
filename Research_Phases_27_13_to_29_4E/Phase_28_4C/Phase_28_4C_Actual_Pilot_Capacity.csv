@@ -1,0 +1,7 @@
+﻿archive_country,reported_role,eligible_exact_groups,nonexclusive_coarse_support,pure_retained_coarse_support_lower_bound,pure_retained_coarse_support_upper_bound,proposed_group_quota,quota_supported_by_lower_bound
+Bangladesh,REPORTED_NONSPAM_OR_NORMAL,4105,1684,1667,1684,20,True
+Bangladesh,REPORTED_FRAUD_OR_SMISHING_CANDIDATE,309,309,292,309,20,True
+India,REPORTED_NONSPAM_OR_NORMAL,6199,6185,6179,6185,20,True
+India,REPORTED_FRAUD_OR_SMISHING_CANDIDATE,257,204,198,204,20,True
+Pakistan,REPORTED_NONSPAM_OR_NORMAL,2335,2335,2335,2335,20,True
+Pakistan,REPORTED_FRAUD_OR_SMISHING_CANDIDATE,1083,876,876,876,20,True

@@ -1,0 +1,18 @@
+﻿source_id,archive_country,source_label,expected_rows,provisional_semantic_role,common_gold_label,status
+BD_BTTC,Bangladesh,ham,3904,Source-reported non-spam; not verified benign control,,NOT_HARMONIZED
+BD_BTTC,Bangladesh,promo,3695,Source-reported promotion; fraud status unresolved,,NOT_HARMONIZED
+BD_BTTC,Bangladesh,spam,2684,Source-reported spam; fraud status unresolved,,NOT_HARMONIZED
+BD_FSD,Bangladesh,ham,213,Source-reported non-spam; not verified benign control,,NOT_HARMONIZED
+BD_FSD,Bangladesh,scam,310,Source-reported scam candidate; channel/financial relevance unresolved,,NOT_HARMONIZED
+IN01,India,0,3040,Unresolved numeric source code,,NOT_HARMONIZED
+IN01,India,1,747,Unresolved numeric source code,,NOT_HARMONIZED
+IN02,India,ham,1377,Source-reported non-spam; not verified benign control,,NOT_HARMONIZED
+IN02,India,spam,895,Source-reported spam; fraud status unresolved,,NOT_HARMONIZED
+IN03,India,ham,4844,Source-reported non-spam; not verified benign control,,NOT_HARMONIZED
+IN03,India,smishing,638,Source-reported SMS phishing candidate; not independent gold,,NOT_HARMONIZED
+IN03,India,spam,489,Source-reported spam; fraud status unresolved,,NOT_HARMONIZED
+IN04,India,ham,1522,Source-reported non-spam; not verified benign control,,NOT_HARMONIZED
+IN04,India,spam,745,Source-reported spam; fraud status unresolved,,NOT_HARMONIZED
+PK01,Pakistan,fraud,1119,Source-reported fraud candidate; MFS relevance unresolved,,NOT_HARMONIZED
+PK01,Pakistan,normal,2999,Source-reported normal; not verified benign control,,NOT_HARMONIZED
+PK01,Pakistan,promotional,1499,Source-reported promotion; fraud status unresolved,,NOT_HARMONIZED

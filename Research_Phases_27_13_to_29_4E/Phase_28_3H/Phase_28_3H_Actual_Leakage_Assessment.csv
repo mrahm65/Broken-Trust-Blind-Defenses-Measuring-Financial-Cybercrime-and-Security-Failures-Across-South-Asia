@@ -1,0 +1,8 @@
+﻿scope,finding,decision,status
+IN01-IN03,3279 shared exact keys; 92.16% of IN01,Do not use as independent train/test sources,OBSERVED_RISK
+IN02-IN04,2052 shared exact keys; 99.95% of IN04,Do not use as independent train/test sources,OBSERVED_RISK
+BD_FSD-IN01-IN03-PK01,Connected by nonzero pairwise overlaps,Preserve source memberships; assign global key groups together; examine source-family holdout sensitivity,RECOMMENDED_NOT_EXECUTED
+PK01-IN01/IN03,174/287 shared exact keys; triple overlap unknown,Cross-archive-country overlap must be accounted for,OBSERVED_RISK
+BD_BTTC,No shared exact or coarse keys with the six other sources; largest coarse group 2174,Still group within corpus; zero measured overlap does not establish independence,OBSERVED_LIMITATION
+Native labels,37 within-source exact conflicting groups; 3742 literal pairwise label-set mismatch incidences,Preserve native labels; do not convert to adjudicated disputes or gold labels,PENDING_HARMONIZATION
+Global counts,Two possible nonzero triangles; higher intersections ruled out by zero edges,Resolve exact union and multiplicity through aggregate-only companion script,PENDING_ACTUAL_RECONCILIATION

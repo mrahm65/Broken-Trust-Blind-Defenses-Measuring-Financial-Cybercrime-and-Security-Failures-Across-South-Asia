@@ -1,0 +1,5 @@
+﻿source,rows,source_label_counts,exact_normalized_groups,exact_duplicate_excess_rows,exact_groups_with_multiple_source_labels,typed_coarse_groups,typed_coarse_groups_with_multiple_exact_keys,largest_typed_coarse_group_rows,blank_text_rows,nonempty_rows
+BD_BTTC,10283,"{""ham"": 3904, ""promo"": 3695, ""spam"": 2684}",10262,21,1,6897,547,2174,0,10283
+BD_FSD,523,"{""ham"": 213, ""scam"": 310}",519,4,0,517,2,3,0,523
+IN03,5971,"{""ham"": 4844, ""smishing"": 638, ""spam"": 489}",5831,140,34,5723,54,8,0,5971
+IN04,2267,"{""ham"": 1522, ""spam"": 745}",2053,214,0,1987,31,27,0,2267

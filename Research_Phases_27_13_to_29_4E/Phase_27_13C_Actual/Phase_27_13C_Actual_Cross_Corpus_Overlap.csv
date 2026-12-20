@@ -1,0 +1,11 @@
+a,b,a_canonical_groups,b_canonical_groups,shared_canonical_exact_groups,shared_all_selected_view_exact_groups,shared_canonical_coarse_template_groups
+FSD,BTTC,519,10262,0,0,0
+FSD,BengaliSMS,519,6996,0,0,0
+FSD,Bangalabarta,519,1205,0,0,0
+FSD,BanglaPhish,519,5416,0,0,0
+BTTC,BengaliSMS,10262,6996,38,38,51
+BTTC,Bangalabarta,10262,1205,38,38,51
+BTTC,BanglaPhish,10262,5416,0,0,0
+BengaliSMS,Bangalabarta,6996,1205,1205,1205,1102
+BengaliSMS,BanglaPhish,6996,5416,0,0,0
+Bangalabarta,BanglaPhish,1205,5416,0,0,0

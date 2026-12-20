@@ -1,0 +1,14 @@
+﻿dimension,stratum,rows,locked_rows,expanded_rows,expanded_only_rows,locked_rate_pct,expanded_rate_pct
+annotation_process,BTTC.annotator-reviewed,9287,381,390,9,4.1025,4.1994
+annotation_process,BTTC.manual,996,50,52,2,5.0201,5.2209
+annotation_process,FSD.ABSENT,523,10,10,0,1.912,1.912
+channel,BTTC.sms,7684,320,325,5,4.1645,4.2296
+channel,BTTC.telegram,2599,111,117,6,4.2709,4.5017
+channel,FSD.ABSENT,523,10,10,0,1.912,1.912
+dataset,BTTC,10283,431,442,11,4.1914,4.2984
+dataset,FSD,523,10,10,0,1.912,1.912
+source_label,BTTC.ham,3904,17,17,0,0.4355,0.4355
+source_label,BTTC.promo,3695,295,300,5,7.9838,8.1191
+source_label,BTTC.spam,2684,119,125,6,4.4337,4.6572
+source_label,FSD.ham,213,8,8,0,3.7559,3.7559
+source_label,FSD.scam,310,2,2,0,0.6452,0.6452

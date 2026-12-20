@@ -1,0 +1,8 @@
+gate,required_evidence,status,next_action
+P1,Existing acquisition log or capture manifest covering candidate originals,UNKNOWN,Identify whether privately retained records are available
+P2,Specific scope for local provenance record contents review,NOT_CONFIRMED_FOR_NEXT_STEP,Confirm applicable scope before processing records
+P3,Prior candidate-to-artifact identity and capture-time evidence,NOT_ESTABLISHED,Reconcile only if appropriate provenance records exist
+P4,Separately held authentic message or payment workflow artifact with authorized provenance,UNKNOWN,Identify availability only without sharing private content
+P5,Verified decision time and historical actor access,NOT_ESTABLISHED,Do not claim real decision-point visibility
+P6,Independently verified outcome and matched legitimate workflow,NOT_ESTABLISHED,Do not claim comparative performance
+P7,Alternative prospective or controlled study approval,NOT_REQUESTED,Design if historical originals cannot be verified

@@ -1,0 +1,22 @@
+test_all_alternatives_refine_reference (test_audit_template_group_sensitivity.Tests.test_all_alternatives_refine_reference) ... ok
+test_archive_digest_gate (test_audit_template_group_sensitivity.Tests.test_archive_digest_gate) ... ok
+test_canonical_digest_gate (test_audit_template_group_sensitivity.Tests.test_canonical_digest_gate) ... ok
+test_cross_source_group_profile (test_audit_template_group_sensitivity.Tests.test_cross_source_group_profile) ... ok
+test_deterministic_aggregate (test_audit_template_group_sensitivity.Tests.test_deterministic_aggregate) ... ok
+test_dominant_count_gate (test_audit_template_group_sensitivity.Tests.test_dominant_count_gate) ... ok
+test_empty_view (test_audit_template_group_sensitivity.Tests.test_empty_view) ... ok
+test_exact_never_crosses (test_audit_template_group_sensitivity.Tests.test_exact_never_crosses) ... ok
+test_frame_gate (test_audit_template_group_sensitivity.Tests.test_frame_gate) ... ok
+test_mask_factor_sensitivity (test_audit_template_group_sensitivity.Tests.test_mask_factor_sensitivity) ... ok
+test_no_content_output (test_audit_template_group_sensitivity.Tests.test_no_content_output) ... ok
+test_output_protection (test_audit_template_group_sensitivity.Tests.test_output_protection) ... ok
+test_pair_accounting (test_audit_template_group_sensitivity.Tests.test_pair_accounting) ... ok
+test_pipeline_gates_and_single_output (test_audit_template_group_sensitivity.Tests.test_pipeline_gates_and_single_output) ... ok
+test_reference_locked (test_audit_template_group_sensitivity.Tests.test_reference_locked) ... ok
+test_tied_maximum (test_audit_template_group_sensitivity.Tests.test_tied_maximum) ... ok
+test_typed_literal_placeholder_not_collapsed (test_audit_template_group_sensitivity.Tests.test_typed_literal_placeholder_not_collapsed) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.021s
+
+OK

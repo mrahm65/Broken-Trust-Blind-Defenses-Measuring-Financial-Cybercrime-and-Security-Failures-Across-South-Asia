@@ -1,0 +1,11 @@
+gate,status,evidence
+Synthetic unit tests,PASS_REPORTED,17/17 passed on researcher laptop
+Input archive and canonical CSV checks,PASS_INFERRED_FROM_STATUS,Successful script status requires pinned digests
+Prior frame reconciliation,PASS_INFERRED_FROM_STATUS,Successful script status requires frame tuple match
+Dominant reference key,PASS_REPORTED,Unique maximum; 2174 BTTC ham rows
+Six rules and three views,PASS_REPORTED,18 console rows
+Detailed aggregate JSON review,PENDING,Only console supplied
+Semantic/campaign group validity,NOT_ESTABLISHED,Structural masks only
+Human adjudication,DEFERRED,No independent gold labels
+Temporal control and detection metrics,BLOCKED,No temporal or performance experiment
+Public release,NOT_AUTHORIZED,Restricted internal

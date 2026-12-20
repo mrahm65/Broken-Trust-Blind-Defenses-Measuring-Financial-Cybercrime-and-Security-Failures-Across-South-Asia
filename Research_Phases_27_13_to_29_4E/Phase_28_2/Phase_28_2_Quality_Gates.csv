@@ -1,0 +1,13 @@
+﻿gate,status,evidence_or_required_next_action
+G01,PASS,Five uploaded audit outputs reconciled by archive/member and pair; no new original byte inspection
+G02,PASS_REPORTED,145/145 reported member CRC/SHA256 passes
+G03,PASS_FILE_LEVEL,Two within-country duplicate groups identified and counted once
+G04,PASS_FILE_LEVEL,28 cross-country pairs; zero exact byte overlaps; row-level duplication not assessed
+G05,PARTIAL,Public candidate source and publisher metadata screening; exact version/source bytes missing
+G06,PENDING,"Original dataset reuse terms, actual institution-approved scope, privacy controls and storage"
+G07,PENDING,"Verify local text and label headers, numeric coding, real/synthetic distinction, time/channel/country"
+G08,PENDING,Exact and template-group overlap across all candidate corpora and Bangladesh; protect private locators
+G09,PENDING,Independent adjudication and legitimate comparison controls; no source label treated as gold
+G10,PENDING,"Findex con21/con22 codebook, weights, field year and skip universes; local counts reconciliation"
+G11,PENDING,"Administrative table unit, period, jurisdiction, denominator and duplication review"
+G12,BLOCKED,"No actual samples, detector training, detection metrics, pre-harm claims or public release"

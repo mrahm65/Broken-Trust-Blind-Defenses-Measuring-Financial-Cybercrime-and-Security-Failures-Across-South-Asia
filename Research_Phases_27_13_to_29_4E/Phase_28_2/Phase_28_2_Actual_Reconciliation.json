@@ -1,0 +1,119 @@
+{
+  "phase": "D8.2D.28.2",
+  "classification": "RESTRICTED_INTERNAL_AGGREGATE",
+  "status": "UPLOADED_AUDIT_RECONCILED",
+  "upstream_run_utc": "2026-12-20T03:54:06.765345+00:00",
+  "input_files_reconciled": 5,
+  "archive_country_counts": [
+    {
+      "archive_country": "India",
+      "members": 29,
+      "members_pass": 29,
+      "row_profiles": 8,
+      "documentation_hints": 10,
+      "duplicate_file_occurrences": 1,
+      "experiment_ready": false
+    },
+    {
+      "archive_country": "Pakistan",
+      "members": 15,
+      "members_pass": 15,
+      "row_profiles": 4,
+      "documentation_hints": 4,
+      "duplicate_file_occurrences": 1,
+      "experiment_ready": false
+    },
+    {
+      "archive_country": "Sri Lanka",
+      "members": 14,
+      "members_pass": 14,
+      "row_profiles": 1,
+      "documentation_hints": 1,
+      "duplicate_file_occurrences": 0,
+      "experiment_ready": false
+    },
+    {
+      "archive_country": "Nepal",
+      "members": 24,
+      "members_pass": 24,
+      "row_profiles": 16,
+      "documentation_hints": 3,
+      "duplicate_file_occurrences": 0,
+      "experiment_ready": false
+    },
+    {
+      "archive_country": "Afghanistan",
+      "members": 19,
+      "members_pass": 19,
+      "row_profiles": 1,
+      "documentation_hints": 1,
+      "duplicate_file_occurrences": 0,
+      "experiment_ready": false
+    },
+    {
+      "archive_country": "Bhutan",
+      "members": 4,
+      "members_pass": 4,
+      "row_profiles": 0,
+      "documentation_hints": 1,
+      "duplicate_file_occurrences": 0,
+      "experiment_ready": false
+    },
+    {
+      "archive_country": "Maldives",
+      "members": 31,
+      "members_pass": 31,
+      "row_profiles": 0,
+      "documentation_hints": 1,
+      "duplicate_file_occurrences": 0,
+      "experiment_ready": false
+    },
+    {
+      "archive_country": "Myanmar",
+      "members": 9,
+      "members_pass": 9,
+      "row_profiles": 1,
+      "documentation_hints": 1,
+      "duplicate_file_occurrences": 0,
+      "experiment_ready": false
+    }
+  ],
+  "archive_count": 8,
+  "member_count": 145,
+  "member_integrity_pass_count": 145,
+  "row_profile_count": 31,
+  "documentation_name_hints": 22,
+  "within_country_duplicate_groups": [
+    {
+      "archive_country": "India",
+      "member_ids": [
+        "M00018",
+        "M00021"
+      ],
+      "copies": 2
+    },
+    {
+      "archive_country": "Pakistan",
+      "member_ids": [
+        "M00012",
+        "M00015"
+      ],
+      "copies": 2
+    }
+  ],
+  "cross_country_pairs": 28,
+  "cross_country_nonzero_exact_byte_pairs": 0,
+  "candidate_labeled_distinct_files": 5,
+  "candidate_labeled_file_rows_not_unique_messages": 19914,
+  "survey_distinct_files": 6,
+  "survey_file_rows_by_field_year": {
+    "2024": 6000,
+    "2021": 2002
+  },
+  "survey_file_rows_total": 8002,
+  "real_sample_drawn": false,
+  "independent_gold_labels": 0,
+  "experiment_ready_countries": 0,
+  "public_release_authorized": false,
+  "interpretation": "Reconciled reported checks, not a new inspection of source archive bytes. Member IDs are archive-scoped. Source assignments are based on public descriptions and local inventory, not exact publisher byte comparison."
+}

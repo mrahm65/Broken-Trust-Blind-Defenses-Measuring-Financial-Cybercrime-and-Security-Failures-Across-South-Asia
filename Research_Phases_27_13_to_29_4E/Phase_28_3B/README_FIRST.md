@@ -1,0 +1,2 @@
+# Phase 28.3B Bangladesh subset actual results
+This supplement records the researcher-pasted actual audit console results, not a new run or independent approval. Extract into the Phase 28.3 folder under Actual_Bangladesh_Results_Supplement. Keep the original local actual audit directory unchanged. Do not publish the supplement before separate release review. The other five source profiles and 20 pairs were not processed. No private authorization record or raw messages are included.

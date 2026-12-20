@@ -1,0 +1,9 @@
+﻿country,candidate_family,public_reference_if_verified,verification_status,unit_and_use
+Pakistan,Cybercrime administrative summary (36 rows),,LOCAL_PROFILE_ONLY,Administrative counts; not message labels
+Sri Lanka,FIU biannual statistics and CERT reporting,,LOCAL_INVENTORY_ONLY,"Report-period counts; check definitions, duplicates and attribution"
+Nepal,Cybercrime tables (8 candidate tables),https://opendatanepal.com/dataset/suicide-and-cyber-crime-data-package-fy-2070-71-2081-82-bs-2013-14-2024-25-ad,PUBLIC_SOURCE_FAMILY_SCREEN; VERSION_PENDING,"Separate applications, cases, victims; do not add overlapping years; exclude unrelated tables"
+Nepal,FIU strategic analysis,,LOCAL_INVENTORY_ONLY,Typology context only
+Afghanistan,FinTRACA annual reports and typologies,https://nra.fintraca.gov.af/AnnualReports.html,PUBLIC_SOURCE_FAMILY_SCREEN; VERSION_PENDING,Financial intelligence statistics; distinguish suspicious reports from confirmed fraud
+Bhutan,Royal Bhutan Police yearbooks,https://rbp.gov.bt/pages/download-and-archives/,PUBLIC_SOURCE_FAMILY_SCREEN; VERSION_PENDING,Police categories and dates; no message-level ground truth
+Maldives,Police quarterly series; NBS yearbook; MMA/FIU,,LOCAL_INVENTORY_ONLY; XLSX_NOT_PARSED,Verify denominators and period overlap
+Myanmar,Regulatory/report context,,LOCAL_INVENTORY_ONLY,Context only; no message detector metrics

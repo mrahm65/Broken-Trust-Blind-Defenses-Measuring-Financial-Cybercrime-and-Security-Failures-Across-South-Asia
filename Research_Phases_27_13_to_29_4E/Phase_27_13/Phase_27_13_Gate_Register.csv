@@ -1,0 +1,16 @@
+gate_id,requirement,current_status,evidence_or_next_action
+P01,Review upstream Phase 27.12 report,PASS,Upstream ZIP hash checked and reported blockers retained
+P02,Review provider documentation,PASS,Official PhishTank Tranco OpenPhish documentation reviewed
+P03,Offline intake synthetic QA,PASS,15 synthetic tests only
+P04,Freeze study scope and prospective collection start,PENDING,Advisor/researcher approval of proposed protocol
+P05,Verify actual data-access and reviewer permissions,PENDING,Record real local approvals/terms before capture
+P06,Register actual PhishTank snapshot,BLOCKED,Authorized provider CSV not provided
+P07,Verify provider identity and capture receipt independently,BLOCKED,No real receipt
+P08,Register dated Tranco list,BLOCKED,Official list ID and actual snapshot needed
+P09,Freeze target alias dictionary and sampling frame,PENDING,Prespecify prior to feed inspection
+P10,Complete scheduled captures and record misses,BLOCKED,No collection yet
+P11,Independently verify time-matched legitimate workflows,BLOCKED,No matched control evidence
+P12,Complete blinded human reviews and adjudication,BLOCKED,No authorized evidence units or decisions
+P13,Approve grouped temporal holdout and feature cutoffs,BLOCKED,No adjudicated prospective observations
+P14,Assess metrics eligibility and power,BLOCKED,Feasibility pilot not detector evaluation
+P15,Authorize public release,BLOCKED,No release authorization

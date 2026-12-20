@@ -1,0 +1,9 @@
+﻿gate,required_evidence,status,local_record_reference,approved_by_role,date_utc,screening_evidence
+L1,PI/researcher approves version-frozen 119 primary-group plus five diagnostic-item pilot budget and feasibility purpose,PENDING,,,,"124-item budget proposed, not confirmed"
+L2,Exact source versions and applicable data-use/attribution conditions verified for local annotation scope,PENDING_LOCAL_SCOPE_PUBLIC_SCREEN_COMPLETE,,,,Both exact public releases declare CC BY 4.0; scope and applicable restrictions require local confirmation
+L3,Institutional determination or approval applicable to this secondary-data and independent-review activity documented if required,PENDING,,,,Prior training/approval reported; exact project scope not evidenced
+L4,"Privacy minimization, storage encryption/access, retention and deletion plan approved",PENDING,,,,Draft plan; approved storage and retention not confirmed
+L5,Two independent qualified reviewers and a separate adjudication role available with authorized access,PENDING,,,,No reviewer availability or independence evidenced
+L6,Labelbook and non-overlapping calibration plan approved before reviewing actual sample,PENDING,,,,Existing labelbook available; approval/calibration still pending
+L7,"Sampling algorithm/version, seed-generation and custody/provenance plan authorized; no draw yet",PENDING,,,,Frozen allocation verified; sampling algorithm/seed custody approval pending
+L8,Investigator explicit authorization for controlled local sampling and private reviewer assignment after prerequisites,PENDING,,,,No operational authorization or draw

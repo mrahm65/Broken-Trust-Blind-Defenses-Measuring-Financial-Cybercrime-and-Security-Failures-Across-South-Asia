@@ -1,0 +1,5 @@
+﻿aggregate_flag,groups,interpretation
+all_multi_role,588,Hold outside single-reported-role feasibility pool; independent adjudication required
+multi_role_seen_multiple_sources,585,Subset of all multi-role groups; not additive with within-source subset
+within_source_multiple_roles,37,Subset of all multi-role groups; overlaps multi-source subset
+reported_normal_and_explicit_candidate,3,High-priority semantic review flags; no verified mislabeling claim

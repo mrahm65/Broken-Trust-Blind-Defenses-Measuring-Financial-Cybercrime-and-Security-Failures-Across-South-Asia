@@ -1,0 +1,13 @@
+test_direct_contrast (test_audit_source_label_harmonization.Tests.test_direct_contrast) ... ok
+test_global_multirole (test_audit_source_label_harmonization.Tests.test_global_multirole) ... ok
+test_native_mismatch_equal_role (test_audit_source_label_harmonization.Tests.test_native_mismatch_equal_role) ... ok
+test_numeric_not_gold (test_audit_source_label_harmonization.Tests.test_numeric_not_gold) ... ok
+test_role_relation (test_audit_source_label_harmonization.Tests.test_role_relation) ... ok
+test_spam_not_fraud (test_audit_source_label_harmonization.Tests.test_spam_not_fraud) ... ok
+test_unknown_fails (test_audit_source_label_harmonization.Tests.test_unknown_fails) ... ok
+test_within_source (test_audit_source_label_harmonization.Tests.test_within_source) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK

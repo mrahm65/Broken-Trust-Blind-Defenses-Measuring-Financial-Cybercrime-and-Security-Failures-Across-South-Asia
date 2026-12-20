@@ -1,0 +1,8 @@
+﻿dimension,value,operational_definition
+mfs_relevance,MFS_RELEVANT,"Evidence substantively involves a mobile financial service, not merely an ambiguous keyword."
+mfs_relevance,NOT_MFS,Evidence supports no substantive MFS involvement.
+mfs_relevance,UNCERTAIN,Cannot determine MFS involvement from minimized evidence. Use UNRESOLVED intent.
+message_intent,SCAM_INDICATED,MFS-relevant evidence indicates deceptive or fraudulent intent; not proof of a crime or real incident.
+message_intent,NON_SCAM_INDICATED,MFS-relevant evidence indicates non-deceptive communication (including marketing); no claim of authenticated sender.
+message_intent,UNRESOLVED,Insufficient or contradictory evidence to assess intent. Required if relevance UNCERTAIN.
+message_intent,OUT_OF_SCOPE,Required if relevance is NOT_MFS; do not assess MFS scam intent.

@@ -1,0 +1,5 @@
+﻿key_type,source_a,source_b,source_c,shared_groups
+exact,BD_FSD,IN01,IN03,2
+exact,IN01,IN03,PK01,170
+typed_coarse,BD_FSD,IN01,IN03,2
+typed_coarse,IN01,IN03,PK01,176

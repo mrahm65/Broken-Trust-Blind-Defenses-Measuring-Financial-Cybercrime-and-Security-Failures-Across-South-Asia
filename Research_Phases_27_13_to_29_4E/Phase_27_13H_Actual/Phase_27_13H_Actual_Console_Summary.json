@@ -1,0 +1,222 @@
+{
+  "phase": "D8.2D.27.13H",
+  "evidence": "Researcher pasted Windows console summary; full aggregate JSON not supplied",
+  "status": "AGGREGATE_BALANCE_SIMULATION_COMPLETE_REPORTED",
+  "windows_tests_passed": 13,
+  "all_rows": 10806,
+  "coarse_groups": 7326,
+  "strategies": [
+    {
+      "strategy": "baseline_hash",
+      "objective": 0.0596545282,
+      "exact_crossings": 0,
+      "coarse_crossings": 0,
+      "relative_objective_reduction_vs_baseline_pct": 0.0
+    },
+    {
+      "strategy": "greedy",
+      "objective": 0.0141819099,
+      "exact_crossings": 0,
+      "coarse_crossings": 0,
+      "relative_objective_reduction_vs_baseline_pct": 76.2266
+    },
+    {
+      "strategy": "local_refinement",
+      "objective": 0.0140551525,
+      "exact_crossings": 0,
+      "coarse_crossings": 0,
+      "relative_objective_reduction_vs_baseline_pct": 76.439085
+    }
+  ],
+  "balance_summary": [
+    {
+      "strategy": "baseline_hash",
+      "tier": "all",
+      "max_abs_error_pp": 47.0645,
+      "mean_abs_error_pp": 7.2705,
+      "empty_stratum_partitions": 0,
+      "train_rows": 6074,
+      "validation_rows": 3443,
+      "test_rows": 1289,
+      "train_pct": 56.209513,
+      "validation_pct": 31.861929,
+      "test_pct": 11.928558
+    },
+    {
+      "strategy": "baseline_hash",
+      "tier": "locked",
+      "max_abs_error_pp": 35,
+      "mean_abs_error_pp": 8.1762,
+      "empty_stratum_partitions": 1,
+      "train_rows": 311,
+      "validation_rows": 57,
+      "test_rows": 73,
+      "train_pct": 70.521542,
+      "validation_pct": 12.92517,
+      "test_pct": 16.553288
+    },
+    {
+      "strategy": "baseline_hash",
+      "tier": "expanded",
+      "max_abs_error_pp": 35,
+      "mean_abs_error_pp": 8.2468,
+      "empty_stratum_partitions": 1,
+      "train_rows": 319,
+      "validation_rows": 57,
+      "test_rows": 76,
+      "train_pct": 70.575221,
+      "validation_pct": 12.610619,
+      "test_pct": 16.814159
+    },
+    {
+      "strategy": "baseline_hash",
+      "tier": "expanded_only",
+      "max_abs_error_pp": 18.3333,
+      "mean_abs_error_pp": 11.1111,
+      "empty_stratum_partitions": 2,
+      "train_rows": 8,
+      "validation_rows": 0,
+      "test_rows": 3,
+      "train_pct": 72.727273,
+      "validation_pct": 0.0,
+      "test_pct": 27.272727
+    },
+    {
+      "strategy": "greedy",
+      "tier": "all",
+      "max_abs_error_pp": 0.1613,
+      "mean_abs_error_pp": 0.0346,
+      "empty_stratum_partitions": 0,
+      "train_rows": 7565,
+      "validation_rows": 1622,
+      "test_rows": 1619,
+      "train_pct": 70.007403,
+      "validation_pct": 15.01018,
+      "test_pct": 14.982417
+    },
+    {
+      "strategy": "greedy",
+      "tier": "locked",
+      "max_abs_error_pp": 30,
+      "mean_abs_error_pp": 5.6275,
+      "empty_stratum_partitions": 2,
+      "train_rows": 319,
+      "validation_rows": 62,
+      "test_rows": 60,
+      "train_pct": 72.335601,
+      "validation_pct": 14.058957,
+      "test_pct": 13.605442
+    },
+    {
+      "strategy": "greedy",
+      "tier": "expanded",
+      "max_abs_error_pp": 30,
+      "mean_abs_error_pp": 5.6758,
+      "empty_stratum_partitions": 2,
+      "train_rows": 327,
+      "validation_rows": 62,
+      "test_rows": 63,
+      "train_pct": 72.345133,
+      "validation_pct": 13.716814,
+      "test_pct": 13.938053
+    },
+    {
+      "strategy": "greedy",
+      "tier": "expanded_only",
+      "max_abs_error_pp": 25,
+      "mean_abs_error_pp": 13.3333,
+      "empty_stratum_partitions": 2,
+      "train_rows": 8,
+      "validation_rows": 0,
+      "test_rows": 3,
+      "train_pct": 72.727273,
+      "validation_pct": 0.0,
+      "test_pct": 27.272727
+    },
+    {
+      "strategy": "local_refinement",
+      "tier": "all",
+      "max_abs_error_pp": 0.1613,
+      "mean_abs_error_pp": 0.0346,
+      "empty_stratum_partitions": 0,
+      "train_rows": 7565,
+      "validation_rows": 1622,
+      "test_rows": 1619,
+      "train_pct": 70.007403,
+      "validation_pct": 15.01018,
+      "test_pct": 14.982417
+    },
+    {
+      "strategy": "local_refinement",
+      "tier": "locked",
+      "max_abs_error_pp": 30,
+      "mean_abs_error_pp": 5.1543,
+      "empty_stratum_partitions": 2,
+      "train_rows": 310,
+      "validation_rows": 66,
+      "test_rows": 65,
+      "train_pct": 70.294785,
+      "validation_pct": 14.965986,
+      "test_pct": 14.739229
+    },
+    {
+      "strategy": "local_refinement",
+      "tier": "expanded",
+      "max_abs_error_pp": 30,
+      "mean_abs_error_pp": 5.2225,
+      "empty_stratum_partitions": 2,
+      "train_rows": 318,
+      "validation_rows": 66,
+      "test_rows": 68,
+      "train_pct": 70.353982,
+      "validation_pct": 14.60177,
+      "test_pct": 15.044248
+    },
+    {
+      "strategy": "local_refinement",
+      "tier": "expanded_only",
+      "max_abs_error_pp": 25,
+      "mean_abs_error_pp": 13.3333,
+      "empty_stratum_partitions": 2,
+      "train_rows": 8,
+      "validation_rows": 0,
+      "test_rows": 3,
+      "train_pct": 72.727273,
+      "validation_pct": 0.0,
+      "test_pct": 27.272727
+    }
+  ],
+  "reported_sparse_support_fewer_than_three_keys": [
+    {
+      "mode": "expanded",
+      "dataset": "FSD",
+      "source_label": "scam",
+      "rows": 2,
+      "distinct_coarse_keys": 2,
+      "largest_key_rows": 1,
+      "largest_key_pct": 50,
+      "three_nonempty_partitions_possible_necessary_condition": false,
+      "largest_key_excess_over_largest_target_rows": 0
+    },
+    {
+      "mode": "locked",
+      "dataset": "FSD",
+      "source_label": "scam",
+      "rows": 2,
+      "distinct_coarse_keys": 2,
+      "largest_key_rows": 1,
+      "largest_key_pct": 50,
+      "three_nonempty_partitions_possible_necessary_condition": false,
+      "largest_key_excess_over_largest_target_rows": 0
+    }
+  ],
+  "full_stratum_table_received": false,
+  "refinement_move_count_received": false,
+  "best_objective_strategy": "local_refinement",
+  "global_optimality_verified": false,
+  "human_review_deferred": true,
+  "gold_labels": 0,
+  "metrics": 0,
+  "model_training": false,
+  "public_release_authorized": false
+}

@@ -1,0 +1,22 @@
+test_allocation_coverage_blocked (test_plan_group_aware_annotation.Tests.test_allocation_coverage_blocked) ... ok
+test_allocation_is_capped (test_plan_group_aware_annotation.Tests.test_allocation_is_capped) ... ok
+test_allocation_nonempty_and_deterministic (test_plan_group_aware_annotation.Tests.test_allocation_nonempty_and_deterministic) ... ok
+test_canonical_hash_gate (test_plan_group_aware_annotation.Tests.test_canonical_hash_gate) ... ok
+test_census_rare (test_plan_group_aware_annotation.Tests.test_census_rare) ... ok
+test_co_residence (test_plan_group_aware_annotation.Tests.test_co_residence) ... ok
+test_conservation (test_plan_group_aware_annotation.Tests.test_conservation) ... ok
+test_diagnostic_separate (test_plan_group_aware_annotation.Tests.test_diagnostic_separate) ... ok
+test_dominant_must_not_be_candidate (test_plan_group_aware_annotation.Tests.test_dominant_must_not_be_candidate) ... ok
+test_duplicate_integrity (test_plan_group_aware_annotation.Tests.test_duplicate_integrity) ... ok
+test_frame_gate (test_plan_group_aware_annotation.Tests.test_frame_gate) ... ok
+test_mixed_stratum (test_plan_group_aware_annotation.Tests.test_mixed_stratum) ... ok
+test_no_message_export (test_plan_group_aware_annotation.Tests.test_no_message_export) ... ok
+test_output_protected (test_plan_group_aware_annotation.Tests.test_output_protected) ... ok
+test_pipeline (test_plan_group_aware_annotation.Tests.test_pipeline) ... ok
+test_prior_hash_gate (test_plan_group_aware_annotation.Tests.test_prior_hash_gate) ... ok
+test_unused_budget_not_transferred (test_plan_group_aware_annotation.Tests.test_unused_budget_not_transferred) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.031s
+
+OK

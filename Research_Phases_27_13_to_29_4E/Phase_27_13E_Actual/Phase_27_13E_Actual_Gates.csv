@@ -1,0 +1,11 @@
+﻿gate,status,evidence
+Windows software tests,PASS,13/13 synthetic fixtures
+Archive identity vs local prior hashes and canonical counts,PASS,Both reported MATCH
+Local keyword group audit,PASS,441 rows; 438 exact groups; 361 coarse groups
+Exact candidate-group conflict screening,PASS,438 provisional groups; none quarantined by rule
+Independent publisher version identity,PENDING,No publisher reference CSV supplied
+Record-level authenticity and timestamps,PENDING,Source claims only; collection time fields absent from both checked schemas
+Rights/privacy review,PENDING,No verified clearance
+Private locators,NOT_REQUESTED,No locator map or packets generated
+Independent gold labels and metrics,ZERO,Not measured
+Public release,NOT_AUTHORIZED,No public GitHub changes

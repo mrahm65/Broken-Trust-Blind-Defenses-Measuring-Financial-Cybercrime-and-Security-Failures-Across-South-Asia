@@ -1,0 +1,10 @@
+{
+  "input_file": "Phase_27_13K_Input_Aggregate.json",
+  "sha256": "499080324ee9098d9398b6a69b9058202015e82bbbf384e866f245f35f277365",
+  "status": "FULL_AGGREGATE_AND_CONSOLE_RECONCILED",
+  "pool_summaries_matched": 3,
+  "co_residence_counts_matched": 7,
+  "stratum_allocations_verified": 19,
+  "source_dataset_independently_rerun": false,
+  "operational_approval_verified": false
+}

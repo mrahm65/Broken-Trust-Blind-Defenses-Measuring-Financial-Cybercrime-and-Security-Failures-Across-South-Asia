@@ -1,0 +1,5 @@
+pool,known_reference_groups,proposed_group_budget,maximum_possible_planned_groups,notes
+locked,361,50,50,Subject to coverage gate
+expanded_only_new_group,9,10,9,Do not shift unspent slots
+nonkeyword_only_excluding_dominant,6955,60,60,Not verified legitimate
+diagnostic_dominant,1,1,1,Five distinct exact keys proposed within one group; separate diagnostic

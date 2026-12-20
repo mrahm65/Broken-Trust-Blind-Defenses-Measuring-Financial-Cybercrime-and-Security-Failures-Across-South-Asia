@@ -1,0 +1,5 @@
+﻿country,field_year,variable,publisher_sample_rows,yes,no,dont_know,missing_or_not_asked,source_url,interpretation
+India,2024,con21,3000,219,1926,0,855,https://microdata.worldbank.org/catalog/7916/data-dictionary,Publisher unweighted counts; NOT local extraction or country prevalence; confirm exact coding and universe
+Pakistan,2024,con21,1000,158,517,5,320,https://microdata.worldbank.org/catalog/7961/data-dictionary,Publisher unweighted counts; NOT local extraction or country prevalence; confirm exact coding and universe
+Nepal,2024,con21,1000,60,761,2,177,https://microdata.worldbank.org/catalog/7952/data-dictionary,Publisher unweighted counts; NOT local extraction or country prevalence; confirm exact coding and universe
+Sri Lanka,2024,con21,1000,28,735,0,237,https://microdata.worldbank.org/catalog/7979/data-dictionary,Publisher unweighted counts; NOT local extraction or country prevalence; confirm exact coding and universe

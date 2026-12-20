@@ -1,0 +1,7 @@
+dataset,selected_view,rows,unique_normalized_nonempty_messages,rows_with_brand_keyword,keyword_row_percent,rows_minus_unique,source_labels,limitation
+FSD,canonical,523,519,10,1.912,4,scam:310;ham:213,Source-provided labels; inspect provenance
+BTTC,canonical,10283,10262,431,4.1914,21,PROMO:3695;HAM:3904;SPAM:2684,Spam is not equivalent to confirmed fraud; channel bias in earlier audit
+BengaliSMS,full_dataset.csv,7005,6996,517,7.3804,9,smish:2809;normal:2488;promo:1708,Translated/parallel language variants flagged in prior audit
+Bangalabarta,clean,1205,1205,77,6.39,0,smish:520;promo:246;normal:439,Entire dataset-level normalized fingerprint union overlaps BengaliSMS
+Bangalabarta,raw variant,2772,1205,127,4.5815,1567,smish:924;promo:924;normal:924,Overlapping variant; do not add to clean population
+BanglaPhish,MASTER,6000,5416,774,12.9,584,scam:3000;legitimate:3000,Synthetic according to prior audit; do not present as observed victim messages

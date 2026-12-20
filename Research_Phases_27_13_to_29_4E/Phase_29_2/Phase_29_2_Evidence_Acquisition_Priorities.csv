@@ -1,0 +1,7 @@
+priority,stream,needed_evidence,current_state,allowed_next_step,stop_condition
+P1,Documentary and prospective episodes,Original or authorized archived artifact with provenance time and legitimate observer access,UNVERIFIED_FOR_MEASUREMENT,Design synthetic evidence schema and check existing aggregate inventory,No real draw until scope and provenance verified
+P2,Matched legitimate workflows,Verified eligible legitimate counterpart matched on channel payment mechanism language and time where possible,MISSING_OR_UNVERIFIED,Design matching variables and exclusion rules,Do not use source ham as gold payment negative
+P3,Permission and annotation,Confirmed study scope reviewer capacity adjudicator calibration exclusion pilot approval,PENDING,Review existing documented scope and plan without drawing,Do not record approval without evidence
+P4,Country and source provenance,Independently established collection geography and lineage when feasible,ARCHIVE_COUNTRY_ONLY,Keep source-family caveat,No national prevalence claims
+P5,Existing SMS corpus,Group-aware weak role sources and dependency structure,ACTUAL_AGGREGATE_AVAILABLE,Use for feasibility and later approved language stress tests,Do not substitute corpus for episode ground truth
+P6,Actual provider or actor telemetry,Lawful authorized timestamped decision evidence,NOT_AVAILABLE_AS_MEASURED,Assess feasibility of permission or mock study,No live sensitive collection or production probing

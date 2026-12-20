@@ -1,0 +1,145 @@
+{
+  "status": "SYNTHETIC_REVIEW_QA_COMPLETE",
+  "synthetic_item_pairs": 124,
+  "synthetic_initial_decisions": 248,
+  "synthetic_adjudication_queue_items": 33,
+  "synthetic_agreement_by_role": {
+    "DIAGNOSTIC": {
+      "relevance": {
+        "paired_reviews": 5,
+        "agreements": 5,
+        "disagreements": 0,
+        "percent_agreement": 100.0,
+        "cohens_kappa": 1.0,
+        "reviewer_a_counts": {
+          "MFS_RELEVANT": 4,
+          "UNCERTAIN": 1
+        },
+        "reviewer_b_counts": {
+          "MFS_RELEVANT": 4,
+          "UNCERTAIN": 1
+        }
+      },
+      "intent_all": {
+        "paired_reviews": 5,
+        "agreements": 5,
+        "disagreements": 0,
+        "percent_agreement": 100.0,
+        "cohens_kappa": 1.0,
+        "reviewer_a_counts": {
+          "SCAM_INDICATED": 3,
+          "UNRESOLVED": 2
+        },
+        "reviewer_b_counts": {
+          "SCAM_INDICATED": 3,
+          "UNRESOLVED": 2
+        }
+      },
+      "intent_both_relevant": {
+        "paired_reviews": 4,
+        "agreements": 4,
+        "disagreements": 0,
+        "percent_agreement": 100.0,
+        "cohens_kappa": 1.0,
+        "reviewer_a_counts": {
+          "SCAM_INDICATED": 3,
+          "UNRESOLVED": 1
+        },
+        "reviewer_b_counts": {
+          "SCAM_INDICATED": 3,
+          "UNRESOLVED": 1
+        }
+      },
+      "evidence_sufficiency": {
+        "paired_reviews": 5,
+        "agreements": 5,
+        "disagreements": 0,
+        "percent_agreement": 100.0,
+        "cohens_kappa": 1.0,
+        "reviewer_a_counts": {
+          "SUFFICIENT": 4,
+          "INSUFFICIENT": 1
+        },
+        "reviewer_b_counts": {
+          "SUFFICIENT": 4,
+          "INSUFFICIENT": 1
+        }
+      },
+      "items_needing_adjudication": 2
+    },
+    "PRIMARY": {
+      "relevance": {
+        "paired_reviews": 119,
+        "agreements": 119,
+        "disagreements": 0,
+        "percent_agreement": 100.0,
+        "cohens_kappa": 1.0,
+        "reviewer_a_counts": {
+          "MFS_RELEVANT": 100,
+          "UNCERTAIN": 10,
+          "NOT_MFS": 9
+        },
+        "reviewer_b_counts": {
+          "MFS_RELEVANT": 100,
+          "UNCERTAIN": 10,
+          "NOT_MFS": 9
+        }
+      },
+      "intent_all": {
+        "paired_reviews": 119,
+        "agreements": 105,
+        "disagreements": 14,
+        "percent_agreement": 88.2353,
+        "cohens_kappa": 0.741465,
+        "reviewer_a_counts": {
+          "UNRESOLVED": 17,
+          "SCAM_INDICATED": 93,
+          "OUT_OF_SCOPE": 9
+        },
+        "reviewer_b_counts": {
+          "UNRESOLVED": 17,
+          "SCAM_INDICATED": 79,
+          "NON_SCAM_INDICATED": 14,
+          "OUT_OF_SCOPE": 9
+        }
+      },
+      "intent_both_relevant": {
+        "paired_reviews": 100,
+        "agreements": 86,
+        "disagreements": 14,
+        "percent_agreement": 86.0,
+        "cohens_kappa": 0.462366,
+        "reviewer_a_counts": {
+          "UNRESOLVED": 7,
+          "SCAM_INDICATED": 93
+        },
+        "reviewer_b_counts": {
+          "UNRESOLVED": 7,
+          "SCAM_INDICATED": 79,
+          "NON_SCAM_INDICATED": 14
+        }
+      },
+      "evidence_sufficiency": {
+        "paired_reviews": 119,
+        "agreements": 119,
+        "disagreements": 0,
+        "percent_agreement": 100.0,
+        "cohens_kappa": 1.0,
+        "reviewer_a_counts": {
+          "SUFFICIENT": 109,
+          "INSUFFICIENT": 10
+        },
+        "reviewer_b_counts": {
+          "SUFFICIENT": 109,
+          "INSUFFICIENT": 10
+        }
+      },
+      "items_needing_adjudication": 31
+    }
+  },
+  "human_decisions": 0,
+  "gold_labels": 0,
+  "reviewer_independence_verified": false,
+  "actual_review_packets_created": false,
+  "release_authorized": false
+}

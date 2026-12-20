@@ -1,0 +1,10 @@
+﻿gate,status,evidence_or_limit
+local_capacity_run,PASS_REPORTED,All 6 quotas supported by conservative bounds
+upstream_input,HASH_REPORTED,722b2d86e095a73462775b8cf2120a84cfca7f4f925d408a059d6a93a6c71d62
+synthetic_validation,PASS_REPORTED,11 tests on researcher laptop
+exact_frame_enumeration,PENDING,Next aggregate-only frame reconstruction; bounds do not identify membership
+independent_gold,PENDING,0 independent gold labels
+pilot_approval,PENDING,pilot_approved=false; aggregate authorization is distinct
+sample_and_reviewer_packets,NOT_CREATED,No samples or packets or assignments
+training_and_metrics,NOT_PERFORMED,Zero metrics
+release,NOT_AUTHORIZED,Private aggregate

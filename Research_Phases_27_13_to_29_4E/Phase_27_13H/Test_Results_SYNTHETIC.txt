@@ -1,0 +1,18 @@
+test_expansion_not_in_objective (test_optimize_group_partitions.Tests.test_expansion_not_in_objective) ... ok
+test_group_count_conserved (test_optimize_group_partitions.Tests.test_group_count_conserved) ... ok
+test_integrity_gate (test_optimize_group_partitions.Tests.test_integrity_gate) ... ok
+test_large_group_lower_bound (test_optimize_group_partitions.Tests.test_large_group_lower_bound) ... ok
+test_no_keyword_stratum (test_optimize_group_partitions.Tests.test_no_keyword_stratum) ... ok
+test_no_raw_message_export (test_optimize_group_partitions.Tests.test_no_raw_message_export) ... ok
+test_pipeline (test_optimize_group_partitions.Tests.test_pipeline) ... ok
+test_prior_count_gate (test_optimize_group_partitions.Tests.test_prior_count_gate) ... ok
+test_refine_does_not_move_group_partially (test_optimize_group_partitions.Tests.test_refine_does_not_move_group_partially) ... ok
+test_refinement_non_regression (test_optimize_group_partitions.Tests.test_refinement_non_regression) ... ok
+test_reproducibility (test_optimize_group_partitions.Tests.test_reproducibility) ... ok
+test_sparse_group_support (test_optimize_group_partitions.Tests.test_sparse_group_support) ... ok
+test_zero_crossing_all_methods (test_optimize_group_partitions.Tests.test_zero_crossing_all_methods) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.014s
+
+OK

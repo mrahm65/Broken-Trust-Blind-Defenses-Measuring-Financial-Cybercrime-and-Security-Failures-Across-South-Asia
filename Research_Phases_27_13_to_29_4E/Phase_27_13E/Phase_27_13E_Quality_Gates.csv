@@ -1,0 +1,11 @@
+gate,status,evidence
+Previous phase documentation extraction,USER_CONFIRMED,9 files listed by researcher
+Software synthetic tests,PASS,13 tests
+Local hash and count reconciliation,PENDING,Run on researcher laptop
+Actual candidate exact and coarse groups,PENDING,No new counts before real run
+Publisher version identity,PENDING,Compare authorized source and verify origin
+Rights and privacy,PENDING,Actual clearance record required
+Private locators,NOT_CREATED,Explicit real authorization and attestation required
+Independent human review,NOT_STARTED,Separate privacy-minimized blind evidence required
+Gold labels and model metrics,0,Not a validated benchmark
+Public GitHub release,NOT_AUTHORIZED,Do not publish restricted outputs

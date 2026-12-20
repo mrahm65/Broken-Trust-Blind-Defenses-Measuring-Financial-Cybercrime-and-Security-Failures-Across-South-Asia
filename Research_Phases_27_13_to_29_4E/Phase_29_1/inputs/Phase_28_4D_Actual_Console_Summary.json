@@ -1,0 +1,207 @@
+{
+  "phase": "D8.2D.28.4D",
+  "classification": "RESTRICTED_INTERNAL_AGGREGATE",
+  "status": "PRIMARY_FRAME_COUNTS_RECONSTRUCTED_NO_DRAW",
+  "previous_aggregates_reconciled": true,
+  "global_exact_groups": 23752,
+  "global_coarse_groups": 19966,
+  "cross_country_coarse_groups": 297,
+  "exclusive_attrition_exact_groups": {
+    "multiple_reported_roles": 588,
+    "single_role_cross_country_coarse_group": 202,
+    "single_role_country_exclusive_coarse_group": 22962
+  },
+  "mixed_retained_coarse_groups_by_country": {
+    "Bangladesh": 17,
+    "India": 6,
+    "Pakistan": 0
+  },
+  "pure_retained_support_all_roles": [
+    {
+      "archive_country": "Bangladesh",
+      "reported_role": "REPORTED_NONSPAM_OR_NORMAL",
+      "pure_retained_coarse_groups": 1672,
+      "retained_exact_members_in_pure_groups": 4074
+    },
+    {
+      "archive_country": "Bangladesh",
+      "reported_role": "REPORTED_PROMOTION",
+      "pure_retained_coarse_groups": 2878,
+      "retained_exact_members_in_pure_groups": 3667
+    },
+    {
+      "archive_country": "Bangladesh",
+      "reported_role": "REPORTED_GENERIC_SPAM",
+      "pure_retained_coarse_groups": 2535,
+      "retained_exact_members_in_pure_groups": 2661
+    },
+    {
+      "archive_country": "Bangladesh",
+      "reported_role": "REPORTED_FRAUD_OR_SMISHING_CANDIDATE",
+      "pure_retained_coarse_groups": 309,
+      "retained_exact_members_in_pure_groups": 309
+    },
+    {
+      "archive_country": "Bangladesh",
+      "reported_role": "REPORTED_MIXED_SPAM_SCAM_CANDIDATE",
+      "pure_retained_coarse_groups": 0,
+      "retained_exact_members_in_pure_groups": 0
+    },
+    {
+      "archive_country": "India",
+      "reported_role": "REPORTED_NONSPAM_OR_NORMAL",
+      "pure_retained_coarse_groups": 6185,
+      "retained_exact_members_in_pure_groups": 6199
+    },
+    {
+      "archive_country": "India",
+      "reported_role": "REPORTED_PROMOTION",
+      "pure_retained_coarse_groups": 0,
+      "retained_exact_members_in_pure_groups": 0
+    },
+    {
+      "archive_country": "India",
+      "reported_role": "REPORTED_GENERIC_SPAM",
+      "pure_retained_coarse_groups": 956,
+      "retained_exact_members_in_pure_groups": 1031
+    },
+    {
+      "archive_country": "India",
+      "reported_role": "REPORTED_FRAUD_OR_SMISHING_CANDIDATE",
+      "pure_retained_coarse_groups": 200,
+      "retained_exact_members_in_pure_groups": 253
+    },
+    {
+      "archive_country": "India",
+      "reported_role": "REPORTED_MIXED_SPAM_SCAM_CANDIDATE",
+      "pure_retained_coarse_groups": 93,
+      "retained_exact_members_in_pure_groups": 94
+    },
+    {
+      "archive_country": "Pakistan",
+      "reported_role": "REPORTED_NONSPAM_OR_NORMAL",
+      "pure_retained_coarse_groups": 2335,
+      "retained_exact_members_in_pure_groups": 2335
+    },
+    {
+      "archive_country": "Pakistan",
+      "reported_role": "REPORTED_PROMOTION",
+      "pure_retained_coarse_groups": 1176,
+      "retained_exact_members_in_pure_groups": 1177
+    },
+    {
+      "archive_country": "Pakistan",
+      "reported_role": "REPORTED_GENERIC_SPAM",
+      "pure_retained_coarse_groups": 0,
+      "retained_exact_members_in_pure_groups": 0
+    },
+    {
+      "archive_country": "Pakistan",
+      "reported_role": "REPORTED_FRAUD_OR_SMISHING_CANDIDATE",
+      "pure_retained_coarse_groups": 876,
+      "retained_exact_members_in_pure_groups": 1083
+    },
+    {
+      "archive_country": "Pakistan",
+      "reported_role": "REPORTED_MIXED_SPAM_SCAM_CANDIDATE",
+      "pure_retained_coarse_groups": 0,
+      "retained_exact_members_in_pure_groups": 0
+    }
+  ],
+  "primary_strata": [
+    {
+      "archive_country": "Bangladesh",
+      "reported_role": "REPORTED_NONSPAM_OR_NORMAL",
+      "pure_retained_coarse_groups": 1672,
+      "retained_exact_members_in_pure_groups": 4074,
+      "proposed_quota": 20,
+      "group_selection_probability_if_approved": "20/1672"
+    },
+    {
+      "archive_country": "Bangladesh",
+      "reported_role": "REPORTED_FRAUD_OR_SMISHING_CANDIDATE",
+      "pure_retained_coarse_groups": 309,
+      "retained_exact_members_in_pure_groups": 309,
+      "proposed_quota": 20,
+      "group_selection_probability_if_approved": "20/309"
+    },
+    {
+      "archive_country": "India",
+      "reported_role": "REPORTED_NONSPAM_OR_NORMAL",
+      "pure_retained_coarse_groups": 6185,
+      "retained_exact_members_in_pure_groups": 6199,
+      "proposed_quota": 20,
+      "group_selection_probability_if_approved": "20/6185"
+    },
+    {
+      "archive_country": "India",
+      "reported_role": "REPORTED_FRAUD_OR_SMISHING_CANDIDATE",
+      "pure_retained_coarse_groups": 200,
+      "retained_exact_members_in_pure_groups": 253,
+      "proposed_quota": 20,
+      "group_selection_probability_if_approved": "20/200"
+    },
+    {
+      "archive_country": "Pakistan",
+      "reported_role": "REPORTED_NONSPAM_OR_NORMAL",
+      "pure_retained_coarse_groups": 2335,
+      "retained_exact_members_in_pure_groups": 2335,
+      "proposed_quota": 20,
+      "group_selection_probability_if_approved": "20/2335"
+    },
+    {
+      "archive_country": "Pakistan",
+      "reported_role": "REPORTED_FRAUD_OR_SMISHING_CANDIDATE",
+      "pure_retained_coarse_groups": 876,
+      "retained_exact_members_in_pure_groups": 1083,
+      "proposed_quota": 20,
+      "group_selection_probability_if_approved": "20/876"
+    }
+  ],
+  "primary_frame_sha256": "a20567be6f122203b27ecc18f4ee2354df34c60df0594c7fbab9b6d2a554e8ec",
+  "proposed_group_budget": 120,
+  "pilot_approved": false,
+  "prior_pilot_overlap_verified": false,
+  "independent_gold_labels": 0,
+  "samples_drawn": false,
+  "reviewer_packets_created": false,
+  "split_assignments_exported": false,
+  "model_training": false,
+  "metrics": 0,
+  "release_authorized": false,
+  "evidence": "Researcher-uploaded actual laptop console transcript; aggregates and quotas reconciled here, not a separate raw-record rerun.",
+  "input_sha256": {
+    "Pasted text(20261220-074004).txt": "3f848c745ab40405e9571623919ac7e17eaef91b974a8ef7862b2088f37c1ecf",
+    "Phase_28_4C_Actual_Console_Summary.json": "27153bd73ff40f3861e9c089b378f94ccd75bb619fff569a185fd868c27b7a6c",
+    "Phase_28_4B_Actual_Console_Summary.json": "c90646954ddebc9561ed87eafd7d319e581c74c4c50f4d467e09746fa73846db"
+  },
+  "derived_aggregate_reconciliation": {
+    "pure_retained_coarse_groups_all_roles": 19215,
+    "exact_members_in_pure_retained_coarse_groups_all_roles": 22883,
+    "primary_coarse_groups": 11577,
+    "primary_retained_exact_members": 14253,
+    "mixed_retained_coarse_groups": 23,
+    "exact_members_in_mixed_retained_coarse_groups": 79,
+    "proposed_initial_dual_ratings": 240,
+    "country_reconciliation": {
+      "Bangladesh": {
+        "pure_retained_coarse_groups": 7394,
+        "exact_members_in_pure_coarse_groups": 10711,
+        "mixed_retained_coarse_groups": 17,
+        "exact_members_in_mixed_retained_coarse_groups": 67
+      },
+      "India": {
+        "pure_retained_coarse_groups": 7434,
+        "exact_members_in_pure_coarse_groups": 7577,
+        "mixed_retained_coarse_groups": 6,
+        "exact_members_in_mixed_retained_coarse_groups": 12
+      },
+      "Pakistan": {
+        "pure_retained_coarse_groups": 4387,
+        "exact_members_in_pure_coarse_groups": 4595,
+        "mixed_retained_coarse_groups": 0,
+        "exact_members_in_mixed_retained_coarse_groups": 0
+      }
+    }
+  }
+}

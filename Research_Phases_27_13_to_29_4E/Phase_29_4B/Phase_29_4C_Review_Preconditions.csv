@@ -1,0 +1,10 @@
+step,required_evidence,status
+1,Case-hinted local file metadata inventory,PREPARED_NOT_RUN
+2,Independent confirmation that held bytes are original related artifacts,UNVERIFIED
+3,Episode linkage and artifact provenance integrity,UNVERIFIED
+4,Decision endpoint and event interval,UNVERIFIED
+5,Historical actor access and predecision availability,UNVERIFIED
+6,Independent reference outcome and matched legitimate workflow,UNVERIFIED
+7,Approved annotation scope and reviewer/adjudicator availability,PENDING
+8,Prior calibration overlap resolved and actual pilot approved,PENDING
+9,Public sharing approval for specific artifacts,NOT_AUTHORIZED

@@ -1,0 +1,7 @@
+rule,groups,largest_group_rows,reference_pairs_separated_pct
+reference,1,2174,0.0
+typed_both,1,2174,0.0
+preserve_urls,1,2174,0.0
+preserve_numbers,2174,1,100.0
+preserve_digit_lengths,10,1130,62.4481
+exact,2174,1,100.0

@@ -1,0 +1,234 @@
+{
+  "phase": "D8.2D.28.3F",
+  "classification": "RESTRICTED_INTERNAL_AGGREGATE",
+  "evidence": "Researcher-pasted actual console output, not independently reprocessed raw data or original aggregate file",
+  "status": "FIVE_SOURCE_ACTUAL_SUBSET_COMPLETE",
+  "source_profiles": [
+    {
+      "source": "BD_BTTC",
+      "rows": 10283,
+      "source_label_counts": {
+        "promo": 3695,
+        "ham": 3904,
+        "spam": 2684
+      },
+      "exact_normalized_groups": 10262,
+      "exact_duplicate_excess_rows": 21,
+      "exact_groups_with_multiple_source_labels": 1,
+      "typed_coarse_groups": 6897,
+      "typed_coarse_groups_with_multiple_exact_keys": 547,
+      "largest_typed_coarse_group_rows": 2174,
+      "blank_text_rows": 0,
+      "nonempty_rows": 10283
+    },
+    {
+      "source": "BD_FSD",
+      "rows": 523,
+      "source_label_counts": {
+        "scam": 310,
+        "ham": 213
+      },
+      "exact_normalized_groups": 519,
+      "exact_duplicate_excess_rows": 4,
+      "exact_groups_with_multiple_source_labels": 0,
+      "typed_coarse_groups": 517,
+      "typed_coarse_groups_with_multiple_exact_keys": 2,
+      "largest_typed_coarse_group_rows": 3,
+      "blank_text_rows": 0,
+      "nonempty_rows": 523
+    },
+    {
+      "source": "IN02",
+      "rows": 2272,
+      "source_label_counts": {
+        "spam": 895,
+        "ham": 1377
+      },
+      "exact_normalized_groups": 2261,
+      "exact_duplicate_excess_rows": 10,
+      "exact_groups_with_multiple_source_labels": 0,
+      "typed_coarse_groups": 2173,
+      "typed_coarse_groups_with_multiple_exact_keys": 48,
+      "largest_typed_coarse_group_rows": 12,
+      "blank_text_rows": 1,
+      "nonempty_rows": 2271
+    },
+    {
+      "source": "IN03",
+      "rows": 5971,
+      "source_label_counts": {
+        "ham": 4844,
+        "smishing": 638,
+        "spam": 489
+      },
+      "exact_normalized_groups": 5831,
+      "exact_duplicate_excess_rows": 140,
+      "exact_groups_with_multiple_source_labels": 34,
+      "typed_coarse_groups": 5723,
+      "typed_coarse_groups_with_multiple_exact_keys": 54,
+      "largest_typed_coarse_group_rows": 8,
+      "blank_text_rows": 0,
+      "nonempty_rows": 5971
+    },
+    {
+      "source": "IN04",
+      "rows": 2267,
+      "source_label_counts": {
+        "spam": 745,
+        "ham": 1522
+      },
+      "exact_normalized_groups": 2053,
+      "exact_duplicate_excess_rows": 214,
+      "exact_groups_with_multiple_source_labels": 0,
+      "typed_coarse_groups": 1987,
+      "typed_coarse_groups_with_multiple_exact_keys": 31,
+      "largest_typed_coarse_group_rows": 27,
+      "blank_text_rows": 0,
+      "nonempty_rows": 2267
+    }
+  ],
+  "pairwise_overlap": [
+    {
+      "source_a": "BD_BTTC",
+      "source_b": "BD_FSD",
+      "shared_exact_normalized_groups": 0,
+      "shared_typed_coarse_groups": 0,
+      "shared_typed_coarse_groups_without_shared_exact_key": 0,
+      "shared_exact_groups_with_different_source_label_sets": 0
+    },
+    {
+      "source_a": "BD_BTTC",
+      "source_b": "IN02",
+      "shared_exact_normalized_groups": 0,
+      "shared_typed_coarse_groups": 0,
+      "shared_typed_coarse_groups_without_shared_exact_key": 0,
+      "shared_exact_groups_with_different_source_label_sets": 0
+    },
+    {
+      "source_a": "BD_BTTC",
+      "source_b": "IN03",
+      "shared_exact_normalized_groups": 0,
+      "shared_typed_coarse_groups": 0,
+      "shared_typed_coarse_groups_without_shared_exact_key": 0,
+      "shared_exact_groups_with_different_source_label_sets": 0
+    },
+    {
+      "source_a": "BD_BTTC",
+      "source_b": "IN04",
+      "shared_exact_normalized_groups": 0,
+      "shared_typed_coarse_groups": 0,
+      "shared_typed_coarse_groups_without_shared_exact_key": 0,
+      "shared_exact_groups_with_different_source_label_sets": 0
+    },
+    {
+      "source_a": "BD_FSD",
+      "source_b": "IN02",
+      "shared_exact_normalized_groups": 0,
+      "shared_typed_coarse_groups": 0,
+      "shared_typed_coarse_groups_without_shared_exact_key": 0,
+      "shared_exact_groups_with_different_source_label_sets": 0
+    },
+    {
+      "source_a": "BD_FSD",
+      "source_b": "IN03",
+      "shared_exact_normalized_groups": 2,
+      "shared_typed_coarse_groups": 2,
+      "shared_typed_coarse_groups_without_shared_exact_key": 0,
+      "shared_exact_groups_with_different_source_label_sets": 0
+    },
+    {
+      "source_a": "BD_FSD",
+      "source_b": "IN04",
+      "shared_exact_normalized_groups": 0,
+      "shared_typed_coarse_groups": 0,
+      "shared_typed_coarse_groups_without_shared_exact_key": 0,
+      "shared_exact_groups_with_different_source_label_sets": 0
+    },
+    {
+      "source_a": "IN02",
+      "source_b": "IN03",
+      "shared_exact_normalized_groups": 0,
+      "shared_typed_coarse_groups": 0,
+      "shared_typed_coarse_groups_without_shared_exact_key": 0,
+      "shared_exact_groups_with_different_source_label_sets": 0
+    },
+    {
+      "source_a": "IN02",
+      "source_b": "IN04",
+      "shared_exact_normalized_groups": 2052,
+      "shared_typed_coarse_groups": 1986,
+      "shared_typed_coarse_groups_without_shared_exact_key": 0,
+      "shared_exact_groups_with_different_source_label_sets": 0
+    },
+    {
+      "source_a": "IN03",
+      "source_b": "IN04",
+      "shared_exact_normalized_groups": 0,
+      "shared_typed_coarse_groups": 0,
+      "shared_typed_coarse_groups_without_shared_exact_key": 0,
+      "shared_exact_groups_with_different_source_label_sets": 0
+    }
+  ],
+  "hash_matched_sources": 7,
+  "sources_profiled_for_overlap": 5,
+  "pairs_actually_compared": 10,
+  "possible_pairs_all_seven": 21,
+  "not_run": [
+    "IN01",
+    "PK01"
+  ],
+  "in03_publisher_comparison": {
+    "bytes": 595987,
+    "source_reported_sha256": "649844f1c62a6b27e145eaf17a65f7010c56c390e11a794ea8329993a05ba71e",
+    "status": "RESEARCHER_REPORTED_FRESH_COPY_MATCH_TO_PRIOR_AUDITED_MEMBER_DIGEST",
+    "publisher_reference": "https://doi.org/10.17632/f45bkkt8pr.1"
+  },
+  "derived_totals": {
+    "rows": 21316,
+    "blank_text_rows": 1,
+    "nonempty_rows": 21315,
+    "within_source_duplicate_excess_rows": 389,
+    "sum_source_exact_normalized_groups": 20926,
+    "distinct_exact_normalized_groups_across_five": 18872,
+    "total_duplicate_excess_nonempty_rows_across_five": 2443,
+    "distinct_typed_coarse_groups_across_five": 15309,
+    "within_source_exact_conflict_groups": 35
+  },
+  "no_new_gold_labels": true,
+  "samples_drawn": false,
+  "model_training": false,
+  "metrics": 0,
+  "release_authorized": false,
+  "in04_publisher_comparison": {
+    "bytes": 238896,
+    "source_reported_sha256": "e6a28126d1c4ec9d805a10cd89f2de2bb63650532102e9f35ab05c909c3a79f3",
+    "status": "RESEARCHER_REPORTED_FRESH_COPY_MATCH_TO_PRIOR_AUDITED_MEMBER_DIGEST",
+    "publisher_reference": "https://github.com/junioralive/india-spam-sms-classification",
+    "rights": "Repository MIT license reported; applicable upstream rights and local operational authority researcher-attested, not independently verified"
+  },
+  "pairs_not_run_count": 11,
+  "source_country_scope": "Two archive-country designations, Bangladesh and India; not independently verified message origin or geographic representativeness.",
+  "authorization_evidence": "Five sources confirmed by researcher for offline aggregate overlap only; no independently inspected institutional clearance or release approval.",
+  "previous_supplement_console_summary_sha256": "c16825b968b30ac9aaa4ce879f4974f4853a22df8e624c76a1919783ebfdfbf6",
+  "in02_publisher_comparison": {
+    "bytes_expected_from_prior_inventory": 255834,
+    "source_reported_sha256": "b1d78936cc18c0251d2f865f7ce190e9caccbb0164489624ba7507bc80303901",
+    "status": "RESEARCHER_REPORTED_FRESH_COPY_AND_REGISTERED_COPY_MATCH_TO_PRIOR_AUDITED_MEMBER_DIGEST",
+    "publisher_reference": "https://huggingface.co/datasets/anmolshrivastav/scam-ham-india",
+    "rights": "Apache 2.0 declared; upstream permissions and institutional scope researcher-attested, not independently verified",
+    "origin": "Publisher describes real and synthetic examples; row-level authenticity unresolved"
+  },
+  "in02_in04_overlap_diagnostic": {
+    "shared_exact": 2052,
+    "IN02_exact_coverage_pct": 90.756303,
+    "IN04_exact_coverage_pct": 99.951291,
+    "exact_jaccard_pct": 90.71618,
+    "union_exact_groups": 2262,
+    "IN02_only_exact_groups": 209,
+    "IN04_only_exact_groups": 1,
+    "shared_typed_coarse": 1986,
+    "IN02_typed_coverage_pct": 91.394386,
+    "IN04_typed_coverage_pct": 99.949673,
+    "union_typed_coarse_groups": 2174
+  }
+}

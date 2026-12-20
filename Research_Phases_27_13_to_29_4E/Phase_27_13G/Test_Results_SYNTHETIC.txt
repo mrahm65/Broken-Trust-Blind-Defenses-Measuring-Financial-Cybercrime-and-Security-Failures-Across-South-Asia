@@ -1,0 +1,18 @@
+test_boundary_combining_marks (test_audit_candidate_sensitivity.Tests.test_boundary_combining_marks) ... ok
+test_coarse_group_partition_eliminates_coarse_crossings (test_audit_candidate_sensitivity.Tests.test_coarse_group_partition_eliminates_coarse_crossings) ... ok
+test_cross_source_conflict (test_audit_candidate_sensitivity.Tests.test_cross_source_conflict) ... ok
+test_dedup_and_expansion_counts (test_audit_candidate_sensitivity.Tests.test_dedup_and_expansion_counts) ... ok
+test_exploratory_bengali_alias (test_audit_candidate_sensitivity.Tests.test_exploratory_bengali_alias) ... ok
+test_hash_gate_blocks (test_audit_candidate_sensitivity.Tests.test_hash_gate_blocks) ... ok
+test_locked_mismatch (test_audit_candidate_sensitivity.Tests.test_locked_mismatch) ... ok
+test_locked_preservation (test_audit_candidate_sensitivity.Tests.test_locked_preservation) ... ok
+test_no_substring_rocket (test_audit_candidate_sensitivity.Tests.test_no_substring_rocket) ... ok
+test_partition_accounting (test_audit_candidate_sensitivity.Tests.test_partition_accounting) ... ok
+test_real_pipeline_synthetic_fixture (test_audit_candidate_sensitivity.Tests.test_real_pipeline_synthetic_fixture) ... ok
+test_unique_row_partition_vs_grouping (test_audit_candidate_sensitivity.Tests.test_unique_row_partition_vs_grouping) ... ok
+test_wrong_expected_frame_blocks (test_audit_candidate_sensitivity.Tests.test_wrong_expected_frame_blocks) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.009s
+
+OK

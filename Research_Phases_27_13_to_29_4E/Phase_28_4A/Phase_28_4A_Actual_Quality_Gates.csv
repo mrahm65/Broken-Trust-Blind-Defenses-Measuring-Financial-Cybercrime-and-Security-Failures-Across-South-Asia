@@ -1,0 +1,11 @@
+﻿gate,status,evidence_or_limitation
+seven_source_coverage,PASS_REPORTED,Seven sources; 21 comparisons
+prior_profile_pair_union_reconciliation,PASS_REPORTED_AND_AGGREGATE_CHECK,User transcript; aggregate tables reconciled against 28.3H and 28.3I
+crosswalk_conservation,PASS,"30,720 rows; 23,752 exact groups"
+provisional_roles,COMPLETE_PROVISIONAL,Native labels preserved separately; no independent truth
+multi_role_quarantine,PROPOSED,588 exact groups excluded from proposed single-role feasibility pool
+independent_adjudication,PENDING,0 independent gold labels
+country_holdout,SYNTHETIC_VALIDATION_ONLY,Actual feasibility not run
+sample_draw,NOT_PERFORMED,No row selection or reviewer packets
+model_training_and_metrics,NOT_PERFORMED,No detection performance
+public_release,NOT_AUTHORIZED,Restricted internal aggregate; review before any release

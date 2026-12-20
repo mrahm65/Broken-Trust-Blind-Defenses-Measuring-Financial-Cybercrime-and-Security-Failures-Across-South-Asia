@@ -1,0 +1,26 @@
+{
+  "phase": "D8.2D.27.13H",
+  "prior_frame_expected": [
+    10806,
+    10781,
+    7326,
+    441,
+    438,
+    361,
+    452,
+    449,
+    370
+  ],
+  "target_ratio": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "synthetic_tests_passed": 13,
+  "actual_simulation": "PENDING",
+  "human_review_deferred": true,
+  "gold_labels": 0,
+  "model_training": false,
+  "detection_metrics": 0,
+  "public_release_authorized": false
+}

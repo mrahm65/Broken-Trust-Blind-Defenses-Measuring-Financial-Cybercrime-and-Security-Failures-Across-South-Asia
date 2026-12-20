@@ -1,0 +1,5 @@
+﻿field,source_reported_value,all_BTTC_rows,keyword_rows,pct_of_431_keyword_rows
+source,sms,7684,320,74.2459
+source,telegram,2599,111,25.7541
+annotation_process,manual,996,50,11.6009
+annotation_process,annotator-reviewed,9287,381,88.3991

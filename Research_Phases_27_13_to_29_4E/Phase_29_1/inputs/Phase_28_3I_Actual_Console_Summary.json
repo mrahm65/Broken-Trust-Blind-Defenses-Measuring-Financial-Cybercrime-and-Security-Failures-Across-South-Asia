@@ -1,0 +1,92 @@
+{
+  "phase": "D8.2D.28.3I",
+  "classification": "RESTRICTED_INTERNAL_AGGREGATE",
+  "status": "SEVEN_SOURCE_AGGREGATE_UNION_RECONCILED",
+  "source_count": 7,
+  "pair_count": 21,
+  "source_profiles_and_pairs_match_28_3H": true,
+  "source_records": 30720,
+  "nonempty_records": 30719,
+  "exact": {
+    "distinct_keys": 23752,
+    "sum_per_source_keys": 29376,
+    "source_multiplicity_counts": {
+      "1": 18300,
+      "2": 5280,
+      "3": 172,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    },
+    "nonzero_triple_intersections": [
+      {
+        "sources": [
+          "BD_FSD",
+          "IN01",
+          "IN03"
+        ],
+        "shared_groups": 2
+      },
+      {
+        "sources": [
+          "IN01",
+          "IN03",
+          "PK01"
+        ],
+        "shared_groups": 170
+      }
+    ]
+  },
+  "typed_coarse": {
+    "distinct_keys": 19966,
+    "sum_per_source_keys": 25516,
+    "source_multiplicity_counts": {
+      "1": 14594,
+      "2": 5194,
+      "3": 178,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    },
+    "nonzero_triple_intersections": [
+      {
+        "sources": [
+          "BD_FSD",
+          "IN01",
+          "IN03"
+        ],
+        "shared_groups": 2
+      },
+      {
+        "sources": [
+          "IN01",
+          "IN03",
+          "PK01"
+        ],
+        "shared_groups": 176
+      }
+    ]
+  },
+  "global_nonempty_duplicate_excess": 6967,
+  "independent_gold_labels": 0,
+  "samples_drawn": false,
+  "model_training": false,
+  "metrics": 0,
+  "release_authorized": false,
+  "evidence": "Researcher-supplied actual console output, transcribed and arithmetic-checked; not an independent reprocessing of raw data by assistant.",
+  "upstream_28_3H_summary_sha256": "3e25ca108f5a003dfd68831c496888f481267b5c753d4323bb2f851504edb9b9",
+  "derived": {
+    "blank_rows": 1,
+    "within_source_duplicate_excess": 1343,
+    "cross_source_exact_membership_excess": 5624,
+    "global_nonempty_duplicate_excess_pct": 22.679775,
+    "exact_groups_multi_source": 5452,
+    "exact_groups_multi_source_pct": 22.953857,
+    "typed_coarse_groups_multi_source": 5372,
+    "pk01_exact_groups_shared_with_other_sources": 291,
+    "pk01_exact_groups_shared_pct": 5.948487,
+    "pk01_exact_groups_exclusive_to_source_within_selected_frame": 4601
+  }
+}

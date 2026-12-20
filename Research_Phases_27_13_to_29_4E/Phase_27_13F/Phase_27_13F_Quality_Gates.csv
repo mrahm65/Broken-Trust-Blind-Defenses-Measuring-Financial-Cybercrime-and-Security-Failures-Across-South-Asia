@@ -1,0 +1,8 @@
+﻿gate,status,evidence
+Publisher-copy canonical CSV byte consistency,PASS_RESEARCHER_REPORTED,2/2 exact matches
+Independent observation of publisher retrieval,NOT_PERFORMED,User-supplied local output; UTC retrieval unknown
+Rights and privacy clearance,PENDING,No local clearance reference supplied
+Private locators,NOT_CREATED,Only optional after actual authorization
+Human independent review,NOT_STARTED,Blank templates; no evidence packets
+Reviewer QA synthetic tests,PASS,10 tests
+"Gold labels, detection metrics, public release",BLOCKED,Zero labels or metrics; no release authorization

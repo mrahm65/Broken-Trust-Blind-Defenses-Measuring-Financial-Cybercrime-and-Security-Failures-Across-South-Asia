@@ -1,0 +1,12 @@
+gate,requirement,status
+J01,Pinned upstream archive digests and CRC,PENDING_LOCAL
+J02,Canonical CSV SHA256 matched Phase E/F/H,PENDING_LOCAL
+J03,"Full, locked and expanded frame reconciliation",PENDING_LOCAL
+J04,Unique BTTC ham maximum = 2174 rows,PENDING_LOCAL
+J05,Six grouping rules preserve exact duplicates and refine H key,PASS_SYNTHETIC_ONLY
+J06,Pair-count conservation and crossing invariants,PASS_SYNTHETIC_ONLY
+J07,Output new local directory outside Git; no raw message output,PASS_SYNTHETIC_ONLY
+J08,Actual dominant group analysis,PENDING_LOCAL
+J09,Independent human adjudication,DEFERRED
+J10,Rights/privacy authorization for public release,NOT_AUTHORIZED
+J11,Temporal H01 and detection performance,BLOCKED

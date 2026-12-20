@@ -1,0 +1,6 @@
+﻿design,structural_status,scientific_status,required_action
+BTTC within-source source-label experiment,PROVISIONAL_GROUP_SPLIT_SUPPORT,NOT A VERIFIED MFS FRAUD DETECTOR,Audit giant coarse key; independent relevance/intent labels and nonkeyword controls
+FSD within-source candidate three-way split,INFEASIBLE_ALL_SCAM_CANDIDATE_STRATA_NONEMPTY,NO SCAM-LABELLED CANDIDATE TEST OR VALIDATION ROWS IN REFINED SPLIT,Do not duplicate or count source labels as gold; defer quantitative MFS experiment
+FSD held out from BTTC,NO REPORTED CROSS-SOURCE EXACT/COARSE KEYS,CANDIDATE HOLDOUT ONLY 10 ROWS; LABEL TAXONOMY MISMATCH,Only descriptive or qualitative feasibility until independent common labels and adequate support
+BTTC held out from FSD,NO REPORTED CROSS-SOURCE EXACT/COARSE KEYS,FSD TRAINING CANDIDATE SET ONLY 10 ROWS,Do not claim cross-source generalization or MFS performance
+Time-matched H01 pre-harm trial,BLOCKED,NO VERIFIED TEMPORAL GROUND TRUTH OR BENIGN CONTROLS,Separate authorized historical observation and matched control evidence

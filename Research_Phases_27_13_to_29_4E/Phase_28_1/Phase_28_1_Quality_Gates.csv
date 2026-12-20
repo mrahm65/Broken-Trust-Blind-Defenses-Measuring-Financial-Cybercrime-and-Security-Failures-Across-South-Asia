@@ -1,0 +1,12 @@
+﻿gate,requirement,status,limitation
+G01,Eight reported comparison archive names recorded,COMPLETE_RESEARCHER_REPORTED_NAMES,Actual presence not rechecked
+G02,Offline audit script and unit tests,PASS_SYNTHETIC_31_TESTS,Not empirical dataset validation
+G03,"Actual archive presence, SHA256 and integrity",PENDING_LOCAL_EXECUTION,Actual hashes and statuses unknown
+G04,Actual member inventory and bounded schema profiles,PENDING_LOCAL_EXECUTION,Unsupported formats require follow-up
+G05,"Source version, citation, country coverage and authentic collection",PENDING_PHASE_28_2,Filename labels are not verified country origin
+G06,Actual data rights and privacy/institutional scope,PENDING_SOURCE_LEVEL_REVIEW,Prior reported clearance does not establish all comparison-source permissions
+G07,Source label definitions and time coverage,PENDING_SOURCE_LEVEL_REVIEW,No independent labels or historical control ground truth
+G08,"Exact file overlap, corpus lineage and near-duplicate checks",PENDING_LOCAL_EXECUTION_AND_FOLLOWUP,No merge or row-level deduplication yet
+G09,"Comparable modality, estimand and assessment plan",PENDING_SOURCE_LEVEL_REVIEW,Surveys do not supply message/URL labels
+G10,Independent human review and real detector measurements,NOT_STARTED,No metrics or actual pilot draw
+G11,Public release,NOT_AUTHORIZED,No upload of records or private inventory

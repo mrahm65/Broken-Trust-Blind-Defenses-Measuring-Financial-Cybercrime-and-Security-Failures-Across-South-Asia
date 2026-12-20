@@ -1,0 +1,23 @@
+{
+  "phase": "D8.2D.27.14.1",
+  "date": "2026-12-19",
+  "classification": "RESTRICTED_INTERNAL",
+  "status": "PUBLIC_SCREEN_COMPLETE_OPERATIONAL_CLEARANCE_PENDING",
+  "public_release_pages_checked": 2,
+  "declared_cc_by_4_versions": 2,
+  "reported_prior_canonical_csv_matches": 2,
+  "independent_new_raw_data_comparisons": 0,
+  "operational_gates_approved": 0,
+  "operational_gates_pending": 8,
+  "primary_groups_planned": 119,
+  "diagnostic_items_planned": 5,
+  "items_planned": 124,
+  "initial_reviews_planned": 248,
+  "actual_items_sampled": 0,
+  "reviewers_confirmed": false,
+  "independent_gold_labels": 0,
+  "irb_scope_confirmed": false,
+  "inquiry_sent": false,
+  "detection_metrics": 0,
+  "release_authorized": false
+}

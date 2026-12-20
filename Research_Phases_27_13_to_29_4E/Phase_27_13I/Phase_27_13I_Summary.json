@@ -1,0 +1,22 @@
+{
+  "phase": "D8.2D.27.13I",
+  "aggregate_analysis": "COMPLETED",
+  "input_27_13H_sha256": "16ee48b5d16882e9b7da307e77a9c1bd086e7f2a2f824dafdd5ac68ef094e487",
+  "all_rows": 10806,
+  "coarse_groups": 7326,
+  "refinement_moves": 18,
+  "refinement_passes": 2,
+  "dominant_BTTC_ham_key_rows": 2174,
+  "dominant_BTTC_ham_key_within_label_pct": 55.6865,
+  "fsd_expanded_scam_train": 2,
+  "fsd_expanded_scam_validation": 0,
+  "fsd_expanded_scam_test": 0,
+  "prior_measured_cross_source_exact_coarse_crossings": 0,
+  "source_holdout_structural_feasibility": "UNDER_MEASURED_KEYS_ONLY",
+  "actual_source_holdout_experiment": false,
+  "human_review_deferred": true,
+  "gold_labels": 0,
+  "training": false,
+  "metrics": 0,
+  "release_authorized": false
+}

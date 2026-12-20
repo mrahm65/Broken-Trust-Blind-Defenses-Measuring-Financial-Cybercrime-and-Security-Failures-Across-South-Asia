@@ -1,0 +1,3 @@
+﻿pair,shared_exact,source_a_exact,source_b_exact,coverage_a_pct,coverage_b_pct,exclusive_a,exclusive_b,union_exact,shared_typed,typed_only
+IN01/IN03,3279,3558,5831,92.158516,56.233922,279,2552,6110,3267,7
+IN02/IN04,2052,2261,2053,90.756303,99.951291,209,1,2262,1986,0

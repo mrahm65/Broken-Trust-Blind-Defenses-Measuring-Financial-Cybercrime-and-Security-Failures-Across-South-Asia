@@ -1,0 +1,31 @@
+{
+  "phase": "D8.2D.29.4E",
+  "classification": "RESTRICTED_INTERNAL_AGGREGATE",
+  "status": "UNLINKED_WEB_FORMAT_HOLDINGS_TRIAGE_COMPLETE",
+  "current_unlinked_web_occurrences_triaged": 14,
+  "prior_unlinked_web_count_reconciled": true,
+  "prior_occurrence_identity_reconciled": false,
+  "scan_coverage_complete_within_supported_scope": true,
+  "operator_category_counts": {
+    "RESEARCH_GENERATED_OR_DERIVATIVE": 0,
+    "PUBLISHER_OR_SECONDARY_DOCUMENT": 0,
+    "POTENTIAL_ORIGINAL_RECORD_UNVERIFIED": 0,
+    "OTHER_KNOWN_NONORIGINAL": 0,
+    "UNRESOLVED_NOT_ASSESSED": 14
+  },
+  "potential_original_occurrences_operator_reported": 0,
+  "unresolved_occurrences": 14,
+  "prior_case_hinted_triage": 6,
+  "prior_case_hinted_unresolved": 1,
+  "prior_unlinked_nonweb_occurrences_outside_this_triage": 99,
+  "verified_original_scam_artifacts_from_triage": 0,
+  "verified_decision_times_from_triage": 0,
+  "verified_actor_access_from_triage": 0,
+  "verified_legitimate_workflow_controls_from_triage": 0,
+  "actual_samples_drawn": false,
+  "independent_gold_labels": 0,
+  "model_training": false,
+  "detection_metrics": 0,
+  "release_authorized": false,
+  "interpretation": "Current bounded re-inventory count matches prior 14; prior unlinked occurrence identities were not recorded, so identity equality cannot be established. Investigator-reported categories only; no content opened, case linkage, authenticity, or timing established."
+}

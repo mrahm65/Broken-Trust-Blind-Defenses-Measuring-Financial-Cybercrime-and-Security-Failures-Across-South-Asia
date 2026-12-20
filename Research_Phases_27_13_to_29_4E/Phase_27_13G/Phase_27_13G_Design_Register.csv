@@ -1,0 +1,6 @@
+﻿design_id,purpose,unit,output,limitation
+S1,Locked keyword selection,source row and normalized groups,Count and selection rate by source label/channel/annotation,Not ground truth
+S2,Exploratory Unicode-boundary alias union,source row and normalized groups,Expanded and new-only counts plus brand incidences,Not comprehensive brand recognition
+L1,Hash row-level baseline,source+ordinal,Exact and coarse group crossings,Naive simulation
+L2,Hash exact-group partition,normalized exact group,Crossings and stratum counts,Semantic/coarse overlap possible
+L3,Hash coarse-group partition,numeric and URL masked group,Crossings and stratum counts,Coarse grouping only; no temporal proof

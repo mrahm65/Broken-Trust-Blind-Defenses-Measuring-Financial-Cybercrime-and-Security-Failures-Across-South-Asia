@@ -1,0 +1,18 @@
+test_conflict_quarantine (test_stage_mfs_candidates.Tests.test_conflict_quarantine) ... ok
+test_counts_mismatch (test_stage_mfs_candidates.Tests.test_counts_mismatch) ... ok
+test_cross_source_and_coarse_group (test_stage_mfs_candidates.Tests.test_cross_source_and_coarse_group) ... ok
+test_expected_counts_and_default_no_locators (test_stage_mfs_candidates.Tests.test_expected_counts_and_default_no_locators) ... ok
+test_git_and_existing_output_rejected (test_stage_mfs_candidates.Tests.test_git_and_existing_output_rejected) ... ok
+test_hash_mismatch (test_stage_mfs_candidates.Tests.test_hash_mismatch) ... ok
+test_metadata_other_not_exposed (test_stage_mfs_candidates.Tests.test_metadata_other_not_exposed) ... ok
+test_missing_archive (test_stage_mfs_candidates.Tests.test_missing_archive) ... ok
+test_missing_key_column (test_stage_mfs_candidates.Tests.test_missing_key_column) ... ok
+test_normalization_consistency (test_stage_mfs_candidates.Tests.test_normalization_consistency) ... ok
+test_ref_comparison (test_stage_mfs_candidates.Tests.test_ref_comparison) ... ok
+test_stage_gate_and_private_output (test_stage_mfs_candidates.Tests.test_stage_gate_and_private_output) ... ok
+test_unknown_reference (test_stage_mfs_candidates.Tests.test_unknown_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.009s
+
+OK

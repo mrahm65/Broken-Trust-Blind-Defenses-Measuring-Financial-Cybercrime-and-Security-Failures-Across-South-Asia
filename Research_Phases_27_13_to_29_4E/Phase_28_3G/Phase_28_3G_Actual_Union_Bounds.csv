@@ -1,0 +1,3 @@
+﻿key_type,sum_per_source,sum_pair_intersections,triple_min,triple_max,union_min,union_max
+exact,24484,5335,0,2,19149,19151
+typed_coarse,20833,5257,0,2,15576,15578

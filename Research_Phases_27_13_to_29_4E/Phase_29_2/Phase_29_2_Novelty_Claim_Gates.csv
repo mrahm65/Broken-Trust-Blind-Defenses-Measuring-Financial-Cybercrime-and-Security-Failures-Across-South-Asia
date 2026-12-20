@@ -1,0 +1,11 @@
+claim_id,proposed_or_rejected_claim,closest_prior_work_ids,decision,evidence_needed
+N01,First Bangladesh or South Asia SMS fraud study,L06;L13;L14,REJECT,Existing work
+N02,First SMS smishing campaign or infrastructure measurement,L02;L07;L10,REJECT,Existing work
+N03,First to measure overlap or prevent split leakage,L04;L08;L17;L18;L19,REJECT,Established method
+N04,First agent-mediated financial trust or payment-confirmation study,L06;L11;L16;L20,REJECT,Existing work
+N05,First use of context or explanations in fraud detection,L15,REJECT,Existing work
+N06,First evidence of payment side intervention effectiveness,L09;L20;L23;L24;L25,REJECT,Existing interventions and prior evaluation
+N07,Access- and decision-time-conditioned evidence coverage across documented deception-related payment workflows,L06;L10;L14;L15;L20;L21,CANDIDATE_NOT_PROVEN,Independent artifact provenance and time; documented actor access; matched genuine workflows; comparison to prior methods
+N08,Paired incremental utility of verified permitted context with explicit unknown states,L07;L10;L15;L18;L19,CANDIDATE_NOT_PROVEN,Adjudicated same-episode conditions; frozen model rule; group holdout; uncertainty and matched false positives
+N09,Current seven-source corpus has major dependency,Phase29.1,MEASURED_LOCAL_AGGREGATE,Report exact denominator and evidence basis; do not infer copying or national origin
+N10,National prevalence or amount of prevented losses,NA,NOT_ESTABLISHED,Representative incident and denominator data; separate intervention evaluation

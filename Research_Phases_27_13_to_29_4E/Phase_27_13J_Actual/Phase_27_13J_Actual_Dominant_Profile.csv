@@ -1,0 +1,15 @@
+measure,value,basis
+dataset,BTTC,console
+source_label,ham,console
+stratum_rows,3904,console
+dominant_complete_group_rows,2174,console
+distinct_exact_keys,2174,console
+tied_maxima,1,console
+share_target_stratum_pct,55.6865,console
+rows_with_url,0,console
+rows_with_digits_outside_url,2174,console
+rows_with_both,0,console
+rows_with_neither,0,console
+share_pooled_rows_pct,20.1185,derived from Phase H frame
+unordered_reference_pairs,2362051,derived from group size
+normalized_exact_duplicate_pairs,0,derived from distinct exact keys

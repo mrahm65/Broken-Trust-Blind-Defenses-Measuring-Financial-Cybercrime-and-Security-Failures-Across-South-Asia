@@ -1,0 +1,1422 @@
+{
+  "schema_version": "29.3.1",
+  "classification": "SYNTHETIC_ONLY",
+  "episodes": [
+    {
+      "episode_id": "SYN_EP_01",
+      "mechanism": "MESSAGE_PAYMENT",
+      "channel": "SYN_MESSAGE",
+      "language": "SYN_LANG_A",
+      "start_utc": "2020-01-01T12:00:00Z",
+      "endpoints": {
+        "PAYER_AUTHORIZATION": [
+          "2020-01-01T12:10:00Z",
+          "2020-01-01T12:10:00Z"
+        ],
+        "RECIPIENT_ACCEPTANCE": [
+          "2020-01-01T12:20:00Z",
+          "2020-01-01T12:20:00Z"
+        ]
+      },
+      "provenance_group": "SYN_PROV_01",
+      "template_group": "SYN_TEMPLATE_01",
+      "exact_group": "SYN_EXACT_01",
+      "partition": "DEVELOPMENT",
+      "fixture_role": "SYN_CASE",
+      "pair_id": "SYN_PAIR_A"
+    },
+    {
+      "episode_id": "SYN_EP_02",
+      "mechanism": "MESSAGE_PAYMENT",
+      "channel": "SYN_MESSAGE",
+      "language": "SYN_LANG_A",
+      "start_utc": "2020-01-01T12:00:00Z",
+      "endpoints": {
+        "PAYER_AUTHORIZATION": [
+          "2020-01-01T12:10:00Z",
+          "2020-01-01T12:10:00Z"
+        ],
+        "RECIPIENT_ACCEPTANCE": [
+          "2020-01-01T12:20:00Z",
+          "2020-01-01T12:20:00Z"
+        ]
+      },
+      "provenance_group": "SYN_PROV_02",
+      "template_group": "SYN_TEMPLATE_02",
+      "exact_group": "SYN_EXACT_02",
+      "partition": "DEVELOPMENT",
+      "fixture_role": "SYN_CONTROL",
+      "pair_id": "SYN_PAIR_A"
+    },
+    {
+      "episode_id": "SYN_EP_03",
+      "mechanism": "MESSAGE_PAYMENT",
+      "channel": "SYN_MESSAGE",
+      "language": "SYN_LANG_A",
+      "start_utc": "2020-01-01T12:00:00Z",
+      "endpoints": {
+        "PAYER_AUTHORIZATION": [
+          "2020-01-01T12:10:00Z",
+          "2020-01-01T12:10:00Z"
+        ]
+      },
+      "provenance_group": "SYN_PROV_03",
+      "template_group": "SYN_TEMPLATE_03",
+      "exact_group": "SYN_EXACT_03",
+      "partition": "TEST",
+      "fixture_role": "SYN_CASE",
+      "pair_id": "SYN_PAIR_B"
+    },
+    {
+      "episode_id": "SYN_EP_04",
+      "mechanism": "MESSAGE_PAYMENT",
+      "channel": "SYN_MESSAGE",
+      "language": "SYN_LANG_A",
+      "start_utc": "2020-01-01T12:00:00Z",
+      "endpoints": {
+        "PAYER_AUTHORIZATION": [
+          "2020-01-01T12:10:00Z",
+          "2020-01-01T12:10:00Z"
+        ]
+      },
+      "provenance_group": "SYN_PROV_04",
+      "template_group": "SYN_TEMPLATE_04",
+      "exact_group": "SYN_EXACT_04",
+      "partition": "TEST",
+      "fixture_role": "SYN_CONTROL",
+      "pair_id": "SYN_PAIR_B"
+    },
+    {
+      "episode_id": "SYN_EP_05",
+      "mechanism": "IN_PERSON_PAYMENT",
+      "channel": "SYN_IN_PERSON",
+      "language": "SYN_LANG_A",
+      "start_utc": "2020-01-01T12:00:00Z",
+      "endpoints": {
+        "PAYER_AUTHORIZATION": [
+          "2020-01-01T12:10:00Z",
+          "2020-01-01T12:10:00Z"
+        ],
+        "RECIPIENT_ACCEPTANCE": [
+          "2020-01-01T12:20:00Z",
+          "2020-01-01T12:20:00Z"
+        ]
+      },
+      "provenance_group": "SYN_PROV_05",
+      "template_group": "SYN_TEMPLATE_05",
+      "exact_group": "SYN_EXACT_05",
+      "partition": "DEVELOPMENT",
+      "fixture_role": "SYN_CASE",
+      "pair_id": "SYN_PAIR_C"
+    },
+    {
+      "episode_id": "SYN_EP_06",
+      "mechanism": "IN_PERSON_PAYMENT",
+      "channel": "SYN_IN_PERSON",
+      "language": "SYN_LANG_A",
+      "start_utc": "2020-01-01T12:00:00Z",
+      "endpoints": {
+        "PAYER_AUTHORIZATION": [
+          "2020-01-01T12:10:00Z",
+          "2020-01-01T12:10:00Z"
+        ],
+        "RECIPIENT_ACCEPTANCE": [
+          "2020-01-01T12:20:00Z",
+          "2020-01-01T12:20:00Z"
+        ]
+      },
+      "provenance_group": "SYN_PROV_06",
+      "template_group": "SYN_TEMPLATE_06",
+      "exact_group": "SYN_EXACT_06",
+      "partition": "DEVELOPMENT",
+      "fixture_role": "SYN_CONTROL",
+      "pair_id": "SYN_PAIR_C"
+    },
+    {
+      "episode_id": "SYN_EP_07",
+      "mechanism": "MESSAGE_PAYMENT",
+      "channel": "SYN_MESSAGE",
+      "language": "SYN_LANG_A",
+      "start_utc": "2020-01-01T12:00:00Z",
+      "endpoints": {
+        "PAYER_AUTHORIZATION": [
+          "2020-01-01T12:10:00Z",
+          "2020-01-01T12:11:00Z"
+        ]
+      },
+      "provenance_group": "SYN_PROV_07",
+      "template_group": "SYN_SHARED_TEMPLATE",
+      "exact_group": "SYN_EXACT_07",
+      "partition": "DEVELOPMENT",
+      "fixture_role": "SYN_UNPAIRED",
+      "pair_id": null
+    },
+    {
+      "episode_id": "SYN_EP_08",
+      "mechanism": "MESSAGE_PAYMENT",
+      "channel": "SYN_MESSAGE",
+      "language": "SYN_LANG_A",
+      "start_utc": "2020-01-01T12:00:00Z",
+      "endpoints": {
+        "PAYER_AUTHORIZATION": [
+          "2020-01-01T12:10:00Z",
+          "2020-01-01T12:10:00Z"
+        ]
+      },
+      "provenance_group": "SYN_PROV_08",
+      "template_group": "SYN_SHARED_TEMPLATE",
+      "exact_group": "SYN_EXACT_08",
+      "partition": "DEVELOPMENT",
+      "fixture_role": "SYN_UNPAIRED",
+      "pair_id": null
+    },
+    {
+      "episode_id": "SYN_EP_09",
+      "mechanism": "MESSAGE_PAYMENT",
+      "channel": "SYN_MESSAGE",
+      "language": "SYN_LANG_A",
+      "start_utc": "2020-01-01T12:00:00Z",
+      "endpoints": {
+        "PAYER_AUTHORIZATION": [
+          "2020-01-01T12:10:00Z",
+          "2020-01-01T12:10:00Z"
+        ]
+      },
+      "provenance_group": "SYN_PROV_09",
+      "template_group": "SYN_TEMPLATE_09",
+      "exact_group": "SYN_EXACT_09",
+      "partition": "TEST",
+      "fixture_role": "SYN_UNPAIRED",
+      "pair_id": null
+    },
+    {
+      "episode_id": "SYN_EP_10",
+      "mechanism": "MESSAGE_PAYMENT",
+      "channel": "SYN_MESSAGE",
+      "language": "SYN_LANG_A",
+      "start_utc": "2020-01-01T12:00:00Z",
+      "endpoints": {
+        "PAYER_AUTHORIZATION": [
+          "2020-01-01T12:10:00Z",
+          "2020-01-01T12:10:00Z"
+        ]
+      },
+      "provenance_group": "SYN_PROV_10",
+      "template_group": "SYN_TEMPLATE_10",
+      "exact_group": "SYN_EXACT_10",
+      "partition": "TEST",
+      "fixture_role": "SYN_UNPAIRED",
+      "pair_id": null
+    }
+  ],
+  "observations": [
+    {
+      "episode_id": "SYN_EP_01",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "ORIGINAL_MESSAGE",
+      "artifact_id": "SYN_ART_001",
+      "artifact_sha256": "89dd3604cc0fc887a9532d9f1ceba4b017dc9150790432a22ba6e8150dc710d1",
+      "artifact_type": "MOCK_ORIGINAL_MESSAGE",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_01",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "REQUEST_CONTEXT",
+      "artifact_id": "SYN_ART_002",
+      "artifact_sha256": "1b431b35ee7499e4b3c8552251b0caa05b7aff14ed1c54bd32d97a3a43834145",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_01",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "AUTHORIZATION_CONTEXT",
+      "artifact_id": "SYN_ART_003",
+      "artifact_sha256": "f6adf83543abf4c857ae6c001c650e8be5f0489083ba5a973e7f9728e0a3baad",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:12:00Z",
+        "2020-01-01T12:12:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": true,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_01",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "PROVIDER",
+      "signal": "REQUEST_CONTEXT",
+      "artifact_id": "SYN_ART_004",
+      "artifact_sha256": "24ac4f57ea5c0d0323e19fd7e9a0649c0ad433d1028a0cad8655870b092b46df",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "UNKNOWN",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_01",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "PROVIDER",
+      "signal": "AUTHORIZATION_CONTEXT",
+      "artifact_id": "SYN_ART_005",
+      "artifact_sha256": "8a94f70252b8d28aab5bb212ce9e1136c9cb2c1b3c3b0b68a36001ff8974652c",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": null,
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_01",
+      "endpoint": "RECIPIENT_ACCEPTANCE",
+      "actor": "MERCHANT",
+      "signal": "CONFIRMATION_CONTEXT",
+      "artifact_id": "SYN_ART_006",
+      "artifact_sha256": "26ad13232e33a7acecbde6822e1fdb8f2be2ffacd18ccf9dc210a6e6a57f6526",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:14:00Z",
+        "2020-01-01T12:14:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:16:00Z",
+        "2020-01-01T12:16:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:17:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_02",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "ORIGINAL_MESSAGE",
+      "artifact_id": "SYN_ART_007",
+      "artifact_sha256": "c51e5dc2c4a6e750d31f2e3fb2c10973f37216bfbed137d98318ca2bae9a80c8",
+      "artifact_type": "MOCK_ORIGINAL_MESSAGE",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_02",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "REQUEST_CONTEXT",
+      "artifact_id": "SYN_ART_008",
+      "artifact_sha256": "51b8be0e134b538c785afcdb7fa963c7411fb5e5ba546b51b095bed401204ccd",
+      "artifact_type": "MOCK_SCOPE_RECORD",
+      "observation": "ABSENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:10:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:11:00Z",
+        "2020-01-01T12:11:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:11:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "coverage_verified": true
+    },
+    {
+      "episode_id": "SYN_EP_02",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "AUTHORIZATION_CONTEXT",
+      "artifact_id": "SYN_ART_009",
+      "artifact_sha256": "e6bbb21b0caef4be3674b696689663e7c6e145db307f545b4d01e9529c9306e7",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "UNREVIEWED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_02",
+      "endpoint": "RECIPIENT_ACCEPTANCE",
+      "actor": "MERCHANT",
+      "signal": "CONFIRMATION_CONTEXT",
+      "artifact_id": "SYN_ART_010",
+      "artifact_sha256": "84e8d71d5a4d599b7e56b174df2029b991ff09220c55882852294c2b0364a19e",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:15:00Z",
+        "2020-01-01T12:15:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:21:00Z",
+        "2020-01-01T12:21:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:21:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": true,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_03",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "ORIGINAL_MESSAGE",
+      "artifact_id": "SYN_ART_011",
+      "artifact_sha256": "84ac28fddfad63b56fd165bb9f6e29491dd4178418635fdad2f03a6dba3bea53",
+      "artifact_type": "MOCK_ORIGINAL_MESSAGE",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:10:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": true,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_03",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "AUTHORIZATION_CONTEXT",
+      "artifact_id": "SYN_ART_012",
+      "artifact_sha256": "d88bd77564962f9ad3c48b7ca0e9ad7a0eaa996418e036cc6e9783cbcdd1202b",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:10:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_03",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "REQUEST_CONTEXT",
+      "artifact_id": "SYN_ART_013",
+      "artifact_sha256": "9bcefec1b7322ff68b5a801dec41224733c8217fc0967ec8d54b550531596854",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_03",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "REQUEST_CONTEXT",
+      "artifact_id": "SYN_ART_014",
+      "artifact_sha256": "e1340a4fcebdd76a3b9a4b7a027a49f99112df29efeff208b8ea77abfd3ac5c2",
+      "artifact_type": "MOCK_SCOPE_RECORD",
+      "observation": "ABSENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:10:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:11:00Z",
+        "2020-01-01T12:11:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:11:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "coverage_verified": true
+    },
+    {
+      "episode_id": "SYN_EP_04",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "ORIGINAL_MESSAGE",
+      "artifact_id": "SYN_ART_015",
+      "artifact_sha256": "2aecee29856eb22505c95d1ce2e9d4952eebcd8791bda66f2b737c041895f59e",
+      "artifact_type": "MOCK_ORIGINAL_MESSAGE",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:05:00Z",
+        "2020-01-01T12:05:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": false,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_04",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "REQUEST_CONTEXT",
+      "artifact_id": "SYN_ART_016",
+      "artifact_sha256": "e6e9bb3a73e72aa60f5579d2b832787e543386cd5834b9097923ab2f8b0294e0",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:04:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_04",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "AUTHORIZATION_CONTEXT",
+      "artifact_id": "SYN_ART_017",
+      "artifact_sha256": "945e03323c11dadc47a992eff105f5e5d4eb4e489f7bb013405dcb74950d1de4",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:11:00Z",
+        "2020-01-01T12:11:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_05",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "REQUEST_CONTEXT",
+      "artifact_id": "SYN_ART_018",
+      "artifact_sha256": "7d34be5e83cf7946b8bc5561353645b0ab3775452c69cb951bae3cf1bef18508",
+      "artifact_type": "MOCK_SCOPE_RECORD",
+      "observation": "ABSENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:10:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:11:00Z",
+        "2020-01-01T12:11:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:11:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "coverage_verified": true
+    },
+    {
+      "episode_id": "SYN_EP_05",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "AUTHORIZATION_CONTEXT",
+      "artifact_id": "SYN_ART_019",
+      "artifact_sha256": "8d4ca84a034bd28f4f9f60b5428a6fdca096018b524a48063ce7d16e58bf57fe",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:12:00Z",
+        "2020-01-01T12:12:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": true,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_05",
+      "endpoint": "RECIPIENT_ACCEPTANCE",
+      "actor": "MERCHANT",
+      "signal": "CONFIRMATION_CONTEXT",
+      "artifact_id": "SYN_ART_020",
+      "artifact_sha256": "20e0db717332c98f2246a3380f184e91b2c6f64f5e91ef4fd84ae3b947bdcf08",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:15:00Z",
+        "2020-01-01T12:15:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:19:00Z",
+        "2020-01-01T12:19:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:20:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_06",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "REQUEST_CONTEXT",
+      "artifact_id": "SYN_ART_021",
+      "artifact_sha256": "4b5df5b24b3c34ad1997a59bdb03144cc6d0126f5c339e163c9fc2e03e335635",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": false,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_06",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "AUTHORIZATION_CONTEXT",
+      "artifact_id": "SYN_ART_022",
+      "artifact_sha256": "27a8fba5604c726f9e1ee08e060a7a5ebf56dee7df59a95251189f14cf5053e4",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": false,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_06",
+      "endpoint": "RECIPIENT_ACCEPTANCE",
+      "actor": "MERCHANT",
+      "signal": "CONFIRMATION_CONTEXT",
+      "artifact_id": "SYN_ART_023",
+      "artifact_sha256": "b97e2984127996e6ea90c2a2ea238a2d47a51bc1f80a7b679ce4ee2a8010ec4c",
+      "artifact_type": "MOCK_SCOPE_RECORD",
+      "observation": "ABSENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:20:00Z",
+        "2020-01-01T12:20:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:21:00Z",
+        "2020-01-01T12:21:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:21:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:20:00Z"
+      ],
+      "coverage_verified": true
+    },
+    {
+      "episode_id": "SYN_EP_07",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "ORIGINAL_MESSAGE",
+      "artifact_id": "SYN_ART_024",
+      "artifact_sha256": "8315ae5bfdd4f33c615f9bf99768546e9242b84e99bb8d302fb3be067fa5e9ac",
+      "artifact_type": "MOCK_ORIGINAL_MESSAGE",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:09:00Z",
+        "2020-01-01T12:11:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": true,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_07",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "PROVIDER",
+      "signal": "AUTHORIZATION_CONTEXT",
+      "artifact_id": "SYN_ART_025",
+      "artifact_sha256": "d0000dd88fa96b4eaf3bf225a2daeb860ab7bb054e243d0c1ca44cb2d9e8a7e7",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "CONFLICT",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_07",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "MESSAGING_PLATFORM",
+      "signal": "REQUEST_CONTEXT",
+      "artifact_id": "SYN_ART_026",
+      "artifact_sha256": "43e727768ca95612c23162bea2db674046cbdb8059b3504a51ed457d31da33fa",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": false,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_08",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "MESSAGING_PLATFORM",
+      "signal": "ORIGINAL_MESSAGE",
+      "artifact_id": "SYN_ART_027",
+      "artifact_sha256": "2da9ed4acfdfcc51b952a09827da8d149b9fb23a9cc1766f84a5bc986f73bc98",
+      "artifact_type": "MOCK_ORIGINAL_MESSAGE",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_08",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "REQUEST_CONTEXT",
+      "artifact_id": "SYN_ART_028",
+      "artifact_sha256": "28d263c8d51710abe10e95da37c2f1cf4c57cf268a876285d9ec0eb3ceb29928",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_DENIED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_08",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "AUTHORIZATION_CONTEXT",
+      "artifact_id": "SYN_ART_029",
+      "artifact_sha256": "31ea7eb099ac2a3e8b278fa441d607fe064955dfb1e19cb5d5040e53ec5bb96c",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:02:00Z",
+        "2020-01-01T12:02:00Z"
+      ],
+      "capture_utc": null,
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_09",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "REQUEST_CONTEXT",
+      "artifact_id": "SYN_ART_030",
+      "artifact_sha256": "7447855bdf7b56b66ecca1a5fe329771ddf93b3bb03c139e8970701dfcc00ad1",
+      "artifact_type": "MOCK_SCOPE_RECORD",
+      "observation": "ABSENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:10:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:11:00Z",
+        "2020-01-01T12:11:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:11:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "coverage_verified": true
+    },
+    {
+      "episode_id": "SYN_EP_09",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "AUTHORIZATION_CONTEXT",
+      "artifact_id": "SYN_ART_031",
+      "artifact_sha256": "2b197577ddcda7b440f5f6a5773c451a796f70041134fe411cb3ea90dc8bd35e",
+      "artifact_type": "MOCK_SCOPE_RECORD",
+      "observation": "ABSENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:10:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:11:00Z",
+        "2020-01-01T12:11:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:11:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "coverage_verified": true
+    },
+    {
+      "episode_id": "SYN_EP_09",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "ORIGINAL_MESSAGE",
+      "artifact_id": "SYN_ART_032",
+      "artifact_sha256": "e762d0b64e40ffc3584c7547440522c3d37151c1bc054a8cdbb482f291624c94",
+      "artifact_type": "MOCK_SCOPE_RECORD",
+      "observation": "ABSENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:10:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:11:00Z",
+        "2020-01-01T12:11:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:11:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": false,
+      "precommit_order_verified": false,
+      "coverage_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:10:00Z"
+      ],
+      "coverage_verified": true
+    },
+    {
+      "episode_id": "SYN_EP_10",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "ORIGINAL_MESSAGE",
+      "artifact_id": "SYN_ART_033",
+      "artifact_sha256": "3a07f5faf47f957f870964391d8f07c1f644b7bea74304d210f4261b03831196",
+      "artifact_type": "MOCK_ORIGINAL_MESSAGE",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:11:00Z",
+        "2020-01-01T12:11:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": true,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_10",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "REQUEST_CONTEXT",
+      "artifact_id": "SYN_ART_034",
+      "artifact_sha256": "90f0bf0e099c38712f7e7ece162d0e08098be155b9882accf26ff352141be240",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:13:00Z",
+        "2020-01-01T12:13:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": true,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    },
+    {
+      "episode_id": "SYN_EP_10",
+      "endpoint": "PAYER_AUTHORIZATION",
+      "actor": "USER",
+      "signal": "AUTHORIZATION_CONTEXT",
+      "artifact_id": "SYN_ART_035",
+      "artifact_sha256": "ccc4995f00ff2079049dd89d37976c45786448f896864ad9c482a08425708688",
+      "artifact_type": "MOCK_AUTHORIZED_RECORD",
+      "observation": "PRESENT",
+      "provenance_verified": true,
+      "integrity_verified": true,
+      "episode_match_verified": true,
+      "review_status": "SIMULATED_VERIFIED",
+      "access_basis": "SIMULATED_AUTHORIZED",
+      "access_window": [
+        "2020-01-01T12:00:00Z",
+        "2020-01-01T12:40:00Z"
+      ],
+      "evidence_time": [
+        "2020-01-01T12:01:00Z",
+        "2020-01-01T12:01:00Z"
+      ],
+      "availability_time": [
+        "2020-01-01T12:12:00Z",
+        "2020-01-01T12:12:00Z"
+      ],
+      "capture_utc": "2020-01-01T12:03:00Z",
+      "acquired_utc": "2020-01-01T12:30:00Z",
+      "historical_availability_verified": true,
+      "first_availability_verified": true,
+      "precommit_order_verified": false,
+      "coverage_window": null,
+      "coverage_verified": false
+    }
+  ]
+}

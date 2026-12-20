@@ -1,0 +1,10 @@
+﻿gate,status,evidence
+Phase 27.13G supplement extract,USER_CONFIRMED,8 files
+Prior publisher-copy consistency,INHERITED_REPORTED_PASS,2/2 canonical CSVs
+Prior frame reconciliation,PENDING_REAL_RUN,9 previous counts and pinned archive checks
+Synthetic implementation tests,PASS,13 tests
+Actual group crossover checks,PENDING_REAL_RUN,Full exact and coarse groups
+Actual balance and sparse support,PENDING_REAL_RUN,Three simulations and all strata
+Human review,DEFERRED,No independent review or gold labels
+Detection evaluation,NOT_PERFORMED,No training or detector metrics
+Public release,NOT_AUTHORIZED,Internal aggregate only

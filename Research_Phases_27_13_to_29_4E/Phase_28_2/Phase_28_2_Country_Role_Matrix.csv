@@ -1,0 +1,9 @@
+﻿country,members,row_profiles,documentation_hints,proposed_role,main_blocker,experiment_eligible
+India,29,8,10,Message benchmark candidates; Findex 2024,No national attribution from mixed-source corpora; OTP quarantine,False
+Pakistan,15,4,4,Priority SMS corpus; Findex 2024; contextual cybercrime counts,"Data rights, text header, publisher revision and byte comparison pending",False
+Sri Lanka,14,1,1,Findex 2024; FIU/CERT reporting context,"Verify report periods, units, definitions and publisher copies",False
+Nepal,24,16,3,Findex 2024; cybercrime aggregate tables and FIU context,"Overlapping FY; separate complaints, cases and victims; exclude unrelated tables",False
+Afghanistan,19,1,1,Findex 2021; FinTRACA/DAB reports,Historical comparison only; verify annual-report definitions and access,False
+Bhutan,4,0,1,Royal Bhutan Police yearbooks,No message corpus identified; verify official tables and denominator,False
+Maldives,31,0,1,Police/NBS/FIU report and spreadsheet inventory,20 XLSX not parsed; inspect official tables offline with macro/link execution disabled,False
+Myanmar,9,1,1,Findex 2021; contextual reports,Optional regional extension; not part of conventional South Asian country grouping,False

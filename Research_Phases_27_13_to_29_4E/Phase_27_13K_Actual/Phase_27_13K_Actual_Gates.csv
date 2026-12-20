@@ -1,0 +1,12 @@
+gate,status,basis
+Local synthetic tests,PASS_REPORTED,17/17 tests passed
+"Input aggregate hash, source archive/CSV digest, prior frame and dominant profile gates",PASS_INFERRED_FROM_SUCCESS_STATUS,Supplied K program requires checks before success
+Pool allocation and coverage,PASS_REPORTED,All 19 strata covered; 119 groups
+Corpus reconciliation,PASS_DERIVED,"Pool rows, exact keys and group counts plus diagnostic match prior frame"
+Rare FSD candidate groups,2_REPORTED,Census required by designed allocation; exact stratum table awaits JSON
+Full detailed stratum and inclusion-weight audit,PENDING,Console only; original K aggregate requested
+Actual sample draw,NOT_DONE,No group/sample identities drawn
+Data use and privacy clearance,PENDING,Confirm before reviewer materials
+Independent reviewers and labels,DEFERRED,No completed review
+H01 historical time-matched comparisons and detection metrics,BLOCKED,No verified temporal/control corpus or experiment
+Public release,NOT_AUTHORIZED,Restricted internal

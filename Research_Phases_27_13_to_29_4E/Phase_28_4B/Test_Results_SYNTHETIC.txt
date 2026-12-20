@@ -1,0 +1,16 @@
+test_activity_gate (test_build_country_review_feasibility.Tests.test_activity_gate) ... ok
+test_attrition (test_build_country_review_feasibility.Tests.test_attrition) ... ok
+test_corrupted_fold (test_build_country_review_feasibility.Tests.test_corrupted_fold) ... ok
+test_count_bool_rejected (test_build_country_review_feasibility.Tests.test_count_bool_rejected) ... ok
+test_crossing (test_build_country_review_feasibility.Tests.test_crossing) ... ok
+test_insufficient_bound_does_not_claim_feasible (test_build_country_review_feasibility.Tests.test_insufficient_bound_does_not_claim_feasible) ... ok
+test_invalid_coarse_support (test_build_country_review_feasibility.Tests.test_invalid_coarse_support) ... ok
+test_invalid_mixed_support (test_build_country_review_feasibility.Tests.test_invalid_mixed_support) ... ok
+test_invalid_role_total (test_build_country_review_feasibility.Tests.test_invalid_role_total) ... ok
+test_no_activity (test_build_country_review_feasibility.Tests.test_no_activity) ... ok
+test_quota_and_lower_bound (test_build_country_review_feasibility.Tests.test_quota_and_lower_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK

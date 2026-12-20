@@ -1,0 +1,8 @@
+﻿gate,status,evidence
+Seven local source hashes,PASS_RESEARCHER_REPORTED,7/7 local hashes matched
+Authorized aggregate profiles,PARTIAL,4 of 7 sources
+Pair coverage,PARTIAL,6/21 pairs tested; one nonzero pair; 15 untested
+Source rights and institutional scope,RESEARCHER_ATTESTED_SUBSET,BD_BTTC BD_FSD IN03 IN04 only; not independently verified
+Remaining country sources,PENDING,IN01 IN02 PK01 not authorized/analyzed
+Independent label verification and temporal matching,NOT_COMPLETE,Source labels only; 35 within-source conflict groups
+Sampling training performance and public release,NOT_AUTHORIZED_OR_PERFORMED,No actual draw gold labels detector metrics or public release reported

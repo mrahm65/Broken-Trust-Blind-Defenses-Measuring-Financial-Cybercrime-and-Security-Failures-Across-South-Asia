@@ -1,0 +1,3 @@
+﻿dataset,publisher_version,publisher_reference,local_archive_sha256,local_canonical_csv_sha256,canonical_bytes,local_prior_hash_and_counts,publisher_retrieval_utc,publisher_reference_sha256,publisher_identity_verified,license_clearance
+FSD,2 (filename/publisher metadata; byte lineage pending),https://doi.org/10.17632/znsk27yk3h.2,dbe43d04af4170c4c48ba5a0f998020db323da8f9caf3c1247ecdb5b78d9b4b8,58ec802e4de8768643e3be0badbaedb3ae5017a273e8f3898e72f6a29cbc96ad,47442,MATCH,,,NO,PENDING
+BTTC,1 (publisher metadata; byte lineage pending),https://doi.org/10.17632/5wrm959d6f.1,9b9a2d1413e039900f8586bf5f9076e1b1749f06e7cfa8fbe4bef72625ec13fa,87367f60706f3179ab49a10eb4904b53bcbd7ecf9695e5549862fe307a43ab79,7616329,MATCH,,,NO,PENDING

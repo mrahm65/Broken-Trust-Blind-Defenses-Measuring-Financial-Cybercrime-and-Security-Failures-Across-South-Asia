@@ -1,0 +1,16 @@
+{
+  "phase": "D8.2D.27.13E",
+  "classification": "RESTRICTED_INTERNAL",
+  "previous_phase_files_user_confirmed": 9,
+  "software_tests_passed_synthetic": 13,
+  "prior_FSD_brand_candidate_rows": 10,
+  "prior_BTTC_brand_candidate_rows": 431,
+  "prior_combined_candidate_rows": 441,
+  "new_real_run": "PENDING",
+  "new_actual_group_counts": null,
+  "publisher_identity_verified": false,
+  "private_locators_created": false,
+  "new_gold_labels": 0,
+  "new_metrics": 0,
+  "public_release_authorized": false
+}

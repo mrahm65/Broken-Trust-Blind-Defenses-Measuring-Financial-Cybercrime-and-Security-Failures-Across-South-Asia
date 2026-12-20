@@ -1,0 +1,13 @@
+{
+  "phase": "D8.2D.27.13G",
+  "previous_provisional_candidate_rows": 441,
+  "previous_exact_groups": 438,
+  "previous_coarse_groups": 361,
+  "local_run": "PENDING",
+  "synthetic_tests_passed": 13,
+  "human_review_deferred": true,
+  "gold_labels": 0,
+  "model_training": false,
+  "metrics": 0,
+  "public_release_authorized": false
+}

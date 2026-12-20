@@ -1,0 +1,9 @@
+﻿gate,status,evidence
+Seven local fingerprints,PASS_RESEARCHER_REPORTED,7/7 hash matched
+Authorized aggregate profiles,COMPLETE_RESEARCHER_REPORTED,7/7 sources
+Pair coverage,COMPLETE_RESEARCHER_REPORTED,21/21 tested; six nonzero pairs; 15 zero pairs
+Scope and rights,RESEARCHER_ATTESTED,Supporting permission/institutional records not independently inspected
+Exact global union,BOUNDED_PENDING_LOCAL_RECONCILIATION,23580-23756; companion code synthetic-tested; actual run pending
+Dataset independence,NOT_SUPPORTED,Six observed nonzero cross-source overlaps
+Semantic labels and temporal controls,PENDING,Independent gold and time-matched benign controls absent
+Sampling training metrics public release,NOT_PERFORMED_OR_AUTHORIZED,"No new sample draw, independent gold, model training, performance or release"

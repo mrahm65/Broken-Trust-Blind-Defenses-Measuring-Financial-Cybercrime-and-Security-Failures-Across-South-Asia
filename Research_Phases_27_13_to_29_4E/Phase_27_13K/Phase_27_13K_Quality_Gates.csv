@@ -1,0 +1,11 @@
+gate,status,evidence
+Original Phase J aggregate reconciliation,PASS,18 rule-view rows and six dominant summaries
+Pinned input hash verified on laptop,PENDING_LOCAL,Run K
+Phase J profile reproduced locally,PENDING_LOCAL,Run K
+Allocation coverage and certainty census,PASS_SYNTHETIC_ONLY,Actual local allocation pending
+Rights and privacy review,PENDING,Required before packets
+Independent reviewer access and protocol approval,DEFERRED,Required before drawing authorized samples
+Group samples drawn,NO,Quota plan only
+Human labels,NONE,Independent adjudication deferred
+H01 temporal controls,BLOCKED,Distinct unresolved experiment
+Public release,NOT_AUTHORIZED,Restricted internal

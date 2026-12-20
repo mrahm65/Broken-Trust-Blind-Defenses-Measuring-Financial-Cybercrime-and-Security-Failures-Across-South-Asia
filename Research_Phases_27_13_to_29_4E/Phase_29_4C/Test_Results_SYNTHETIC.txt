@@ -1,0 +1,19 @@
+test_aggregate_no_private_paths (test_triage_case_filename_hints.Test.test_aggregate_no_private_paths) ... ok
+test_case_count (test_triage_case_filename_hints.Test.test_case_count) ... ok
+test_case_unverified_gate (test_triage_case_filename_hints.Test.test_case_unverified_gate) ... ok
+test_counts (test_triage_case_filename_hints.Test.test_counts) ... ok
+test_duplicate_locator (test_triage_case_filename_hints.Test.test_duplicate_locator) ... ok
+test_exact_six_required (test_triage_case_filename_hints.Test.test_exact_six_required) ... ok
+test_fails_invalid_decision (test_triage_case_filename_hints.Test.test_fails_invalid_decision) ... ok
+test_fails_missing_decision (test_triage_case_filename_hints.Test.test_fails_missing_decision) ... ok
+test_format_counts (test_triage_case_filename_hints.Test.test_format_counts) ... ok
+test_git_output_blocked (test_triage_case_filename_hints.Test.test_git_output_blocked) ... ok
+test_no_artifact_path_read (test_triage_case_filename_hints.Test.test_no_artifact_path_read) ... ok
+test_no_overwrite (test_triage_case_filename_hints.Test.test_no_overwrite) ... ok
+test_unresolved_default (test_triage_case_filename_hints.Test.test_unresolved_default) ... ok
+test_valid (test_triage_case_filename_hints.Test.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.006s
+
+OK

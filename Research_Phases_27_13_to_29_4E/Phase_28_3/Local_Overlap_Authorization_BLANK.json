@@ -1,0 +1,61 @@
+{
+  "purpose": "PHASE_28_3_OFFLINE_AGGREGATE_OVERLAP_ONLY",
+  "sources": {
+    "BD_BTTC": {
+      "authorized": false,
+      "rights_evidence_ref": "PENDING",
+      "institutional_scope_ref": "PENDING",
+      "privacy_controls_ref": "PENDING",
+      "approved_by": "",
+      "date_utc": ""
+    },
+    "BD_FSD": {
+      "authorized": false,
+      "rights_evidence_ref": "PENDING",
+      "institutional_scope_ref": "PENDING",
+      "privacy_controls_ref": "PENDING",
+      "approved_by": "",
+      "date_utc": ""
+    },
+    "IN01": {
+      "authorized": false,
+      "rights_evidence_ref": "PENDING",
+      "institutional_scope_ref": "PENDING",
+      "privacy_controls_ref": "PENDING",
+      "approved_by": "",
+      "date_utc": ""
+    },
+    "IN02": {
+      "authorized": false,
+      "rights_evidence_ref": "PENDING",
+      "institutional_scope_ref": "PENDING",
+      "privacy_controls_ref": "PENDING",
+      "approved_by": "",
+      "date_utc": ""
+    },
+    "IN03": {
+      "authorized": false,
+      "rights_evidence_ref": "PENDING",
+      "institutional_scope_ref": "PENDING",
+      "privacy_controls_ref": "PENDING",
+      "approved_by": "",
+      "date_utc": ""
+    },
+    "IN04": {
+      "authorized": false,
+      "rights_evidence_ref": "PENDING",
+      "institutional_scope_ref": "PENDING",
+      "privacy_controls_ref": "PENDING",
+      "approved_by": "",
+      "date_utc": ""
+    },
+    "PK01": {
+      "authorized": false,
+      "rights_evidence_ref": "PENDING",
+      "institutional_scope_ref": "PENDING",
+      "privacy_controls_ref": "PENDING",
+      "approved_by": "",
+      "date_utc": ""
+    }
+  }
+}

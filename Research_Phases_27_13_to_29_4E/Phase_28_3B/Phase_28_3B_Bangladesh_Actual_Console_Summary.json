@@ -1,0 +1,74 @@
+{
+  "phase": "D8.2D.28.3B-BD",
+  "classification": "RESTRICTED_INTERNAL_AGGREGATE",
+  "evidence": "Researcher-pasted PowerShell console output, not original aggregate file; source bytes not reprocessed on assistant host",
+  "status": "BANGLADESH_SUBSET_ACTUAL_OVERLAP_COMPLETE",
+  "researcher_operational_authorization_attested": true,
+  "institutional_approval_independently_verified": false,
+  "hash_matched_sources": 7,
+  "sources_profiled": 2,
+  "all_possible_pairs": 21,
+  "compared_pairs": 1,
+  "other_sources_not_analyzed": [
+    "IN01",
+    "IN02",
+    "IN03",
+    "IN04",
+    "PK01"
+  ],
+  "source_profiles": [
+    {
+      "source": "BD_BTTC",
+      "rows": 10283,
+      "source_label_counts": {
+        "promo": 3695,
+        "ham": 3904,
+        "spam": 2684
+      },
+      "blank_text_rows": 0,
+      "exact_normalized_groups": 10262,
+      "nonempty_rows": 10283,
+      "exact_duplicate_excess_rows": 21,
+      "exact_groups_with_multiple_source_labels": 1,
+      "typed_coarse_groups": 6897,
+      "typed_coarse_groups_with_multiple_exact_keys": 547,
+      "largest_typed_coarse_group_rows": 2174
+    },
+    {
+      "source": "BD_FSD",
+      "rows": 523,
+      "source_label_counts": {
+        "scam": 310,
+        "ham": 213
+      },
+      "blank_text_rows": 0,
+      "exact_normalized_groups": 519,
+      "nonempty_rows": 523,
+      "exact_duplicate_excess_rows": 4,
+      "exact_groups_with_multiple_source_labels": 0,
+      "typed_coarse_groups": 517,
+      "typed_coarse_groups_with_multiple_exact_keys": 2,
+      "largest_typed_coarse_group_rows": 3
+    }
+  ],
+  "pair": {
+    "source_a": "BD_BTTC",
+    "source_b": "BD_FSD",
+    "shared_exact_normalized_groups": 0,
+    "shared_typed_coarse_groups": 0,
+    "interpretation": "Inferred from the nonzero overlap pairs empty list and one completed pair under the delivered auditor output rule; no assumption on unrun pairs"
+  },
+  "derived_totals": {
+    "rows": 10806,
+    "exact_normalized_groups": 10781,
+    "duplicate_excess_rows": 25,
+    "typed_coarse_groups": 7414,
+    "exact_conflicting_groups": 1,
+    "largest_bttc_group_share_pct": 21.1417
+  },
+  "samples_drawn": false,
+  "independent_gold_labels": 0,
+  "model_training": false,
+  "detection_metrics": 0,
+  "public_release_authorized": false
+}

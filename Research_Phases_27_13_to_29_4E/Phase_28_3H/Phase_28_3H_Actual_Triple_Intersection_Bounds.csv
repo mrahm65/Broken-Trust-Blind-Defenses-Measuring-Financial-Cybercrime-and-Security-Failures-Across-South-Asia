@@ -1,0 +1,5 @@
+﻿key_type,source_a,source_b,source_c,min_count,max_count
+exact,BD_FSD,IN01,IN03,0,2
+exact,IN01,IN03,PK01,0,174
+typed_coarse,BD_FSD,IN01,IN03,0,2
+typed_coarse,IN01,IN03,PK01,0,179

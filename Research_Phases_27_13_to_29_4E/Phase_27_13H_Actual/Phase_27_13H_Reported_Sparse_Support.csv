@@ -1,0 +1,3 @@
+﻿mode,dataset,source_label,rows,distinct_coarse_keys,largest_key_rows,largest_key_pct,three_nonempty_partitions_possible_necessary_condition,largest_key_excess_over_largest_target_rows
+expanded,FSD,scam,2,2,1,50,False,0
+locked,FSD,scam,2,2,1,50,False,0

@@ -1,0 +1,16 @@
+archive_a,archive_b,shared_normalized_text_fingerprints,interpretation
+FSD,BTTC,0,Exact normalized overlap only; underlying variants and near duplicates not evaluated
+FSD,BengaliSMS,0,Exact normalized overlap only; underlying variants and near duplicates not evaluated
+FSD,Bangalabarta,0,Exact normalized overlap only; underlying variants and near duplicates not evaluated
+FSD,BanglaPhish,0,Exact normalized overlap only; underlying variants and near duplicates not evaluated
+FSD,Dismislab,,Not evaluated: no message column identified
+BTTC,BengaliSMS,38,Exact normalized overlap only; underlying variants and near duplicates not evaluated
+BTTC,Bangalabarta,38,Exact normalized overlap only; underlying variants and near duplicates not evaluated
+BTTC,BanglaPhish,0,Exact normalized overlap only; underlying variants and near duplicates not evaluated
+BTTC,Dismislab,,Not evaluated: no message column identified
+BengaliSMS,Bangalabarta,1205,Exact normalized overlap only; underlying variants and near duplicates not evaluated
+BengaliSMS,BanglaPhish,0,Exact normalized overlap only; underlying variants and near duplicates not evaluated
+BengaliSMS,Dismislab,,Not evaluated: no message column identified
+Bangalabarta,BanglaPhish,0,Exact normalized overlap only; underlying variants and near duplicates not evaluated
+Bangalabarta,Dismislab,,Not evaluated: no message column identified
+BanglaPhish,Dismislab,,Not evaluated: no message column identified

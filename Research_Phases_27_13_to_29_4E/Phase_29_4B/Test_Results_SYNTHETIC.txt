@@ -1,0 +1,27 @@
+test_aggregate_privacy (test_locate_case_artifact_candidates.Tests.test_aggregate_privacy) ... ok
+test_case_hint (test_locate_case_artifact_candidates.Tests.test_case_hint) ... ok
+test_depth_budget (test_locate_case_artifact_candidates.Tests.test_depth_budget) ... ok
+test_entry_budget (test_locate_case_artifact_candidates.Tests.test_entry_budget) ... ok
+test_format_not_authenticity (test_locate_case_artifact_candidates.Tests.test_format_not_authenticity) ... ok
+test_generated_phase_tree_excluded (test_locate_case_artifact_candidates.Tests.test_generated_phase_tree_excluded) ... ok
+test_git_output_blocked (test_locate_case_artifact_candidates.Tests.test_git_output_blocked) ... ok
+test_missing_scope (test_locate_case_artifact_candidates.Tests.test_missing_scope) ... ok
+test_multiple_case_hints (test_locate_case_artifact_candidates.Tests.test_multiple_case_hints) ... ok
+test_no_false_case_id (test_locate_case_artifact_candidates.Tests.test_no_false_case_id) ... ok
+test_no_file_content_open (test_locate_case_artifact_candidates.Tests.test_no_file_content_open) ... ok
+test_no_private_index_default (test_locate_case_artifact_candidates.Tests.test_no_private_index_default) ... ok
+test_nonexclusive_case_coverage (test_locate_case_artifact_candidates.Tests.test_nonexclusive_case_coverage) ... ok
+test_output_existing (test_locate_case_artifact_candidates.Tests.test_output_existing) ... ok
+test_output_private_optin (test_locate_case_artifact_candidates.Tests.test_output_private_optin) ... ok
+test_overlapping_roots (test_locate_case_artifact_candidates.Tests.test_overlapping_roots) ... ok
+test_publisher_excluded (test_locate_case_artifact_candidates.Tests.test_publisher_excluded) ... ok
+test_unlinked_no_case_assignment (test_locate_case_artifact_candidates.Tests.test_unlinked_no_case_assignment) ... ok
+test_zip_duplicate_skipped (test_locate_case_artifact_candidates.Tests.test_zip_duplicate_skipped) ... ok
+test_zip_metadata_only (test_locate_case_artifact_candidates.Tests.test_zip_metadata_only) ... ok
+test_zip_not_nested (test_locate_case_artifact_candidates.Tests.test_zip_not_nested) ... ok
+test_zip_traversal_skipped (test_locate_case_artifact_candidates.Tests.test_zip_traversal_skipped) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.014s
+
+OK

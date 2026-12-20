@@ -1,0 +1,89 @@
+{
+  "phase": "D8.2D.27.13K",
+  "classification": "RESTRICTED_INTERNAL",
+  "source": "Researcher-pasted PowerShell output dated 2026-12-19",
+  "status": "AGGREGATE_SAMPLING_PLAN_COMPLETE",
+  "synthetic_tests_passed": 17,
+  "pool_summary": [
+    {
+      "pool": "locked",
+      "groups": 361,
+      "all_rows": 441,
+      "all_exact_keys": 438,
+      "eligible_rows": 441,
+      "eligible_exact_keys": 438,
+      "locked_rows": 441,
+      "expanded_only_rows": 0,
+      "nonkeyword_rows": 0,
+      "observed_strata": 7,
+      "budget_groups": 50,
+      "planned_groups": 50,
+      "unused_budget": 0,
+      "status": "FEASIBLE"
+    },
+    {
+      "pool": "expanded_only",
+      "groups": 9,
+      "all_rows": 11,
+      "all_exact_keys": 11,
+      "eligible_rows": 11,
+      "eligible_exact_keys": 11,
+      "locked_rows": 0,
+      "expanded_only_rows": 11,
+      "nonkeyword_rows": 0,
+      "observed_strata": 2,
+      "budget_groups": 10,
+      "planned_groups": 9,
+      "unused_budget": 1,
+      "status": "FEASIBLE"
+    },
+    {
+      "pool": "nonkeyword",
+      "groups": 6955,
+      "all_rows": 8180,
+      "all_exact_keys": 8158,
+      "eligible_rows": 8180,
+      "eligible_exact_keys": 8158,
+      "locked_rows": 0,
+      "expanded_only_rows": 0,
+      "nonkeyword_rows": 8180,
+      "observed_strata": 10,
+      "budget_groups": 60,
+      "planned_groups": 60,
+      "unused_budget": 0,
+      "status": "FEASIBLE"
+    }
+  ],
+  "co_residence": {
+    "fsd_scam_candidate_groups": 2,
+    "groups_with_mixed_source_labels": 18,
+    "groups_with_mixed_channels": 0,
+    "expanded_only_rows_in_locked_groups": 0,
+    "groups_with_locked_and_expanded_only": 0,
+    "nonkeyword_rows_in_candidate_groups": 0,
+    "candidate_groups_containing_nonkeyword_rows": 0
+  },
+  "dominant_diagnostic": {
+    "groups": 1,
+    "rows": 2174,
+    "exact_keys": 2174,
+    "planned_exact_keys": 5,
+    "excluded_from_probability_pilot": true,
+    "purpose": "Within-group heterogeneity diagnostic, not independent groups or gold negatives"
+  },
+  "proposed_primary_groups": 119,
+  "observed_strata": 19,
+  "derived_full_frame": {
+    "rows": 10806,
+    "exact_keys": 10781,
+    "reference_groups": 7326
+  },
+  "planned_annotation_items": 124,
+  "initial_individual_reviews_at_two_reviewers": 248,
+  "sample_drawn": false,
+  "original_K_aggregate_received": false,
+  "independent_gold_labels": 0,
+  "model_training": false,
+  "detection_metrics": 0,
+  "release_authorized": false
+}

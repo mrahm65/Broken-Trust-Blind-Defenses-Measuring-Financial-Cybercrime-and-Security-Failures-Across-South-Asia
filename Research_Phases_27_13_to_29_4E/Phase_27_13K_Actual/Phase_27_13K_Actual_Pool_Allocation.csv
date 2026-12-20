@@ -1,0 +1,4 @@
+pool,groups,all_rows,all_exact_keys,eligible_rows,eligible_exact_keys,locked_rows,expanded_only_rows,nonkeyword_rows,observed_strata,budget_groups,planned_groups,unused_budget,status
+locked,361,441,438,441,438,441,0,0,7,50,50,0,FEASIBLE
+expanded_only,9,11,11,11,11,0,11,0,2,10,9,1,FEASIBLE
+nonkeyword,6955,8180,8158,8180,8158,0,0,8180,10,60,60,0,FEASIBLE

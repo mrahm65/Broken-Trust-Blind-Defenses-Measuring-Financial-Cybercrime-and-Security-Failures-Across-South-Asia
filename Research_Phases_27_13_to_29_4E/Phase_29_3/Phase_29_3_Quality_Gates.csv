@@ -1,0 +1,15 @@
+gate,requirement,status,evidence_or_limitation
+G01,Phase 29.2 frozen protocol and summary,PACKAGE_PASS,Byte-for-byte local copies and SHA256
+G02,Schema and artificial identifiers,SYNTHETIC_PASS,Closed fields and mock token hash
+G03,Actor and endpoint separation,SYNTHETIC_PASS,Declared view validation and state classifier
+G04,Chronology and uncertainty,SYNTHETIC_PASS,Strict ordering and documented point equality tests
+G05,Legitimate access and scope-limited absence,SYNTHETIC_PASS,Unknown access and incomplete coverage tests
+G06,Retrospective context excluded from predecision eligibility,SYNTHETIC_PASS,Present-only eligibility set
+G07,Conflicting records unresolved,SYNTHETIC_PASS,Conflict checks
+G08,Declared group and pair partition constraints,SYNTHETIC_PASS,Exact template provenance and pair checks
+G09,Aggregate accounting and missingness bounds,SYNTHETIC_PASS,Fixed counts and denominator tests
+G10,Provider access and real evidence authenticity,NOT_ESTABLISHED,Mock assumptions only
+G11,Prior calibration overlap and reviewer scope,PENDING,Separate records and personnel confirmation needed
+G12,Real pilot authorization,NOT_APPROVED,Earlier researcher response
+G13,Actual gold reference and detector evaluation,NOT_STARTED,No actual samples or metrics
+G14,Public release,NOT_AUTHORIZED,Restricted internal design
