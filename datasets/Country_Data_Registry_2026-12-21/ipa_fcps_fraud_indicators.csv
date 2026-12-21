@@ -1,0 +1,32 @@
+country,indicator,k,n,pct,ci95_low,ci95_high
+Bangladesh,"fraud attempt, last 12 months (of DFS users)",213,1032,20.6,18.3,23.2
+Bangladesh,"lost money to fraud, last 12 months (of DFS users)",60,1032,5.8,4.5,7.4
+Bangladesh,channel: phone call (of attempts),173,213,81.2,75.4,85.9
+Bangladesh,channel: SMS (of attempts),22,213,10.3,6.9,15.1
+Bangladesh,channel: social media (of attempts),9,213,4.2,2.2,7.8
+Bangladesh,channel: messenger app (of attempts),9,213,4.2,2.2,7.8
+Bangladesh,ruse: prize or offer of money (of attempts),99,212,46.7,40.1,53.4
+Bangladesh,ruse: problem with my account (of attempts),75,211,35.5,29.4,42.2
+Bangladesh,ruse: reverse a fake payment (of attempts),61,212,28.8,23.1,35.2
+Bangladesh,ruse: friend/family needs help (of attempts),22,210,10.5,7.0,15.4
+Bangladesh,ruse: fake investment (of attempts),26,212,12.3,8.5,17.4
+Bangladesh,fraudster posed as financial-company representative (of attempts),110,213,51.6,45.0,58.3
+Bangladesh,fraudster posed as mobile-money agent (of attempts),27,213,12.7,8.9,17.8
+Bangladesh,fraudster did not identify / unknown name (of attempts),44,213,20.7,15.8,26.6
+Bangladesh,fraudster posed as government or police (of attempts),9,213,4.2,2.2,7.8
+Bangladesh,fraudster posed as friend or family (of attempts),6,213,2.8,1.3,6.0
+Bangladesh,attempt involved mobile money (of attempts),133,213,62.4,55.8,68.7
+Bangladesh,sought formal redress (of those who lost money),16,60,26.7,17.1,39.0
+Bangladesh,"paid agent more than official fee, last transaction (of agent users)",66,917,7.2,5.7,9.1
+Kenya,"fraud attempt, last 12 months (of DFS users)",704,1000,70.4,67.5,73.1
+Kenya,"lost money to fraud, last 12 months (of DFS users)",141,1000,14.1,12.1,16.4
+Kenya,"paid agent more than official fee, last transaction (of agent users)",2,955,0.2,0.1,0.8
+Tanzania,"fraud attempt, last 12 months (of DFS users)",856,1000,85.6,83.3,87.6
+Tanzania,"lost money to fraud, last 12 months (of DFS users)",56,1000,5.6,4.3,7.2
+Tanzania,"paid agent more than official fee, last transaction (of agent users)",58,969,6.0,4.7,7.7
+Uganda,"fraud attempt, last 12 months (of DFS users)",610,1001,60.9,57.9,63.9
+Uganda,"lost money to fraud, last 12 months (of DFS users)",87,1001,8.7,7.1,10.6
+Uganda,"paid agent more than official fee, last transaction (of agent users)",81,965,8.4,6.8,10.3
+Philippines,"fraud attempt, last 12 months (of DFS users)",184,1000,18.4,16.1,20.9
+Philippines,"lost money to fraud, last 12 months (of DFS users)",85,1000,8.5,6.9,10.4
+Philippines,"paid agent more than official fee, last transaction (of agent users)",38,896,4.2,3.1,5.8
